@@ -426,7 +426,7 @@
     },
     "guide": {
       "title": "Le Kit Motion 3D pour Claude Code",
-      "summary": "Mes outils et ma méthode pour créer vos pubs et vos vidéos en vraie 3D avec votre Claude Code. Il vous faut un abonnement Claude qui inclut Claude Code, un Mac (ou Linux) avec Google Chrome, et une connexion internet.",
+      "summary": "Mes outils et ma méthode pour créer vos pubs et vos vidéos en vraie 3D avec votre Claude Code. Il vous faut un abonnement Claude qui inclut Claude Code, Google Chrome et une connexion internet.",
       "kindLabel": "Votre projet",
       "consent": "Je demande à recevoir le kit dès mon paiement et je renonce expressément à mon droit de rétractation une fois le kit envoyé.",
       "redirect": "Vous allez être redirigé vers Stripe pour payer en toute sécurité. Je vous envoie ensuite le kit par e-mail, sous 24 h.",

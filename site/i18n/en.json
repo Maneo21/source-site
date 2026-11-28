@@ -426,7 +426,7 @@
     },
     "guide": {
       "title": "The Motion 3D Kit for Claude Code",
-      "summary": "My tools and my method to create your ads and videos in real 3D with your Claude Code. You need a Claude plan that includes Claude Code, a Mac (or Linux) with Google Chrome, and an internet connection. The kit is written in French; Claude Code uses it in any language.",
+      "summary": "My tools and my method to create your ads and videos in real 3D with your Claude Code. You need a Claude plan that includes Claude Code, Google Chrome and an internet connection. The kit is written in French; Claude Code uses it in any language.",
       "kindLabel": "Your project",
       "consent": "I ask to receive the kit as soon as I pay, and I expressly waive my right of withdrawal once the kit has been sent.",
       "redirect": "You’ll be redirected to Stripe to pay securely. I then send you the kit by email, within 24 hours.",

@@ -77,9 +77,9 @@
     }
   ],
   "contactEmail": "contact@ia-motionstudio.fr",
-  "paymentLink": "https://buy.stripe.com/eVq4gA3f4eIzbXp3kC9AA02",
+  "paymentLink": "https://buy.stripe.com/5kQ00k7vk9of2mP9J09AA0a",
   "offer": {
-    "amount": 1490,
+    "amount": 2900,
     "currency": "EUR",
     "replyHours": 24,
     "prompts": 3,
@@ -123,7 +123,7 @@
       "paymentLink": "https://buy.stripe.com/4gM7sM2b07g78Ld08q9AA01"
     }
   },
-  "termsVersion": "2026-11-10",
+  "termsVersion": "2026-11-28",
   "mediator": {
     "name": "",
     "url": ""

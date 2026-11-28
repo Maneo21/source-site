@@ -17,21 +17,23 @@ const MONTHS = {
 const T = {
   fr: {
     subject: b => `Votre commande est confirmée — ${b}`,
-    pre: () => `Merci\u00A0! Votre réponse personnalisée arrive très vite.`,
+    pre: () => `Merci\u00A0! Votre Kit Motion 3D arrive par e-mail sous 24\u00A0h.`,
     chip: 'Paiement confirmé',
     title: 'Votre commande est confirmée',
     hello: 'Bonjour 👋',
     thanks: 'Merci pour votre confiance\u00A0!',
-    confirmed: (b, p) => [`Votre commande d’accompagnement personnalisé ${b} à `, p, ' a bien été confirmée.'],
-    received: 'J’ai bien reçu votre demande et vais prendre connaissance de votre projet.',
-    reply: (h, handle) => ['Vous recevrez une réponse personnalisée ', 'très rapidement', handle ? `, en message privé sur TikTok (${handle}).` : ', directement par e-mail.'],
+    confirmed: (b, p) => [`Votre achat du Kit Motion 3D (${b}) à `, p, ' est confirmé.'],
+    received: 'Je vous envoie le kit par e-mail, à cette adresse, sous 24\u00A0h maximum.',
+    reply: () => ['À réception, décompressez le fichier et donnez-le à votre Claude Code en suivant le ', 'LISEZ-MOI', '\u00A0: il installe le kit, vérifie votre ordinateur et vous rend une vidéo de démonstration.'],
     dm: 'Pensez à regarder vos demandes de messages sur TikTok. Si le message privé ne peut pas vous être remis, je vous répondrai par e-mail.',
-    via: handle => (handle ? `En message privé sur TikTok (${handle})` : 'Par e-mail'),
+    via: () => 'Par e-mail, sous 24\u00A0h',
+    kitCta: 'Télécharger le kit', kitLink: 'Lien de téléchargement', kitKeep: 'Gardez cet e-mail\u00A0: le lien vous permet de retélécharger le kit.',
+    waivedKit: 'Comme vous l’avez demandé lors de votre commande, le kit vous est envoyé dès que possible et vous avez renoncé expressément à votre droit de rétractation une fois le kit envoyé (article L221-28, 13° du Code de la consommation).',
     bye: 'À très bientôt,',
     recap: 'Votre commande',
-    k: { product: 'Prestation', amount: 'Montant', ref: 'Référence', date: 'Date', via: 'Réponse', kind: 'Type de projet', project: 'Votre projet' },
+    k: { product: 'Prestation', amount: 'Montant', ref: 'Référence', date: 'Date', via: 'Livraison', kind: 'Type de projet', project: 'Votre projet' },
     kinds: { site: 'Site web', pub: 'Vidéo publicitaire', motion: 'Motion design', autre: 'Autre projet' },
-    product: 'Accompagnement personnalisé — Création avec l’IA',
+    product: 'Kit Motion 3D pour Claude Code — contenu numérique',
     creation: {
       pre: h => `Merci\u00A0! Votre création est lancée\u00A0: livraison sous ${h}\u00A0h maximum.`,
       confirmed: (b, p, n) => [`Votre création ${n ? n + ' ' : 'sur mesure '}${b} à `, p, ' a bien été confirmée.'],
@@ -61,8 +63,8 @@ const T = {
     sub: (p, price, extra) => [p, price, extra].filter(Boolean).join(' · '),
     next: 'La suite',
     s1: 'Commande confirmée', s1d: 'Paiement reçu, votre commande est enregistrée.',
-    s2: 'Je découvre votre projet', s2d: 'Je lis votre demande avec attention.',
-    s3: 'Votre réponse personnalisée', s3d: handle => (handle ? `Très rapidement, en message privé sur TikTok (${handle}).` : 'Très rapidement, directement par e-mail.'),
+    s2: 'Je vous envoie le kit', s2d: 'Par e-mail, sous 24\u00A0h.',
+    s3: 'Votre Claude Code l’installe', s3d: () => 'Il vérifie votre ordinateur et rend une vidéo de démonstration.',
     helpTitle: 'Une question ?', helpText: 'Répondez simplement à cet e-mail, ou écrivez-moi :', onTikTok: 'sur TikTok',
     once: 'paiement unique',
     help: 'Une question\u00A0? Répondez simplement à cet e-mail.',
@@ -76,21 +78,23 @@ const T = {
   },
   en: {
     subject: b => `Your order is confirmed — ${b}`,
-    pre: () => `Thank you! Your personalised reply will reach you very soon.`,
+    pre: () => `Thank you! Your Motion 3D Kit will reach you by email within 24 hours.`,
     chip: 'Payment confirmed',
     title: 'Your order is confirmed',
     hello: 'Hi 👋',
     thanks: 'Thank you for your order!',
-    confirmed: (b, p) => [`Your ${b} personal coaching order for `, p, ' is confirmed.'],
-    received: 'I’ve received your request and will now read through your project.',
-    reply: (h, handle) => ['You’ll receive a personalised reply ', 'very soon', handle ? `, as a direct message on TikTok (${handle}).` : ', by email.'],
+    confirmed: (b, p) => [`Your purchase of the Motion 3D Kit (${b}) for `, p, ' is confirmed.'],
+    received: 'I’ll send you the kit by email, to this address, within 24 hours.',
+    reply: () => ['When it arrives, unzip the file and give it to your Claude Code following the ', 'LISEZ-MOI (read-me)', ': it installs the kit, checks your computer and renders a demo video for you.'],
     dm: 'Remember to check your message requests on TikTok. If I can’t reach you there, I’ll reply by email.',
-    via: handle => (handle ? `Direct message on TikTok (${handle})` : 'By email'),
+    via: () => 'By email, within 24 hours',
+    kitCta: 'Download the kit', kitLink: 'Download link', kitKeep: 'Keep this email: the link lets you download the kit again.',
+    waivedKit: 'As you requested when ordering, the kit is sent as soon as possible and you expressly waived your right of withdrawal once the kit has been sent (article L221-28, 13° of the French Consumer Code).',
     bye: 'Speak soon,',
     recap: 'Your order',
-    k: { product: 'Service', amount: 'Amount', ref: 'Reference', date: 'Date', via: 'Reply', kind: 'Project type', project: 'Your project' },
+    k: { product: 'Service', amount: 'Amount', ref: 'Reference', date: 'Date', via: 'Delivery', kind: 'Project type', project: 'Your project' },
     kinds: { site: 'Website', pub: 'Video ad', motion: 'Motion design', autre: 'Other project' },
-    product: 'Personal coaching — Creating with AI',
+    product: 'Motion 3D Kit for Claude Code — digital content',
     creation: {
       pre: h => `Thank you! Your creation is under way: delivery within ${h} hours.`,
       confirmed: (b, p, n) => [`Your ${b} ${n ? n + ' ' : 'made-to-order '}creation order for `, p, ' is confirmed.'],
@@ -118,8 +122,8 @@ const T = {
     sub: (p, price, extra) => [p, price, extra].filter(Boolean).join(' · '),
     next: 'What happens next',
     s1: 'Order confirmed', s1d: 'Payment received, your order is registered.',
-    s2: 'I read your project', s2d: 'I go through your request carefully.',
-    s3: 'Your personalised reply', s3d: handle => (handle ? `Very soon, as a direct message on TikTok (${handle}).` : 'Very soon, by email.'),
+    s2: 'I send you the kit', s2d: 'By email, within 24 hours.',
+    s3: 'Your Claude Code installs it', s3d: () => 'It checks your computer and renders a demo video.',
     helpTitle: 'Any questions?', helpText: 'Just reply to this email, or write to me:', onTikTok: 'on TikTok',
     once: 'one-time payment',
     help: 'Any questions? Just reply to this email.',
@@ -273,7 +277,8 @@ export function clientMail(order, ctx) {
   const revisions = tv.revisions ?? ctx.revisions ?? 1;
   const more = creation ? [noBrief ? tc.brief : tc.assets, tc.after(revisions, ctx.revisionDays || 7)] : handle ? [t.dm] : [];
   const product = creation ? tc.product(tierName) : t.product, viaLabel = creation ? tc.k.via : t.k.via, kindLabel = creation ? tc.k.kind : t.k.kind, via = creation ? tc.via(dh) : t.via(handle);
-  const legal = order.consent ? t.waived : t.right;
+  const kit = !creation && ctx.kitUrl ? ctx.kitUrl : '';
+  const legal = order.consent ? (creation ? t.waived : t.waivedKit) : t.right;
   const cgv = `${ctx.origin}/legal#cgv`, wd = `${ctx.origin}/legal#retractation`;
   const subject = `${order.live ? '' : '[TEST] '}${t.subject(brand)}`;
   const sign = ctx.creator ? `${ctx.creator} · ${brand}` : brand;
@@ -300,7 +305,7 @@ ${para(esc(t.thanks))}
 ${para(`${esc(c1)}${b(esc(price))}${esc(c3)}`)}
 ${para(esc(received))}${noBrief ? `\n${para(nb(esc(more[0])), true)}` : ''}
 ${creation ? (noBrief ? '' : para(nb(esc(more[0])))) : `${para(nb(`${esc(r1)}${b(esc(r2))}${esc(r3)}`))}${more.map(x => `\n${para(nb(esc(x)))}`).join('')}`}
-${mailto ? `<p style="margin:20px 0 4px;">${button(mailto, noBrief ? tc.ctaNoBrief : tc.cta, true)}</p>` : ''}
+${mailto ? `<p style="margin:20px 0 4px;">${button(mailto, noBrief ? tc.ctaNoBrief : tc.cta, true)}</p>` : ''}${kit ? `<p style="margin:20px 0 4px;">${button(kit, t.kitCta, true)}</p>\n${para(nb(esc(t.kitKeep)))}` : ''}
 <p style="margin:${mailto ? 14 : 22}px 0 0;">${esc(t.bye)}<br>${b(esc(sign))}</p>
 </td></tr>
 ${steps(t.next, plan)}
@@ -316,7 +321,7 @@ ${box(`${b(esc(t.helpTitle))} ${nb(esc(t.helpText))}${helpLinks ? `<br>${helpLin
 
   const text = [
     order.live ? null : `[${t.test}]\n`,
-    t.hello, '', t.thanks, '', `${c1}${price}${c3}`, '', received, ...(noBrief ? ['', more[0]] : []), '', `${r1}${r2}${r3}`, ...more.slice(noBrief ? 1 : 0).map(x => `\n${x}`), '', t.bye, sign, '',
+    t.hello, '', t.thanks, '', `${c1}${price}${c3}`, '', received, ...(kit ? ['', `${t.kitLink} : ${kit}`, t.kitKeep] : []), ...(noBrief ? ['', more[0]] : []), '', `${r1}${r2}${r3}`, ...more.slice(noBrief ? 1 : 0).map(x => `\n${x}`), '', t.bye, sign, '',
     `— ${t.recap} —`,
     `${t.k.product} : ${product}`,
     `${t.k.amount} : ${price} · ${t.once}`,
@@ -346,10 +351,10 @@ export function adminMail(order, ctx, client = { sent: true }) {
   const brand = ctx.brand, price = money(order.amount, order.currency, 'fr'), creation = order.offer === 'creation';
   const tv = creation ? ctx.tiers?.[order.tier] || {} : {}, hours = tv.deliveryHours || ctx.deliveryHours || 24, tierName = creation ? TIER_NAMES.fr[order.tier] || '' : '';
   const date = when(order.at, 'fr'), due = when(Number(order.at) + (creation ? hours : ctx.replyHours) * 3600, 'fr').replace(/ \(.*\)$/, '');
-  const offerName = creation ? `Création ${tierName || 'sur mesure'} · ${tv.revisions ?? 1} retouche${(tv.revisions ?? 1) > 1 ? 's' : ''} · à livrer en ${hours} h` : 'Je te guide · échange personnalisé';
+  const offerName = creation ? `Création ${tierName || 'sur mesure'} · ${tv.revisions ?? 1} retouche${(tv.revisions ?? 1) > 1 ? 's' : ''} · à livrer en ${hours} h` : 'Kit Motion 3D · contenu numérique, à envoyer par e-mail';
   // création sans description : rien à livrer tant que le client n'a pas décrit son projet
   const noBrief = creation && !order.project;
-  const headline = creation ? `Création ${tierName ? tierName + ' ' : ''}à livrer` : 'Nouvelle commande', todo = creation ? 'À livrer par e-mail au plus tard le' : 'À répondre dès que possible, au plus tard le';
+  const headline = creation ? `Création ${tierName ? tierName + ' ' : ''}à livrer` : 'Kit Motion 3D à envoyer', todo = creation ? 'À livrer par e-mail au plus tard le' : 'Kit à envoyer par e-mail au plus tard le';
   const todoLine = noBrief ? `À livrer par e-mail sous ${hours} h après la description du client.` : `${todo} ${due}.`;
   const briefAlert = 'Aucune description du projet dans la commande. Le client a été invité à te la donner en répondant à sa confirmation : attends sa réponse, ou écris-lui.';
   const kindLabel = creation ? 'À créer' : 'Type de projet';
@@ -358,8 +363,11 @@ export function adminMail(order, ctx, client = { sent: true }) {
   const tiktok = order.tiktok ? (order.tiktokUrl ? link(order.tiktokUrl, esc(order.tiktok), C.acc) : esc(order.tiktok)) : empty;
   const mono = s => `<span style="font-family:${MONO};font-size:12px;color:${C.ink3};word-break:break-all;">${esc(s)}</span>`;
   const stripeUrl = order.paymentIntent ? `https://dashboard.stripe.com/${order.live ? '' : 'test/'}payments/${encodeURIComponent(order.paymentIntent)}` : '';
-  const replySubject = creation ? (order.lang === 'en' ? `Your ${brand} creation` : `Votre création ${brand}`) : order.lang === 'en' ? `Your ${brand} coaching` : `Votre accompagnement ${brand}`;
-  const mailto = order.email ? `mailto:${encodeURIComponent(order.email).replace(/%40/g, '@')}?subject=${encodeURIComponent(replySubject)}` : '';
+  const replySubject = creation ? (order.lang === 'en' ? `Your ${brand} creation` : `Votre création ${brand}`) : order.lang === 'en' ? 'Your Motion 3D Kit' : 'Votre Kit Motion 3D';
+  const kitBody = order.lang === 'en'
+    ? 'Hello,\n\nThank you for your purchase! Here is your Motion 3D Kit, attached.\n\nUnzip it, open Claude Code and write: “Install the motion-3d-studio kit located in [folder], then make me the demo video.”\n\nAny question? Just reply to this email.\n\n' + (ctx.creator || brand)
+    : 'Bonjour,\n\nMerci pour votre achat ! Voici votre Kit Motion 3D, en pièce jointe.\n\nDécompressez-le, ouvrez Claude Code et écrivez-lui : « Installe le kit motion-3d-studio qui se trouve dans [dossier], puis fais-moi la vidéo de démonstration. »\n\nUne question ? Répondez simplement à cet e-mail.\n\n' + (ctx.creator || brand);
+  const mailto = order.email ? `mailto:${encodeURIComponent(order.email).replace(/%40/g, '@')}?subject=${encodeURIComponent(replySubject)}${creation ? '' : `&body=${encodeURIComponent(kitBody)}`}` : '';
   const [cy, cm, cd, cv] = String(order.cgv || '').split('-');
   const consent = order.consent ? `Renonciation acceptée sur le site${order.cgv ? ` (CGV du ${cd}/${cm}/${cy}${cv ? `, version ${cv}` : ''})` : ''}` : 'Non enregistrée : commande passée sans la case du site (lien Stripe ouvert directement)';
   const clientLine = client?.sent ? 'Confirmation envoyée ✓' : `<span style="color:${C.warn};">Non envoyée</span> · ${esc(client?.failed || 'raison inconnue')}`;
@@ -378,7 +386,7 @@ export function adminMail(order, ctx, client = { sent: true }) {
   ];
   const detail = [
     ['Formule', b(esc(offerName)) + (order.offerNote ? `<br><span style="color:${C.warn};">${esc(order.offerNote)}</span>` : '')],
-    [creation ? 'Livrer' : 'Répondre', creation ? 'Par e-mail' : via],
+    [creation ? 'Livrer' : 'Envoyer', creation ? 'Par e-mail' : 'Le zip du Bureau « KIT MOTION 3D - A VENDRE », en pièce jointe'],
     ...order.others.map(o => [o.label, o.value ? esc(o.value) : empty]),
     ['Date', esc(date)],
     ['Référence', `<span style="font-family:${MONO};font-size:14px;">${esc(order.ref)}</span>`],
@@ -391,11 +399,11 @@ export function adminMail(order, ctx, client = { sent: true }) {
     ? `<tr><td class="px" style="padding:18px 34px 0;font:400 16px/1.55 ${FONT};color:${C.ink2};">${esc(todoLine)}</td></tr>`
     : `<tr><td class="px" style="padding:18px 34px 0;"><p style="margin:0;font:600 11.5px/1 ${MONO};letter-spacing:.1em;text-transform:uppercase;color:${C.ink3};">${esc(todo)}</p><p style="margin:8px 0 0;font:700 21px/1.3 ${FONT};letter-spacing:-.02em;color:${C.acc};">${esc(due)}</p></td></tr>`;
   const alert = client?.sent ? '' : `<tr><td class="px" style="padding:20px 34px 0;">${box(`${b('L’e-mail de confirmation n’est pas parti chez le client.')}<br>${esc(client?.failed || '')}<br>Écris-lui directement pour confirmer sa commande.`, true)}</td></tr>`;
-  const projectBox = order.project
+  const projectBox = !creation ? '' : order.project
     ? `<tr><td class="px" style="padding:24px 34px 0;">${kicker('Son projet')}<div style="margin-top:10px;">${box(esc(order.project).replace(/\n/g, '<br>'))}</div></td></tr>`
     : `<tr><td class="px" style="padding:24px 34px 0;">${kicker('Son projet')}<div style="margin-top:10px;">${box(esc(briefAlert), true)}</div></td></tr>`;
   const actions = `<tr><td class="px" style="padding:22px 34px 0;">
-${onTikTok && order.tiktokUrl ? button(order.tiktokUrl, 'Ouvrir son TikTok', true) : ''}${mailto ? button(mailto, onTikTok && order.tiktokUrl ? 'Répondre par e-mail' : creation ? 'Écrire au client' : 'Répondre au client', !(onTikTok && order.tiktokUrl)) : ''}${stripeUrl ? button(stripeUrl, 'Voir dans Stripe', false) : ''}
+${onTikTok && order.tiktokUrl ? button(order.tiktokUrl, 'Ouvrir son TikTok', true) : ''}${mailto ? button(mailto, onTikTok && order.tiktokUrl ? 'Répondre par e-mail' : creation ? 'Écrire au client' : 'Envoyer le kit au client', !(onTikTok && order.tiktokUrl)) : ''}${stripeUrl ? button(stripeUrl, 'Voir dans Stripe', false) : ''}
 <p style="margin:6px 0 0;font:400 13.5px/1.55 ${FONT};color:${C.ink3};">Le bouton « Répondre » de ta messagerie écrit aussi directement au client.</p>
 </td></tr>`;
 
@@ -419,7 +427,7 @@ ${card('La commande', detail, 28)}
     '',
     `Client : ${order.email || 'non renseigné'}`,
     `Formule : ${offerName}${order.offerNote ? ` (${order.offerNote})` : ''}`,
-    `${creation ? 'Livrer' : 'Répondre'} : ${creation ? 'par e-mail' : viaText}`,
+    `${creation ? 'Livrer' : 'Envoyer'} : ${creation ? 'par e-mail' : 'le zip du Bureau « KIT MOTION 3D - A VENDRE », en pièce jointe'}`,
     `Langue : ${langName}`,
     `Pseudo TikTok : ${order.tiktok || 'non renseigné'}${order.tiktokUrl ? ` (${order.tiktokUrl})` : ''}`,
     `${kindLabel} : ${T.fr.kinds[order.kind] || 'non précisé'}${order.kindBefore ? ` (sur le site, le client avait choisi « ${T.fr.kinds[order.kindBefore]} »)` : ''}`,

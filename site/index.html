@@ -30,7 +30,7 @@
 <link rel="preload" href="/config.json" as="fetch" crossorigin>
 <link rel="preload" href="/i18n/languages.json" as="fetch" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=0694ec4964">
-<link rel="stylesheet" href="/assets/x2.css?v=b96c6ed8bb">
+<link rel="stylesheet" href="/assets/x2.css?v=000b2362dc">
 <script>
 (function(){var d=document.documentElement,l=null;d.className=d.className.replace('no-js','js');
 try{l=localStorage.getItem('lang')}catch(e){}
@@ -115,10 +115,10 @@ var c=l||'fr',k=document.createElement('link');k.rel='preload';k.as='fetch';k.cr
     },
     {
      "@type": "Offer",
-     "name": "Je vous guide",
-     "price": "14.90",
+     "name": "Kit Motion 3D",
+     "price": "29.00",
      "priceCurrency": "EUR",
-     "description": "Un échange personnalisé pour apprendre à créer vos pubs vidéo vous-même avec l’IA.",
+     "description": "Mes outils et ma méthode pour créer vos pubs et vos vidéos en vraie 3D avec Claude Code. Contenu numérique, téléchargement immédiat.",
      "url": "https://ia-motionstudio.fr/",
      "availability": "https://schema.org/InStock",
      "seller": {
@@ -143,7 +143,7 @@ var c=l||'fr',k=document.createElement('link');k.rel='preload';k.as='fetch';k.cr
  ]
 }
 </script>
-<script type="module" src="/assets/app.js?v=7e0714c933"></script>
+<script type="module" src="/assets/app.js?v=1d8c940d4c"></script>
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="common.skip">Aller au contenu</a>
@@ -236,7 +236,7 @@ var c=l||'fr',k=document.createElement('link');k.rel='preload';k.as='fetch';k.cr
         <button class="btn btn-p btn-w ho-cta" type="button" data-book="pro" data-ho-cta><span data-ho-label>Choisir Pro Studio · 49 €</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
         <p class="ho-links"><button type="button" data-open-compare data-i18n="hero.compare">Comparer les formules</button><span class="ho-safe"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg><span data-i18n="hero.safeShort">Paiement sécurisé par Stripe</span></span></p>
       </div>
-      <button class="ho-guide" type="button" data-book="guide" data-h style="--d:660ms"><span class="hg-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 8h7M9 11.5h5"/></svg></span><span class="hg-t"><small data-i18n="offers.guide.for">Vous préférez le faire vous‑même ?</small><b data-i18n="offers.guide.name">Je vous guide</b></span><span class="hg-p"><s data-price-was="guide" hidden></s><span data-price="guide">14,90 €</span></span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <button class="ho-guide" type="button" data-book="guide" data-h style="--d:660ms"><span class="hg-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.8l8 4.6v9.2l-8 4.6-8-4.6V7.4z"/><path d="M4 7.4l8 4.6 8-4.6M12 12v9.2"/></svg></span><span class="hg-t"><small data-i18n="offers.guide.for">Vous préférez le faire vous‑même ?</small><span class="hg-n"><b data-i18n="offers.guide.name">Kit Motion 3D</b><em class="hg-new" data-i18n="offers.guide.badge">Nouveau</em></span><small class="hg-s" data-i18n="offers.guide.short">Vos vidéos 3D avec votre Claude Code</small></span><span class="hg-p"><s data-price-was="guide" hidden></s><span data-price="guide">29 €</span></span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       <div class="qband" data-h style="--d:720ms">
         <p class="qband-t"><b>Me contacter</b></p>
         <div class="qband-l">
@@ -451,10 +451,10 @@ var c=l||'fr',k=document.createElement('link');k.rel='preload';k.as='fetch';k.cr
       <label><input type="radio" name="offer" value="pro"><span><b data-i18n="offers.pro.name">Pro Studio</b><small data-price="pro"></small></span></label>
       <input type="radio" name="offer" value="guide" hidden checked>
     </div>
-    <h2 class="sheet-title" id="sheet-title" data-sheet="title">Ton échange personnalisé</h2>
+    <h2 class="sheet-title" id="sheet-title" data-sheet="title">Le Kit Motion 3D pour Claude Code</h2>
     <p class="sheet-sum" data-sheet="summary"></p>
-    <ul class="sheet-items" data-sheet-items data-only="creation" hidden></ul>
-    <fieldset class="kinds">
+    <ul class="sheet-items" data-sheet-items></ul>
+    <fieldset class="kinds" data-only="creation">
       <legend data-sheet="kindLabel">Ton projet</legend>
       <div class="kinds-row" data-kinds>
         <label class="kind"><input type="radio" name="kind" value="pub"><span data-i18n="sheet.kinds.pub">Vidéo pub</span></label>
@@ -464,7 +464,7 @@ var c=l||'fr',k=document.createElement('link');k.rel='preload';k.as='fetch';k.cr
       </div>
       <p class="chan-help" data-kind-spec data-only="creation" hidden></p>
     </fieldset>
-    <fieldset class="kinds" data-only="guide">
+    <fieldset class="kinds" data-only="aucun" hidden>
       <legend data-i18n="sheet.chanLabel">Où veux-tu ma réponse ?</legend>
       <div class="kinds-row two">
         <label class="kind"><input type="radio" name="chan" value="mail" checked><span data-i18n="sheet.chan.mail">Par e-mail</span></label>
@@ -474,7 +474,7 @@ var c=l||'fr',k=document.createElement('link');k.rel='preload';k.as='fetch';k.cr
     </fieldset>
     <p class="sheet-ship" data-only="creation" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span data-sheet-ship>Livraison par e-mail, en 48 h maximum</span></p>
     <div class="sheet-up" data-sheet-up hidden><p data-sheet-up-t></p><button type="button" class="sheet-up-go" data-sheet-up-go></button></div>
-    <div class="sheet-total"><span><span data-i18n="sheet.total">Total</span><small data-i18n="sheet.once">Paiement unique · sans abonnement</small></span><strong data-sheet-price>14,90 €</strong></div>
+    <div class="sheet-total"><span><span data-i18n="sheet.total">Total</span><small data-i18n="sheet.once">Paiement unique · sans abonnement</small></span><strong data-sheet-price>29 €</strong></div>
     <label class="check">
       <input type="checkbox" name="consent" required>
       <span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
@@ -517,7 +517,7 @@ var c=l||'fr',k=document.createElement('link');k.rel='preload';k.as='fetch';k.cr
           </table>
     </div>
     <p class="cmp-custom"><span data-i18n="offers.compare.custom">Plusieurs vidéos, un site web, un projet particulier ? Écrivez-moi : je vous réponds avec un devis.</span> <a data-contact-mail href="mailto:contact@ia-motionstudio.fr" data-contact-mail-text>contact@ia-motionstudio.fr</a></p>
-    <button class="cmpbox-guide" type="button" data-book="guide"><span data-i18n="offers.guide.for">Vous préférez le faire vous‑même ?</span> <b><span data-i18n="offers.guide.name">Je vous guide</span> · <span data-price="guide">14,90 €</span></b></button>
+    <button class="cmpbox-guide" type="button" data-book="guide"><span data-i18n="offers.guide.for">Vous préférez le faire vous‑même ?</span> <b><span data-i18n="offers.guide.name">Kit Motion 3D</span> · <span data-price="guide">29 €</span></b></button>
   </div>
 </div>
 
@@ -563,7 +563,7 @@ var c=l||'fr',k=document.createElement('link');k.rel='preload';k.as='fetch';k.cr
       <p class="p-end-t" data-i18n="video.endTitle">Et votre projet ?</p>
       <p class="p-end-s" data-i18n="video.endSub"></p>
       <button class="btn btn-p" type="button" data-book="creation"><span data-i18n="hero.cta">Voir les formules</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      <button class="btn btn-g" type="button" data-book="guide"><span data-i18n="offers.guide.name">Je vous guide</span></button>
+      <button class="btn btn-g" type="button" data-book="guide"><span data-i18n="offers.guide.name">Kit Motion 3D</span></button>
       <button class="p-replay" type="button" data-preplay><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4.5v4h4"/></svg><span data-i18n="video.replay">Revoir</span></button>
     </div>
   </div>

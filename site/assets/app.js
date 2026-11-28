@@ -34,7 +34,7 @@ const U = [
 // HOW_TABS : les deux onglets du déroulé.
 const TIERS = ['studio', 'pro'], OFFERS = ['guide', ...TIERS], HOW_TABS = ['creation', 'guide'];
 const isTier = o => TIERS.includes(o);
-const KINDS = { guide: ['site', 'pub', 'motion', 'autre'], studio: ['pub', 'motion'], pro: ['pub', 'motion'], essentielle: ['pub', 'motion'] };
+const KINDS = { guide: [], studio: ['pub', 'motion'], pro: ['pub', 'motion'], essentielle: ['pub', 'motion'] };
 // Aperçu sur le Mac (et non site public). « ?public=1 » montre l'aperçu comme le verra un visiteur.
 const PREVIEW = /^(localhost|127\.|192\.168\.|10\.|172\.(1[6-9]|2\d|3[01])\.)/.test(location.hostname) && !/[?&]public=1(&|$)/.test(location.search);
 
@@ -766,7 +766,7 @@ function sheetText() {
   // le délai suit la formule choisie (24 h ou 48 h)
   if (fam === 'creation') $('[data-sheet-ship]', f).textContent = I.t('sheet.creation.ship', tv);
   const items = [];
-  for (let k = 0; fam === 'creation' && k < 8; k++) { const x = I.t(`offers.${offer}.items.${k}`, tv); if (!x) break; items.push(x); }
+  for (let k = 0; k < 8; k++) { const x = I.t(`offers.${offer}.items.${k}`, tv); if (!x) break; items.push(x); }
   $('[data-sheet-items]', f).innerHTML = items.map(x => `<li>${esc(x)}</li>`).join('');
   $('[data-sheet-price]', f).textContent = I.vars.prices?.[offer] || I.vars.price;
   for (const el of $$('[data-only]', f)) el.hidden = el.dataset.only !== fam;

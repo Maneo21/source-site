@@ -48,7 +48,7 @@
     "from": "dès",
     "learn": "Tu veux apprendre",
     "compare": "Comparer les formules",
-    "learnShort": "Je vous guide",
+    "learnShort": "Kit Motion 3D",
     "choose": "Choisir {name} · {price}",
     "safeShort": "Sécurisé par Stripe",
     "l1": "Des pubs",
@@ -74,21 +74,22 @@
     "once": "Paiement unique",
     "soon": "Bientôt disponible",
     "guide": {
-      "name": "Je vous guide",
-      "tag": "Tu crées",
-      "short": "Tu crées, je t’explique tout",
-      "pitch": "Tu as une IA sous la main et tu veux créer toi‑même. Je t’écris la marche à suivre, pour ton projet.",
+      "name": "Kit Motion 3D",
+      "tag": "Vous créez",
+      "short": "Vos vidéos 3D avec votre Claude Code",
+      "pitch": "Mes outils et ma méthode, à donner à votre Claude Code : il crée vos pubs et vos vidéos en vraie 3D, dans ce style.",
       "items": [
-        "Ma méthode, étape par étape",
-        "Les outils adaptés à ton niveau",
-        "{prompts} prompts écrits pour ton projet",
-        "{followUpsIncluded} pour tes questions, sous {followUpDays} jours"
+        "La méthode complète : idée, voix, caméra, montage sur la musique, son",
+        "Le moteur vidéo 3D et mes outils de rendu et de contrôle",
+        "Une vidéo de démonstration à rendre chez vous",
+        "Envoyé par e-mail après le paiement"
       ],
-      "delay": "Réponse presque immédiate après ta commande",
-      "cta": "Réserver mon échange",
+      "delay": "Envoyé par e-mail sous 24 h",
+      "cta": "Acheter le kit",
       "for": "Vous préférez le faire vous‑même ?",
-      "for2": "Tu veux apprendre",
-      "ctaShort": "Réserver"
+      "for2": "Vous voulez créer vous‑même",
+      "ctaShort": "Acheter",
+      "badge": "Nouveau"
     },
     "creation": {
       "name": "Je crée pour vous",
@@ -265,16 +266,16 @@
     "guide": {
       "steps": [
         {
-          "t": "Vous réservez",
-          "d": "Paiement unique, sécurisé par Stripe. Vous choisissez où recevoir ma réponse : sur TikTok ou par e-mail."
+          "t": "Vous achetez le kit",
+          "d": "Paiement unique, sécurisé par Stripe."
         },
         {
-          "t": "Vous décrivez votre projet",
-          "d": "Directement sur la page de paiement, en une phrase."
+          "t": "Vous le recevez par e-mail",
+          "d": "Je vous l’envoie à l’adresse du paiement, sous 24 h."
         },
         {
-          "t": "Je vous réponds, personnellement",
-          "d": "Presque immédiatement après votre commande : la méthode, les outils et vos prompts. Puis {followUpsIncluded} pour vos questions."
+          "t": "Votre Claude Code l’installe",
+          "d": "Il vérifie votre ordinateur, rend une vidéo de démonstration, puis crée vos vidéos avec vos idées et vos retours."
         }
       ]
     },
@@ -346,7 +347,7 @@
       },
       {
         "q": "Je débute complètement. Est-ce pour moi ?",
-        "a": "Oui. Avec une création, vous n’avez rien à savoir : vous décrivez, je réalise. Avec « Je vous guide », j’adapte mes explications à votre niveau."
+        "a": "Oui. Avec une création, vous n’avez rien à savoir : vous décrivez, je réalise. Avec le Kit Motion 3D, c’est votre Claude Code qui crée, avec ma méthode et mes outils."
       },
       {
         "q": "Et pour un site web ?",
@@ -421,14 +422,14 @@
       "ship": "Livraison par e-mail, en {deliveryHours} h maximum",
       "consent": "Je demande que la réalisation commence dès mon paiement et je reconnais perdre mon droit de rétractation une fois ma création entièrement livrée.",
       "redirect": "Vous allez être redirigé vers Stripe pour payer en toute sécurité. Juste après, vous recevez un e-mail : répondez-y pour me donner les détails de votre projet.",
-      "other": "Plutôt apprendre à le faire vous-même ? Je vous guide"
+      "other": "Plutôt le faire vous-même ? Le Kit Motion 3D"
     },
     "guide": {
-      "title": "Votre échange personnalisé",
-      "summary": "Ma réponse écrite pour votre projet : la méthode, les outils adaptés à votre niveau, {prompts} prompts et {followUpsIncluded}.",
+      "title": "Le Kit Motion 3D pour Claude Code",
+      "summary": "Mes outils et ma méthode pour créer vos pubs et vos vidéos en vraie 3D avec votre Claude Code. Il vous faut un abonnement Claude qui inclut Claude Code, un Mac (ou Linux) avec Google Chrome, et une connexion internet.",
       "kindLabel": "Votre projet",
-      "consent": "Je demande que l’échange commence dès mon paiement et je reconnais perdre mon droit de rétractation une fois la prestation entièrement exécutée.",
-      "redirect": "Vous allez être redirigé vers Stripe pour payer en toute sécurité. Vous y indiquerez votre langue, votre projet et votre pseudo TikTok.",
+      "consent": "Je demande à recevoir le kit dès mon paiement et je renonce expressément à mon droit de rétractation une fois le kit envoyé.",
+      "redirect": "Vous allez être redirigé vers Stripe pour payer en toute sécurité. Je vous envoie ensuite le kit par e-mail, sous 24 h.",
       "other": "Plutôt une création réalisée par moi ? Voir les formules"
     },
     "up": {
@@ -468,27 +469,27 @@
       "help": "Rien reçu ? Regardez vos spams et l’onglet Promotions, puis écrivez-moi à {contact}."
     },
     "guide": {
-      "lead": "Voici exactement comment se passe notre échange.",
+      "lead": "Voici comment récupérer votre kit.",
       "steps": [
         {
           "t": "Votre reçu et votre facture",
-          "d": "Stripe vous envoie votre reçu et votre facture par e-mail : ils confirment votre paiement. Je commence dès que votre paiement est validé chez Stripe."
+          "d": "Stripe vous envoie votre reçu et votre facture par e-mail : ils confirment votre paiement."
         },
         {
-          "t": "Je lis votre projet",
-          "d": "À partir de ce que vous avez écrit sur la page de paiement : votre langue, votre projet et votre pseudo TikTok."
+          "t": "Le kit par e-mail",
+          "d": "Je vous l’envoie depuis {contact}, à l’adresse utilisée pour le paiement, sous 24 h."
         },
         {
-          "t": "Ma réponse, presque immédiate",
-          "d": "Je vous écris personnellement dès que je reçois votre commande : en message privé sur TikTok si vous l’avez choisi, sinon depuis {contact}, à l’adresse e-mail du paiement. Vous y trouvez la méthode, les outils adaptés à votre niveau et {prompts} exemples de prompts pour votre projet."
+          "t": "Votre Claude Code installe le kit",
+          "d": "Décompressez le fichier et suivez le LISEZ-MOI : votre Claude Code installe le kit et vous rend une vidéo de démonstration."
         },
         {
-          "t": "Vos questions",
-          "d": "Répondez simplement à mon message : {followUpsIncluded} pour vos questions, sous {followUpDays} jours."
+          "t": "Une question ?",
+          "d": "Répondez simplement à l’e-mail, je vous aide."
         }
       ],
-      "tip": "Par e-mail : ajoutez {contact} à vos contacts. Sur TikTok : regardez aussi vos demandes de messages.",
-      "help": "Rien reçu ? Regardez vos spams, l’onglet Promotions et vos demandes de messages TikTok, puis écrivez-moi à {contact}."
+      "tip": "Ajoutez {contact} à vos contacts pour bien recevoir l’e-mail.",
+      "help": "Rien reçu après 24 h ? Regardez vos spams et l’onglet Promotions, puis écrivez-moi à {contact}."
     }
   },
   "legal": {

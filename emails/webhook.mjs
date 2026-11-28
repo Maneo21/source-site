@@ -123,7 +123,7 @@ export function readOrder(session, event, ctx = {}) {
     cgv: ref?.[2] || null,
     offer,
     tier,
-    offerNote: tag && offer === 'guide' ? 'La référence du site indiquait une création, mais le montant payé est celui de l’échange.'
+    offerNote: tag && offer === 'guide' ? 'La référence du site indiquait une création, mais le montant payé est celui du Kit Motion 3D.'
       : tag && tier && tag !== tier ? `La référence du site indiquait la formule « ${tag} », mais le montant payé correspond à « ${tier} ».`
       : !metaId && !byAmount ? 'Paiement dans une autre devise : formule lue dans la référence du site. Vérifie le montant dans Stripe.'
       : !metaId && !exact ? 'Montant inhabituel (code promo ?) : formule déduite du montant. Vérifie dans Stripe.' : '',
@@ -213,7 +213,7 @@ function status(env) {
       // quatre offres = quatre liens de paiement : un filtre qui en oublie un ferait ignorer ses commandes
       'STRIPE_PAYMENT_LINK (facultatif, filtre des liens de paiement)': links ? `${links} lien${links > 1 ? 's' : ''} accepté${links > 1 ? 's' : ''}${links < 4 ? ' · ATTENTION : il en faut quatre, un par offre' : ''}` : 'absent : tous les liens de paiement du compte sont acceptés'
     },
-    formules: 'Je vous guide · Essentielle · Pro Studio · Premium'
+    formules: 'Kit Motion 3D · Pro Studio · Premium'
   });
 }
 

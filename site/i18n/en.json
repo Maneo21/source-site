@@ -48,7 +48,7 @@
     "from": "from",
     "learn": "You want to learn",
     "compare": "Compare the options",
-    "learnShort": "I guide you",
+    "learnShort": "Motion 3D Kit",
     "choose": "Choose {name} · {price}",
     "safeShort": "Secured by Stripe",
     "l1": "Ads that look",
@@ -74,21 +74,22 @@
     "once": "One-time payment",
     "soon": "Coming soon",
     "guide": {
-      "name": "I guide you",
+      "name": "Motion 3D Kit",
       "tag": "You create",
-      "short": "You create, I explain everything",
-      "pitch": "You have an AI at hand and want to create it yourself. I write out the steps, for your project.",
+      "short": "Your 3D videos with your Claude Code",
+      "pitch": "My tools and my method, for your Claude Code: it creates your ads and videos in real 3D, in this style.",
       "items": [
-        "My method, step by step",
-        "The right tools for your level",
-        "{prompts} prompts written for your project",
-        "{followUpsIncluded} for your questions, within {followUpDays} days"
+        "The full method: idea, voice, camera, editing to the music, sound",
+        "The 3D video engine and my rendering and checking tools",
+        "A demo video to render on your computer",
+        "Sent by email after payment"
       ],
-      "delay": "Reply almost right after your order",
-      "cta": "Book my session",
+      "delay": "Sent by email within 24 hours",
+      "cta": "Buy the kit",
       "for": "Rather do it yourself?",
-      "for2": "You want to learn",
-      "ctaShort": "Book"
+      "for2": "You want to create yourself",
+      "ctaShort": "Buy",
+      "badge": "New"
     },
     "creation": {
       "name": "I build it for you",
@@ -265,16 +266,16 @@
     "guide": {
       "steps": [
         {
-          "t": "You book",
-          "d": "One-time payment, secured by Stripe. You choose where to get my reply: on TikTok or by email."
+          "t": "You buy the kit",
+          "d": "One-time payment, secured by Stripe."
         },
         {
-          "t": "You describe your project",
-          "d": "Right on the payment page, in one sentence."
+          "t": "You get it by email",
+          "d": "I send it to the address you paid with, within 24 hours."
         },
         {
-          "t": "I reply, personally",
-          "d": "Almost right after your order: the method, the tools and your prompts. Then {followUpsIncluded} for your questions."
+          "t": "Your Claude Code installs it",
+          "d": "It checks your computer, renders a demo video, then creates your videos with your ideas and feedback."
         }
       ]
     },
@@ -346,7 +347,7 @@
       },
       {
         "q": "I’m a complete beginner. Is this for me?",
-        "a": "Yes. With a creation, there’s nothing to know: you describe, I build. With “I guide you”, I adapt my explanations to your level."
+        "a": "Yes. With a creation, there’s nothing to know: you describe, I build. With the Motion 3D Kit, your Claude Code creates, with my method and my tools."
       },
       {
         "q": "What about a website?",
@@ -421,14 +422,14 @@
       "ship": "Delivered by email, within {deliveryHours} hours",
       "consent": "I ask for the work to start as soon as I pay, and I acknowledge that I lose my right of withdrawal once my creation has been fully delivered.",
       "redirect": "You’ll be redirected to Stripe to pay securely. Right after, you’ll get an email: reply to it to give me the details of your project.",
-      "other": "Rather learn to do it yourself? I guide you"
+      "other": "Rather do it yourself? The Motion 3D Kit"
     },
     "guide": {
-      "title": "Your personal exchange",
-      "summary": "My written answer for your project: the method, the tools that fit your level, {prompts} prompts and {followUpsIncluded}.",
+      "title": "The Motion 3D Kit for Claude Code",
+      "summary": "My tools and my method to create your ads and videos in real 3D with your Claude Code. You need a Claude plan that includes Claude Code, a Mac (or Linux) with Google Chrome, and an internet connection. The kit is written in French; Claude Code uses it in any language.",
       "kindLabel": "Your project",
-      "consent": "I ask for the exchange to start as soon as I pay, and I acknowledge that I lose my right of withdrawal once the service has been fully performed.",
-      "redirect": "You’ll be redirected to Stripe to pay securely. There, you’ll give your language, your project and your TikTok handle.",
+      "consent": "I ask to receive the kit as soon as I pay, and I expressly waive my right of withdrawal once the kit has been sent.",
+      "redirect": "You’ll be redirected to Stripe to pay securely. I then send you the kit by email, within 24 hours.",
       "other": "Rather have me make it? See the options"
     },
     "up": {
@@ -468,27 +469,27 @@
       "help": "Nothing received? Check your spam and Promotions tab, then write to me at {contact}."
     },
     "guide": {
-      "lead": "Here’s exactly how our exchange works.",
+      "lead": "Here’s how to get your kit.",
       "steps": [
         {
           "t": "Your receipt and invoice",
-          "d": "Stripe emails you your receipt and invoice: they confirm your payment. I start as soon as your payment is confirmed on Stripe."
+          "d": "Stripe emails you your receipt and invoice: they confirm your payment."
         },
         {
-          "t": "I read your project",
-          "d": "Based on what you wrote on the payment page: your language, your project and your TikTok handle."
+          "t": "The kit by email",
+          "d": "I send it from {contact}, to the address you paid with, within 24 hours."
         },
         {
-          "t": "My reply, almost immediately",
-          "d": "I write to you personally as soon as I get your order: as a direct message on TikTok if you chose it, otherwise from {contact}, at the email address you used to pay. You’ll find the method, the tools that fit your level and {prompts} example prompts for your project."
+          "t": "Your Claude Code installs the kit",
+          "d": "Unzip the file and follow the LISEZ-MOI (read-me): your Claude Code installs the kit and renders a demo video for you."
         },
         {
-          "t": "Your questions",
-          "d": "Just reply to my message: {followUpsIncluded} for your questions, within {followUpDays} days."
+          "t": "A question?",
+          "d": "Just reply to the email, I’ll help you."
         }
       ],
-      "tip": "By email: add {contact} to your contacts. On TikTok: check your message requests too.",
-      "help": "Nothing yet? Check your spam, your Promotions tab and your TikTok message requests, then email me at {contact}."
+      "tip": "Add {contact} to your contacts so the email gets through.",
+      "help": "Nothing after 24 hours? Check your spam and Promotions tab, then email me at {contact}."
     }
   },
   "legal": {

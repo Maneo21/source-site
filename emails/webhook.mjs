@@ -213,7 +213,8 @@ function status(env) {
       // quatre offres = quatre liens de paiement : un filtre qui en oublie un ferait ignorer ses commandes
       'STRIPE_PAYMENT_LINK (facultatif, filtre des liens de paiement)': links ? `${links} lien${links > 1 ? 's' : ''} accepté${links > 1 ? 's' : ''}${links < 4 ? ' · ATTENTION : il en faut quatre, un par offre' : ''}` : 'absent : tous les liens de paiement du compte sont acceptés'
     },
-    formules: 'Kit Motion 3D · Pro Studio · Premium'
+    formules: 'Kit Motion 3D · Pro Studio · Premium',
+    devis: 'liens marqués offre=devis dans Stripe : aucun e-mail automatique'
   });
 }
 
@@ -243,6 +244,8 @@ export async function handle(request, env = {}, deps = {}) {
   // STRIPE_PAYMENT_LINK (facultatif) peut contenir plusieurs identifiants, séparés par une virgule : un par formule.
   const wanted = clean(env.STRIPE_PAYMENT_LINK).split(/[\s,;]+/).filter(Boolean);
   if (session.mode !== 'payment' || !session.payment_link || (wanted.length && !wanted.includes(session.payment_link))) return ignored('autre produit');
+  // Paiement sur devis : le lien porte la métadonnée offre=devis dans Stripe. Aucun e-mail automatique, le suivi se fait à la main.
+  if (norm(session.metadata?.offre || session.metadata?.offer).trim() === 'devis') return ignored('paiement sur devis : pas d’e-mail automatique');
   if (session.payment_status !== 'paid') return ignored('paiement pas encore encaissé');
   if (!clean(env.POSTMARK_TOKEN)) return json(500, { ok: false, erreur: 'Variable POSTMARK_TOKEN manquante dans Cloudflare.' });
 

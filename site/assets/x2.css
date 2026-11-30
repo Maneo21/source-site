@@ -374,3 +374,12 @@
 .hg-new { flex: none; padding: 3px 7px 2px; border-radius: 999px; background: var(--acc); color: var(--acc-ink); font: 800 10px/1.2 var(--f-d); font-style: normal; letter-spacing: .06em; text-transform: uppercase; }
 .ho-guide .hg-s { font-size: 12px; line-height: 1.25; color: var(--ink2); }
 @media (max-width: 560px) { .ho-guide .hg-s { display: none; } .hg-n b { white-space: nowrap; } .hg-new { padding: 2px 6px 1px; font-size: 9px; } }
+
+/* 30 nov. — ligne du haut : 4 pubs clients verticales (la BMW passe en bas, à la place de la canette) */
+@media (min-width: 761px) {
+  .x2 .wtop4 { height: auto; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .x2 .wtop4 .vclient { height: auto; aspect-ratio: 9 / 16; }
+}
+@media (max-width: 760px) {
+  .x2 .wwork [data-play="atlas"], .x2 .wwork [data-xpv="atlas"], .x2 .wwork [data-pv="atlas"], .x2 .wwork [data-play="txm"], .x2 .wwork [data-xpv="txm"], .x2 .wwork [data-pv="txm"] { order: 2; }
+}

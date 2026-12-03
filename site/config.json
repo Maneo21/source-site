@@ -9,12 +9,12 @@
   "proof": [
     {
       "value": {
-        "fr": "Plus de 50",
-        "en": "50+"
+        "fr": "+100",
+        "en": "100+"
       },
       "label": {
-        "fr": "clients satisfaits en 2 semaines",
-        "en": "happy clients in 2 weeks"
+        "fr": "entreprises ont déjà leur pub. Et vous ?",
+        "en": "businesses already have their ad. You?"
       },
       "icon": "users"
     }

@@ -49,11 +49,12 @@
     "learn": "You want to learn",
     "compare": "Compare the options",
     "learnShort": "Motion 3D Kit",
-    "choose": "Choose {name} · {price}",
+    "choose": "Order {name} · {price}",
     "safeShort": "Secured by Stripe",
     "l1": "Ads that look",
     "l2": "high-end.",
-    "l3": "Within reach."
+    "l3": "Within reach.",
+    "contactTop": "Contact me here"
   },
   "video": {
     "play": "Watch with sound",
@@ -104,7 +105,7 @@
     "studio": {
       "name": "Premium",
       "badge": "To stand out",
-      "heroBadge": "Most advanced",
+      "heroBadge": "Order now",
       "tag": "A complete world with insane detail, built for your brand.",
       "cta": "Choose Premium",
       "items": [
@@ -114,8 +115,8 @@
         "Every format: vertical, square, landscape",
         "Available to talk about your project, by email or TikTok DM"
       ],
-      "sum": "{videos} of up to {videoSeconds} s · highly advanced 3D · insane detail · several scenes · every format · {revisions} · {deliveryHours} h",
-      "mini": "Top-tier 3D\ncrazy detail\n{videoSeconds} s"
+      "sum": "{videos} of up to {videoSeconds} s · several scenes · every format · {revisions} · {deliveryHours} h",
+      "mini": "Top-tier 3D\ninsane detail\nup to {videoSeconds} s"
     },
     "pro": {
       "name": "Pro Studio",
@@ -151,21 +152,21 @@
       "heroBadge": "Start here"
     },
     "compare": {
-      "title": "Compare the three options",
+      "title": "Compare the options",
       "rows": [
         {
           "l": "For whom",
           "essentielle": "To start, small budget",
           "pro": "Start here, with a studio finish",
           "studio": "To stand out",
-          "campagne": "For a full campaign"
+          "campagne": "For a special request or a real business promotion"
         },
         {
           "l": "In one sentence",
           "essentielle": "A real, polished, punchy ad at a small price",
           "pro": "More detail, more impact",
           "studio": "A complete world with insane detail",
-          "campagne": "Several ads designed together, for all your communication"
+          "campagne": "One or more videos designed for your communication"
         },
         {
           "l": "3D",
@@ -216,24 +217,29 @@
     "trioHint": "Tap an option to see everything it includes",
     "launchHero": "Essentielle: launch price",
     "campagne": {
-      "name": "Campaign",
+      "name": "Pro project",
       "price": "On quote",
-      "heroBadge": "Several videos",
-      "mini": "All formats\n& platforms",
-      "sum": "Several videos · all formats · price on quote",
-      "cta": "Request a quote",
+      "heroBadge": "Special request",
+      "mini": "Business\npromotion\nall formats",
+      "sum": "For your business · all formats · one or more videos · quick reply",
+      "cta": "Get a quote on WhatsApp",
       "pick": "Get a quote",
       "devis": {
-        "title": "Let’s talk about your campaign",
-        "text": "Several videos, a campaign, every format: tell me about your project and I’ll get back to you quickly with a quote.",
+        "title": "Let’s talk about your project",
+        "text": "A special request, a real promotion for your business, one or more videos: tell me about your project and I’ll quickly reply with a quote.",
         "wa": "WhatsApp",
         "mail": "Email",
         "tel": "Call",
         "note": "Once the quote is accepted, you receive your invoice with a secure Stripe payment link.",
-        "waText": "Hello, I’d like a quote for a video campaign (several videos).",
-        "mailSubject": "Quote request · video campaign",
-        "mailBody": "Hello,\n\nI’d like a quote for a video campaign.\n\nCompany or brand:\nNumber of videos:\nFormats:\nTarget date:\n\nThank you!"
-      }
+        "waText": "Hello, I’d like a quote for a video for my business.",
+        "mailSubject": "Quote request · video for my business",
+        "mailBody": "Hello,\n\nI’d like a quote for a video for my business.\n\nBusiness or brand:\nWhat I want to highlight:\nNumber of videos:\nFormats:\nPreferred date:\n\nThank you!"
+      },
+      "orMail": "Or by email"
+    },
+    "pick": {
+      "on": "Selected",
+      "off": "Choose"
     }
   },
   "trust": {
@@ -291,7 +297,7 @@
         },
         {
           "t": "I make it, I deliver",
-          "d": "Within 48 hours, by email. Then your revisions to adjust a detail."
+          "d": "Within 48 hours, by email or WhatsApp. Then your revisions to adjust a detail."
         }
       ]
     },
@@ -381,7 +387,7 @@
   },
   "sticky": {
     "cta": "Choose my option",
-    "note": "Start here: Pro Studio at {tiers.pro.priceTier} · delivered in {tiers.pro.deliveryHours} h"
+    "note": "Premium at {tiers.studio.priceTier} · delivered in {tiers.studio.deliveryHours} h · or on quote"
   },
   "sheet": {
     "kicker": "Summary",
@@ -419,7 +425,7 @@
           "studio": "A scrolling website with 3D effects, in several sections. I put it online; the domain name is not included."
         }
       },
-      "ship": "Delivered by email, within {deliveryHours} hours",
+      "ship": "Delivered by email or WhatsApp, within {deliveryHours} hours",
       "consent": "I ask for the work to start as soon as I pay, and I acknowledge that I lose my right of withdrawal once my creation has been fully delivered.",
       "redirect": "You’ll be redirected to Stripe to pay securely. Right after, you’ll get an email: reply to it to give me the details of your project.",
       "other": "Rather do it yourself? The Motion 3D Kit"
@@ -459,7 +465,7 @@
         },
         {
           "t": "Your creation, within {deliveryHours} hours",
-          "d": "I deliver it by email, from {contact}, to the address used for payment. After that, {revisionsIncluded} within {revisionDays} days: just reply to my message."
+          "d": "I deliver it by email, from {contact}, to the address used for payment, or by WhatsApp if you prefer. After that, {revisionsIncluded} within {revisionDays} days: just reply to my message."
         }
       ],
       "send": "Describe my project by email",

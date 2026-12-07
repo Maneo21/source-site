@@ -109,3 +109,48 @@
     if (amounts.length) { const m = Math.min(...amounts); $$('[data-price-from]').forEach(el => { el.textContent = `dès ${m % 100 ? (m / 100).toFixed(2).replace('.', ',') : m / 100}${NB}€`; }); }
   }).catch(() => {});
 })();
+
+/* ---------- 6 déc. 2026 — les deux offres de l'accueil : vidéo 3D en fond, inclinaison 3D au survol, éclat au choix ---------- */
+// La vidéo (extrait muet déjà présent dans « Pubs studio ») remplace l'image fixe une fois la page chargée, seulement si elle peut
+// tourner sans risque : jamais dans le navigateur de TikTok ni sur la page TikTok au téléphone (voie sûre), ni en mouvement réduit
+// ou en économie de données. Elle s'arrête quand les cases sortent de l'écran ou que le lecteur s'ouvre.
+(() => {
+  const cards = [...document.querySelectorAll('.trio-hero.duo .tri')];
+  if (!cards.length) return;
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const TT = /BytedanceWebview|musical_ly|trill_|TikTok/i.test(navigator.userAgent) || /[?&]tiktok=1(&|$)/.test(location.search);
+  const COARSE = matchMedia('(hover: none) and (pointer: coarse)').matches;
+  const SAFE = TT || (document.body.classList.contains('pub') && COARSE) || RM || navigator.connection?.saveData;
+  const vids = cards.map(c => c.querySelector('video.tri-vid')).filter(Boolean);
+  const player = document.getElementById('player');
+  let inView = true;
+  const play = v => { if (!v.getAttribute('src') || !inView || document.hidden || (player && !player.hidden)) return; const p = v.play(); if (p) p.catch(() => {}); };
+  if (!SAFE && vids.length) {
+    const start = () => setTimeout(() => vids.forEach(v => {
+      v.addEventListener('playing', () => v.classList.add('on'), { once: true });
+      v.src = v.dataset.triSrc; v.load(); play(v);
+    }), 700);
+    if (document.readyState === 'complete') start(); else addEventListener('load', start, { once: true });
+    const box = document.querySelector('.hero-offers');
+    if (box) new IntersectionObserver(es => { inView = es[0].isIntersecting; vids.forEach(v => inView ? play(v) : v.pause()); }, { threshold: .05 }).observe(box);
+    document.addEventListener('visibilitychange', () => vids.forEach(v => document.hidden ? v.pause() : play(v)));
+    if (player) new MutationObserver(() => vids.forEach(v => player.hidden ? play(v) : v.pause())).observe(player, { attributes: true, attributeFilter: ['hidden'] });
+  }
+  // éclat lumineux quand on choisit une offre
+  cards.forEach(c => c.addEventListener('click', () => { c.classList.remove('burst'); void c.offsetWidth; c.classList.add('burst'); setTimeout(() => c.classList.remove('burst'), 800); }));
+  // ordinateur : la case s'incline vers la souris et un reflet suit le curseur
+  if (RM || !matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  cards.forEach(c => {
+    let raf = 0;
+    c.addEventListener('pointermove', e => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        c.style.setProperty('--rx', `${((.5 - y) * 9).toFixed(2)}deg`); c.style.setProperty('--ry', `${((x - .5) * 11).toFixed(2)}deg`);
+        c.style.setProperty('--mx', `${(x * 100).toFixed(1)}%`); c.style.setProperty('--my', `${(y * 100).toFixed(1)}%`);
+        c.classList.add('tilting');
+      });
+    });
+    c.addEventListener('pointerleave', () => { cancelAnimationFrame(raf); c.classList.remove('tilting'); c.style.setProperty('--rx', '0deg'); c.style.setProperty('--ry', '0deg'); });
+  });
+})();

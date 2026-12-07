@@ -383,3 +383,244 @@
 @media (max-width: 760px) {
   .x2 .wwork [data-play="atlas"], .x2 .wwork [data-xpv="atlas"], .x2 .wwork [data-pv="atlas"], .x2 .wwork [data-play="txm"], .x2 .wwork [data-xpv="txm"], .x2 .wwork [data-pv="txm"] { order: 2; }
 }
+
+/* 6 déc. 2026 — deux cases : Premium 99 € (commande directe) + Projet pro (sur devis, WhatsApp) ; contact en haut de l'accueil */
+.trio-hero.duo { grid-template-columns: 1.22fr 1fr; gap: 10px; }
+.trio-hero.duo .tri-devis .tri-m { min-height: 0; }
+.ho-cta .ic-wa { display: none; width: 20px; height: 20px; margin-right: 2px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.hero-offers.is-devis .ho-cta .ic-wa { display: inline-block; }
+.hero-offers.is-devis .ho-cta .ic-go { display: none; }
+.ho-mail { display: inline-flex; align-items: center; gap: 6px; color: var(--ink2); text-decoration: underline; text-decoration-color: rgba(242, 239, 233, .3); text-underline-offset: 3px; }
+.ho-mail svg { width: 14px; height: 14px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.hero-offers:not(.is-devis) .ho-mail, .hero-offers.is-devis .ho-safe { display: none; }
+.sw.sw1 { display: none !important; }
+.qband-top { margin: 0 0 14px; }
+.qband-top .qbd-call { padding: 0 16px; box-shadow: 0 12px 30px -14px rgba(210, 255, 77, .7); }
+@media (max-width: 459px) {
+  .qband-top { padding-left: 14px; }
+  .qband-top .qband-t { display: block; font-size: 13.5px; }
+  .qband-top .qband-l { flex: none; margin-left: auto; }
+  .qband-top .qbd-call { flex: none; padding: 0 14px; }
+  .qband-top .qbd-mail { flex: none; width: 40px; padding: 0; }
+  .qband-top .qbd-mail span { display: none; }
+}
+@media (max-width: 339px) { .qband-top .qband-t { display: none; } .qband-top .qband-l { flex: 1; margin-left: 0; } .qband-top .qbd-call { flex: 1; } }
+@media (max-width: 359px) { .hero-offers.is-devis .ho-cta { font-size: 15px; } .hero-offers.is-devis .ho-cta .ic-wa { width: 18px; height: 18px; } }
+/* comparatif à deux colonnes (Premium + Projet pro) */
+@media (max-width: 620px) { .cmp tr { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.cmp { min-width: 0; }
+@media (min-width: 621px) { .cmp tbody th { width: 34%; } }
+/* 6 déc. (2) — les deux offres : même taille, pleine largeur, plus premium */
+.trio-hero.duo { grid-template-columns: 1fr 1fr; align-items: stretch; gap: 10px; padding-top: 14px; }
+.trio-hero.duo .tri { align-content: start; gap: 0; padding: 22px 10px 14px; border-radius: 22px; transform: none; background: radial-gradient(120% 70% at 50% 0%, rgba(242, 239, 233, .07), transparent 60%), linear-gradient(180deg, rgba(24, 24, 27, .9), rgba(12, 12, 14, .92)); }
+.trio-hero.duo .tri.is-main { background: radial-gradient(120% 75% at 50% 0%, rgba(210, 255, 77, .16), transparent 62%), linear-gradient(180deg, rgba(27, 33, 11, .95), rgba(12, 13, 9, .95)); }
+.trio-hero.duo .tri:active { transform: scale(.98); }
+.trio-hero.duo .tri-n { font: 700 15px/1 var(--f-d); letter-spacing: -.01em; color: var(--ink); }
+.trio-hero.duo .tri-p { margin-top: 8px; min-height: 38px; align-content: center; }
+.trio-hero.duo .tri.is-main .tri-p > span { font-size: 38px; color: var(--acc); text-shadow: 0 0 26px rgba(210, 255, 77, .35); }
+.trio-hero.duo .tri-devis .tri-p > span { font-size: 25px; line-height: 38px; color: var(--ink); }
+.trio-hero.duo .tri-m { width: 100%; min-height: 0; margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(242, 239, 233, .1); font: 500 11px/1.45 var(--f-m); letter-spacing: .01em; color: var(--ink2); }
+.trio-hero.duo .tri.is-main .tri-m { border-top-color: rgba(210, 255, 77, .24); }
+.trio-hero.duo .tri.sel:not(.is-main) { border-color: var(--acc); box-shadow: 0 0 0 1px var(--acc), 0 24px 50px -26px rgba(210, 255, 77, .65); background: radial-gradient(120% 75% at 50% 0%, rgba(210, 255, 77, .12), transparent 62%), linear-gradient(180deg, rgba(24, 27, 16, .95), rgba(12, 12, 14, .95)); }
+.trio-hero.duo .tri.is-main.sel { box-shadow: 0 26px 60px -26px rgba(210, 255, 77, .6); }
+.trio-hero.duo .tri.is-main:not(.sel) { box-shadow: none; }
+.trio-hero.duo .tri.is-main:not(.sel)::after { opacity: .35; }
+.trio-hero.duo .tri:not(.sel) .tri-n, .trio-hero.duo .tri:not(.sel) .tri-m { color: var(--ink3); }
+.trio-hero.duo .tri-badge { top: -10px; padding: 5px 10px; font-size: 9px; }
+.trio-hero.duo .tri-badge2 { top: -10px; padding: 5px 9px; font-size: 8.5px; letter-spacing: .06em; }
+.hero-offers .ho-sum { min-height: 62px; }
+@media (min-width: 1000px) { .trio-hero.duo { gap: 12px; } .trio-hero.duo .tri { padding: 24px 14px 16px; } .trio-hero.duo .tri-m { font-size: 11.5px; } .trio-hero.duo .tri-badge2 { font-size: 9px; } }
+@media (max-width: 380px) { .trio-hero.duo .tri.is-main .tri-p > span { font-size: 32px; } .trio-hero.duo .tri-devis .tri-p > span { font-size: 22px; } .trio-hero.duo .tri-badge2 { padding: 4px 6px; font-size: 7.5px; letter-spacing: .03em; } .trio-hero.duo .tri-m { font-size: 10px; } }
+@media (max-width: 999px) and (max-height: 660px) { .trio-hero.duo .tri { padding: 18px 8px 11px; } .trio-hero.duo .tri-m { margin-top: 8px; padding-top: 8px; } }
+.hero-offers.is-devis .ho-cta { justify-content: center; gap: 10px; }
+/* 6 déc. (3) — les deux offres au niveau « studio » : contour lumineux animé, reflet qui passe, étincelles, halo, prix en dégradé, icônes */
+.trio-hero.duo .tri-fx { position: absolute; inset: 0; z-index: -1; overflow: hidden; border-radius: inherit; pointer-events: none; }
+.trio-hero.duo .tri-fx::before { content: ""; position: absolute; inset: -20% -60%; background: linear-gradient(105deg, transparent 38%, rgba(255, 255, 255, .13) 48%, rgba(255, 255, 255, .03) 53%, transparent 62%); transform: translateX(-60%); animation: trisweep 6s cubic-bezier(.4, 0, .2, 1) infinite; }
+.trio-hero.duo .tri.is-main .tri-fx::before { background: linear-gradient(105deg, transparent 38%, rgba(226, 255, 150, .2) 48%, rgba(226, 255, 150, .05) 53%, transparent 62%); }
+.trio-hero.duo .tri-devis .tri-fx::before { animation-delay: 3s; }
+@keyframes trisweep { 0%, 55% { transform: translateX(-60%); } 85%, 100% { transform: translateX(60%); } }
+.trio-hero.duo .tri-glow { position: absolute; left: 50%; top: 18%; width: 120%; aspect-ratio: 1.6; translate: -50% -30%; border-radius: 50%; background: radial-gradient(closest-side, rgba(242, 239, 233, .12), transparent); animation: triglow 4.5s ease-in-out infinite alternate; }
+.trio-hero.duo .tri.is-main .tri-glow { background: radial-gradient(closest-side, rgba(210, 255, 77, .26), transparent); }
+.trio-hero.duo .tri-devis.sel .tri-glow { background: radial-gradient(closest-side, rgba(210, 255, 77, .18), transparent); }
+@keyframes triglow { from { opacity: .55; scale: .92; } to { opacity: 1; scale: 1.06; } }
+.trio-hero.duo .tri-spark { position: absolute; inset: 0; background-image: radial-gradient(1.3px 1.3px at 14% 22%, rgba(255, 255, 255, .95), transparent), radial-gradient(1px 1px at 82% 16%, rgba(255, 255, 255, .8), transparent), radial-gradient(1.5px 1.5px at 72% 64%, rgba(255, 255, 255, .7), transparent), radial-gradient(1px 1px at 26% 78%, rgba(255, 255, 255, .75), transparent), radial-gradient(1.2px 1.2px at 50% 40%, rgba(255, 255, 255, .5), transparent), radial-gradient(1px 1px at 90% 86%, rgba(255, 255, 255, .6), transparent); animation: trispark 3.6s ease-in-out infinite alternate; }
+.trio-hero.duo .tri.is-main .tri-spark { background-image: radial-gradient(1.4px 1.4px at 14% 22%, rgba(226, 255, 150, 1), transparent), radial-gradient(1px 1px at 82% 16%, rgba(226, 255, 150, .9), transparent), radial-gradient(1.6px 1.6px at 74% 62%, rgba(210, 255, 77, .85), transparent), radial-gradient(1px 1px at 24% 80%, rgba(226, 255, 150, .8), transparent), radial-gradient(1.2px 1.2px at 52% 38%, rgba(255, 255, 255, .6), transparent), radial-gradient(1px 1px at 90% 86%, rgba(210, 255, 77, .7), transparent); }
+.trio-hero.duo .tri-devis .tri-spark { animation-delay: -1.8s; opacity: .7; }
+@keyframes trispark { from { opacity: .25; transform: translateY(3px); } to { opacity: 1; transform: translateY(-3px); } }
+/* contour animé argenté pour « Projet pro » (citron quand elle est choisie) */
+.trio-hero.duo .tri-devis { border-color: transparent; }
+.trio-hero.duo .tri-devis::after { content: ""; position: absolute; inset: -1px; z-index: -1; padding: 1.3px; border-radius: inherit; background: conic-gradient(from var(--ang), rgba(242, 239, 233, .12), rgba(242, 239, 233, .7) 18%, rgba(242, 239, 233, .12) 36%, rgba(242, 239, 233, .12) 64%, rgba(242, 239, 233, .7) 82%, rgba(242, 239, 233, .12)); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; animation: tierspin 7s linear infinite reverse; pointer-events: none; }
+.trio-hero.duo .tri-devis.sel::after { padding: 1.5px; background: conic-gradient(from var(--ang), rgba(210, 255, 77, .25), var(--acc) 18%, rgba(210, 255, 77, .25) 36%, rgba(210, 255, 77, .25) 64%, var(--acc) 82%, rgba(210, 255, 77, .25)); }
+.trio-hero.duo .tri.sel:not(.is-main) { border-color: transparent; box-shadow: 0 24px 54px -24px rgba(210, 255, 77, .6); }
+.trio-hero.duo .tri-devis:not(.sel) { background: radial-gradient(120% 70% at 50% 0%, rgba(242, 239, 233, .09), transparent 60%), linear-gradient(160deg, rgba(36, 36, 40, .94), rgba(14, 14, 16, .96) 55%, rgba(22, 22, 25, .94)); }
+/* nom + icône sur la même ligne */
+.trio-hero.duo .tri-head { display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+.trio-hero.duo .tri-ic { display: grid; place-items: center; width: 22px; height: 22px; border-radius: 7px; flex: none; }
+.trio-hero.duo .tri-ic svg { width: 14px; height: 14px; }
+.trio-hero.duo .tri.is-main .tri-ic { background: rgba(210, 255, 77, .16); box-shadow: inset 0 0 0 1px rgba(210, 255, 77, .4); }
+.trio-hero.duo .tri.is-main .tri-ic svg { fill: var(--acc); }
+.trio-hero.duo .tri-devis .tri-ic { background: rgba(242, 239, 233, .08); box-shadow: inset 0 0 0 1px rgba(242, 239, 233, .25); }
+.trio-hero.duo .tri-devis .tri-ic svg { fill: none; stroke: var(--ink); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.trio-hero.duo .tri-devis.sel .tri-ic { background: rgba(210, 255, 77, .14); box-shadow: inset 0 0 0 1px rgba(210, 255, 77, .45); }
+.trio-hero.duo .tri-devis.sel .tri-ic svg { stroke: var(--acc); }
+.trio-hero.duo .tri:not(.sel) .tri-n { color: var(--ink2); }
+.trio-hero.duo .tri:not(.sel) .tri-m { color: var(--ink2); opacity: .8; }
+/* prix en dégradé : citron pour la Premium, argent pour le devis */
+.trio-hero.duo .tri.is-main .tri-p > span { background: linear-gradient(180deg, #F7FFDC 0%, var(--acc) 52%, #A9D62A 100%); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; filter: drop-shadow(0 0 16px rgba(210, 255, 77, .35)); }
+.trio-hero.duo .tri-devis .tri-p > span { background: linear-gradient(180deg, #FFFFFF 0%, #E4E1DA 45%, #9A968D 100%); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 2px 10px rgba(0, 0, 0, .5)); }
+.trio-hero.duo .tri-devis.sel .tri-p > span { background: linear-gradient(180deg, #FFFFFF 0%, #F2FFD0 50%, var(--acc) 100%); -webkit-background-clip: text; background-clip: text; }
+/* étiquette du devis : verre argenté, citron quand elle est choisie */
+.trio-hero.duo .tri-devis .tri-badge2 { background: linear-gradient(180deg, #2B2B30, #141417); color: #EEEBE4; box-shadow: inset 0 0 0 1px rgba(242, 239, 233, .32), 0 6px 16px -8px rgba(0, 0, 0, .8); }
+.trio-hero.duo .tri-devis.sel .tri-badge2 { background: rgba(14, 14, 16, .96); color: var(--acc); box-shadow: inset 0 0 0 1px rgba(210, 255, 77, .6), 0 6px 18px -6px rgba(210, 255, 77, .5); }
+.trio-hero.duo .tri-m { color: var(--ink2); }
+@media (prefers-reduced-motion: reduce) { .trio-hero.duo .tri-fx::before, .trio-hero.duo .tri-glow, .trio-hero.duo .tri-spark, .trio-hero.duo .tri-devis::after { animation: none; } }
+@media (min-width: 1000px) { .hero-offers .ho-sum { gap: 5px; } .hero-offers .ho-sum span { padding: 0 9px; font-size: 12px; } }
+/* 6 déc. (4) — vraies images 3D animées dans les cases, DA noir + citron pour les deux offres, jamais de case grise */
+.trio-hero.duo .tri-bg { position: absolute; inset: -6%; background: var(--img) center 35% / cover no-repeat; transform-origin: 50% 40%; animation: tribg 16s ease-in-out infinite alternate; transition: filter .5s var(--ease-o); }
+.trio-hero.duo .tri-devis .tri-bg { background-position: 30% 60%; animation-duration: 19s; animation-direction: alternate-reverse; }
+@keyframes tribg { from { transform: scale(1.02) translate3d(0, 0, 0); } to { transform: scale(1.16) translate3d(-3%, -2%, 0); } }
+.trio-hero.duo .tri-bg::after { content: ""; position: absolute; inset: 0; background: radial-gradient(110% 70% at 50% 0%, rgba(210, 255, 77, .2), transparent 60%), linear-gradient(180deg, rgba(10, 12, 6, .5) 0%, rgba(9, 10, 6, .74) 42%, rgba(7, 8, 6, .93) 100%); }
+.trio-hero.duo .tri-devis .tri-bg::after { background: radial-gradient(110% 70% at 50% 0%, rgba(210, 255, 77, .14), transparent 60%), linear-gradient(180deg, rgba(9, 10, 8, .52) 0%, rgba(8, 9, 8, .76) 42%, rgba(6, 7, 6, .94) 100%); }
+.trio-hero.duo .tri.sel .tri-bg { filter: brightness(1.08) saturate(1.15); }
+.trio-hero.duo .tri:not(.sel) .tri-bg { filter: brightness(.85) saturate(1.05); }
+.trio-hero.duo .tri, .trio-hero.duo .tri-devis:not(.sel), .trio-hero.duo .tri.sel:not(.is-main) { background: #0C0D0A; }
+/* contour : citron pour les deux, plus fort sur la case choisie */
+.trio-hero.duo .tri-devis::after, .trio-hero.duo .tri.is-main::after { padding: 1.5px; background: conic-gradient(from var(--ang), rgba(210, 255, 77, .14), rgba(210, 255, 77, .75) 18%, rgba(210, 255, 77, .14) 36%, rgba(210, 255, 77, .14) 64%, rgba(210, 255, 77, .75) 82%, rgba(210, 255, 77, .14)); opacity: .55; }
+.trio-hero.duo .tri.sel::after { background: conic-gradient(from var(--ang), rgba(210, 255, 77, .3), var(--acc) 18%, rgba(210, 255, 77, .3) 36%, rgba(210, 255, 77, .3) 64%, var(--acc) 82%, rgba(210, 255, 77, .3)); opacity: 1; }
+.trio-hero.duo .tri.is-main:not(.sel)::after { opacity: .55; }
+.trio-hero.duo .tri.sel { box-shadow: 0 0 0 1px rgba(210, 255, 77, .25), 0 26px 60px -24px rgba(210, 255, 77, .65); }
+.trio-hero.duo .tri:not(.sel) { box-shadow: 0 18px 40px -26px rgba(0, 0, 0, .9); }
+/* textes : jamais éteints */
+.trio-hero.duo .tri-n, .trio-hero.duo .tri:not(.sel) .tri-n { color: #fff; text-shadow: 0 1px 10px rgba(0, 0, 0, .7); }
+.trio-hero.duo .tri-m, .trio-hero.duo .tri:not(.sel) .tri-m { color: rgba(242, 239, 233, .86); opacity: 1; text-shadow: 0 1px 8px rgba(0, 0, 0, .8); }
+.trio-hero.duo .tri-m { border-top-color: rgba(210, 255, 77, .22); }
+/* prix en relief : dégradé + ombre portée + lueur */
+.trio-hero.duo .tri.is-main .tri-p > span { filter: drop-shadow(0 1px 0 rgba(0, 0, 0, .55)) drop-shadow(0 8px 14px rgba(0, 0, 0, .55)) drop-shadow(0 0 18px rgba(210, 255, 77, .4)); }
+.trio-hero.duo .tri-devis .tri-p > span, .trio-hero.duo .tri-devis.sel .tri-p > span { background: linear-gradient(180deg, #FFFFFF 0%, #F3FFD2 48%, #CDEB6B 100%); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 1px 0 rgba(0, 0, 0, .55)) drop-shadow(0 8px 14px rgba(0, 0, 0, .55)) drop-shadow(0 0 14px rgba(210, 255, 77, .25)); }
+/* icône et étiquette du devis : famille citron aussi */
+.trio-hero.duo .tri-devis .tri-ic { background: rgba(210, 255, 77, .12); box-shadow: inset 0 0 0 1px rgba(210, 255, 77, .4); }
+.trio-hero.duo .tri-devis .tri-ic svg { stroke: var(--acc); }
+.trio-hero.duo .tri-devis .tri-badge2, .trio-hero.duo .tri-devis.sel .tri-badge2 { background: rgba(10, 11, 8, .96); color: var(--acc); box-shadow: inset 0 0 0 1px rgba(210, 255, 77, .55), 0 6px 18px -6px rgba(210, 255, 77, .45); }
+.trio-hero.duo .tri-glow { mix-blend-mode: screen; }
+@media (hover: hover) { .trio-hero.duo .tri { transition: transform .45s var(--ease-o), box-shadow .45s var(--ease-o); } .trio-hero.duo .tri:hover { transform: translateY(-3px); } .trio-hero.duo .tri:hover .tri-bg { filter: brightness(1.12) saturate(1.2); } }
+@media (prefers-reduced-motion: reduce) { .trio-hero.duo .tri-bg { animation: none; } }
+/* images plus présentes (le voile laisse voir la 3D, le texte garde son ombre) */
+.trio-hero.duo .tri-bg::after { background: radial-gradient(110% 70% at 50% 0%, rgba(210, 255, 77, .16), transparent 60%), linear-gradient(180deg, rgba(10, 12, 6, .12) 0%, rgba(9, 10, 6, .42) 40%, rgba(7, 8, 6, .86) 100%); }
+.trio-hero.duo .tri-devis .tri-bg::after { background: radial-gradient(110% 70% at 50% 0%, rgba(210, 255, 77, .1), transparent 60%), linear-gradient(180deg, rgba(9, 10, 8, .14) 0%, rgba(8, 9, 8, .46) 40%, rgba(6, 7, 6, .88) 100%); }
+.trio-hero.duo .tri.sel .tri-bg { filter: brightness(1.15) saturate(1.2) contrast(1.05); }
+.trio-hero.duo .tri:not(.sel) .tri-bg { filter: brightness(.92) saturate(1.1); }
+.trio-hero.duo .tri-devis .tri-bg { background-position: 22% 62%; }
+/* 6 déc. (5) — plus vivant : vidéo 3D en fond, laser, éclat au choix, inclinaison 3D au survol */
+.trio-hero.duo .tri-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; opacity: 0; transition: opacity 1.1s var(--ease-o); pointer-events: none; }
+.trio-hero.duo .tri-devis .tri-vid { object-position: 40% 55%; }
+.trio-hero.duo .tri-vid.on { opacity: 1; }
+.trio-hero.duo .tri-bg::after { z-index: 1; }
+.trio-hero.duo .tri-fx::before { animation-duration: 4.2s; }
+.trio-hero.duo .tri-devis .tri-fx::before { animation-delay: 2.1s; }
+.trio-hero.duo .tri-spark { animation-duration: 2.2s; }
+.trio-hero.duo .tri.sel::after { animation-duration: 3.6s; }
+/* laser : un fin trait citron balaie la case choisie */
+.trio-hero.duo .tri-fx::after { content: ""; position: absolute; left: -10%; right: -10%; top: 0; height: 2px; background: linear-gradient(90deg, transparent, rgba(210, 255, 77, .9) 30%, #F4FFD0 50%, rgba(210, 255, 77, .9) 70%, transparent); box-shadow: 0 0 14px 2px rgba(210, 255, 77, .55); opacity: 0; transform: translateY(-10px); }
+.trio-hero.duo .tri.sel .tri-fx::after { animation: trilaser 5.2s cubic-bezier(.5, 0, .3, 1) infinite 1s; }
+@keyframes trilaser { 0% { opacity: 0; transform: translateY(-10px); } 6% { opacity: .85; } 34% { opacity: .55; } 42%, 100% { opacity: 0; transform: translateY(240px); } }
+/* éclat quand on choisit une offre */
+.trio-hero.duo .tri.burst .tri-glow { animation: triburst .8s cubic-bezier(.2, .8, .2, 1); }
+@keyframes triburst { 0% { opacity: .4; scale: .7; } 35% { opacity: 1; scale: 1.5; filter: brightness(1.8); } 100% { opacity: .8; scale: 1; } }
+.trio-hero.duo .tri.burst { animation: tripop .5s cubic-bezier(.2, .9, .3, 1.3); }
+@keyframes tripop { 0% { scale: .96; } 60% { scale: 1.025; } 100% { scale: 1; } }
+/* reflet qui suit la souris */
+.trio-hero.duo .tri-hl { position: absolute; inset: 0; background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 0%), rgba(255, 255, 255, .17), rgba(210, 255, 77, .06) 30%, transparent 55%); opacity: 0; transition: opacity .35s; mix-blend-mode: screen; }
+@media (hover: hover) and (pointer: fine) {
+  .trio-hero.duo .tri, .trio-hero.duo .tri:hover { transform: perspective(820px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateZ(0); transition: transform .6s var(--ease-o), box-shadow .45s var(--ease-o); }
+  .trio-hero.duo .tri.tilting { transition: transform .12s linear, box-shadow .45s var(--ease-o); }
+  .trio-hero.duo .tri:hover .tri-hl { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) { .trio-hero.duo .tri-fx::after, .trio-hero.duo .tri.burst, .trio-hero.duo .tri.burst .tri-glow { animation: none; } }
+/* 6 déc. (6) : fonds sans texte, nets et visibles ; la lisibilité vient des ombres des textes et d'un léger voile local, pas d'un masque */
+.trio-hero.duo .tri-bg::after, .trio-hero.duo .tri-devis .tri-bg::after { background: radial-gradient(80% 42% at 50% 34%, rgba(5, 6, 4, .4), rgba(5, 6, 4, .14) 64%, transparent 100%), linear-gradient(180deg, rgba(5, 6, 4, .2) 0%, transparent 24%, transparent 54%, rgba(5, 6, 4, .5) 80%, rgba(5, 6, 4, .72) 100%); }
+.trio-hero.duo .tri.sel .tri-bg { filter: saturate(1.12) contrast(1.08); }
+.trio-hero.duo .tri:not(.sel) .tri-bg { filter: brightness(.9) saturate(1.06) contrast(1.05); }
+@media (hover: hover) { .trio-hero.duo .tri:hover .tri-bg { filter: brightness(1.05) saturate(1.16) contrast(1.08); } }
+@keyframes tribg { from { transform: scale(1.02) translate3d(0, 0, 0); } to { transform: scale(1.09) translate3d(-2%, -1.5%, 0); } }
+.trio-hero.duo .tri-glow { background: radial-gradient(closest-side, rgba(242, 239, 233, .05), transparent); }
+.trio-hero.duo .tri.is-main .tri-glow { background: radial-gradient(closest-side, rgba(210, 255, 77, .1), transparent); }
+.trio-hero.duo .tri-devis.sel .tri-glow { background: radial-gradient(closest-side, rgba(210, 255, 77, .08), transparent); }
+.trio-hero.duo .tri-n, .trio-hero.duo .tri:not(.sel) .tri-n { color: #fff; text-shadow: 0 1px 1px rgba(0, 0, 0, .9), 0 2px 10px rgba(0, 0, 0, .75), 0 0 24px rgba(0, 0, 0, .55); }
+.trio-hero.duo .tri-m, .trio-hero.duo .tri:not(.sel) .tri-m { color: #F6F4EE; font-weight: 600; opacity: 1; text-shadow: 0 1px 1px rgba(0, 0, 0, .95), 0 1px 8px rgba(0, 0, 0, .85), 0 0 18px rgba(0, 0, 0, .6); }
+.trio-hero.duo .tri.is-main .tri-p > span { filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .9)) drop-shadow(0 4px 12px rgba(0, 0, 0, .7)) drop-shadow(0 0 20px rgba(210, 255, 77, .35)); }
+.trio-hero.duo .tri-devis .tri-p > span, .trio-hero.duo .tri-devis.sel .tri-p > span { filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .9)) drop-shadow(0 4px 12px rgba(0, 0, 0, .7)) drop-shadow(0 0 16px rgba(210, 255, 77, .22)); }
+.trio-hero.duo .tri-ic { -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.trio-hero.duo .tri.is-main .tri-ic, .trio-hero.duo .tri-devis .tri-ic { background: rgba(8, 9, 6, .55); }
+/* 7 déc. : lisibilité des offres. Halo sombre seulement derrière le nom et le prix (le fond reste net et bien visible sur les bords) ; ombres noires au lieu de la lueur citron sous les prix, qui se confondait avec les fonds clairs */
+.trio-hero.duo .tri-bg::after, .trio-hero.duo .tri-devis .tri-bg::after { background: radial-gradient(74% 40% at 50% 38%, rgba(4, 5, 3, .6), rgba(4, 5, 3, .32) 56%, transparent 100%), linear-gradient(180deg, rgba(5, 6, 4, .22) 0%, transparent 22%, transparent 56%, rgba(5, 6, 4, .55) 80%, rgba(5, 6, 4, .78) 100%); }
+.trio-hero.duo .tri.is-main .tri-p > span, .trio-hero.duo .tri-devis .tri-p > span, .trio-hero.duo .tri-devis.sel .tri-p > span { filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .95)) drop-shadow(0 2px 6px rgba(0, 0, 0, .85)) drop-shadow(0 0 16px rgba(0, 0, 0, .75)); }
+.trio-hero.duo .tri-n, .trio-hero.duo .tri:not(.sel) .tri-n { text-shadow: 0 1px 1px rgba(0, 0, 0, .95), 0 2px 8px rgba(0, 0, 0, .85), 0 0 22px rgba(0, 0, 0, .7); }
+/* 7 déc. : nouveau fond de « Projet pro » = pavillon au bord du lac au crépuscule (rendu sans texte de « La maquette »), cadré au centre */
+.trio-hero.duo .tri-devis .tri-vid { object-position: 50% 50%; }
+.trio-hero.duo .tri-devis .tri-bg { background-position: 50% 50%; }
+.trio-hero.duo .tri-devis .tri-bg::after { background: radial-gradient(74% 40% at 50% 38%, rgba(4, 5, 3, .46), rgba(4, 5, 3, .22) 56%, transparent 100%), linear-gradient(180deg, rgba(5, 6, 4, .16) 0%, transparent 22%, transparent 58%, rgba(5, 6, 4, .45) 82%, rgba(5, 6, 4, .7) 100%); }
+.trio-hero.duo .tri-devis:not(.sel) .tri-bg { filter: brightness(1.06) saturate(1.12) contrast(1.05); }
+.trio-hero.duo .tri-devis.sel .tri-bg { filter: brightness(1.12) saturate(1.16) contrast(1.06); }
+@media (hover: hover) { .trio-hero.duo .tri-devis:hover .tri-bg { filter: brightness(1.16) saturate(1.18) contrast(1.06); } }
+/* 7 déc. (2) : relief des deux offres. Chaque case devient une plaque posée sur le panneau : tranche de 5 px, arêtes éclairées en haut et à gauche, côté droit dans l'ombre, ombre portée */
+.trio-hero.duo .tri::before { content: ""; position: absolute; inset: 0; z-index: 2; border-radius: inherit; pointer-events: none;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), inset 0 2px 6px -2px rgba(255, 255, 255, .1), inset 3px 0 6px -3px rgba(255, 255, 255, .14), inset -3px 0 7px -3px rgba(0, 0, 0, .6), inset 0 -2px 0 rgba(0, 0, 0, .45), inset 0 -10px 14px -10px rgba(0, 0, 0, .6); }
+.trio-hero.duo .tri:not(.sel) { box-shadow: 0 1px 0 #24262a, 0 2px 0 #1d1f22, 0 3px 0 #17181b, 0 4px 0 #121315, 0 5px 0 #0d0e10, 0 12px 18px -6px rgba(0, 0, 0, .8), 0 30px 46px -18px rgba(0, 0, 0, .9); }
+.trio-hero.duo .tri.sel { box-shadow: 0 1px 0 #7d9a1e, 0 2px 0 #627a17, 0 3px 0 #4b5d12, 0 4px 0 #36430d, 0 5px 0 #232c09, 0 12px 18px -6px rgba(0, 0, 0, .8), 0 26px 56px -20px rgba(210, 255, 77, .5); }
+/* 7 déc. (3) : volume sur les côtés, SANS rotation 3D (elle floutait les textes) : la tranche de chaque plaque déborde sur son côté extérieur (Premium à gauche, Projet pro à droite) */
+.trio-hero.duo .tri[data-trio="studio"] { --sx: -1; }
+.trio-hero.duo .tri[data-trio="campagne"] { --sx: 1; }
+.trio-hero.duo .tri[data-trio]:not(.sel) { box-shadow: calc(var(--sx) * 1px) 1px 0 #3a3c41, calc(var(--sx) * 2px) 2px 0 #313338, calc(var(--sx) * 3px) 3px 0 #292b2f, calc(var(--sx) * 4px) 4px 0 #222327, calc(var(--sx) * 5px) 5px 0 #1b1c1f, calc(var(--sx) * 6px) 6px 0 #151618, calc(var(--sx) * 7px) 7px 0 #101112, calc(var(--sx) * 8px) 8px 0 #0c0c0e, calc(var(--sx) * 10px) 18px 22px -6px rgba(0, 0, 0, .85), 0 30px 46px -18px rgba(0, 0, 0, .9); }
+.trio-hero.duo .tri[data-trio].sel { box-shadow: calc(var(--sx) * 1px) 1px 0 #a6cc2a, calc(var(--sx) * 2px) 2px 0 #8fb024, calc(var(--sx) * 3px) 3px 0 #78941e, calc(var(--sx) * 4px) 4px 0 #627a18, calc(var(--sx) * 5px) 5px 0 #4d6013, calc(var(--sx) * 6px) 6px 0 #39470e, calc(var(--sx) * 7px) 7px 0 #28320a, calc(var(--sx) * 8px) 8px 0 #1a2006, calc(var(--sx) * 10px) 18px 22px -6px rgba(0, 0, 0, .85), 0 26px 56px -20px rgba(210, 255, 77, .5); }
+.trio-hero.duo .tri::before { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .26), inset 0 3px 7px -3px rgba(255, 255, 255, .12), inset calc(var(--sx) * 4px) 0 8px -4px rgba(255, 255, 255, .18), inset calc(var(--sx) * -5px) 0 10px -4px rgba(0, 0, 0, .7), inset 0 -3px 0 rgba(0, 0, 0, .4), inset 0 -12px 16px -10px rgba(0, 0, 0, .6); }
+/* 7 déc. (4) : Safari (iPhone et Mac) ne découpait pas la vidéo animée aux coins arrondis (overflow:hidden + border-radius ignoré pour une vidéo ou un calque animé) : les coins sortaient en carré. Découpe forcée par clip-path arrondi + masque */
+.trio-hero.duo .tri-fx { clip-path: inset(0 round 21px); -webkit-mask-image: -webkit-radial-gradient(#fff, #000); mask-image: radial-gradient(#fff, #000); transform: translateZ(0); }
+/* 7 déc. (5) : « Sur devis » au même citron que « 99 € » (dégradé identique) et un peu plus grand, pour qu'il ressorte autant */
+.trio-hero.duo .tri-devis .tri-p > span, .trio-hero.duo .tri-devis.sel .tri-p > span { font-size: 29px; background: linear-gradient(180deg, #F7FFDC 0%, var(--acc) 52%, #A9D62A 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+@media (max-width: 380px) { .trio-hero.duo .tri-devis .tri-p > span, .trio-hero.duo .tri-devis.sel .tri-p > span { font-size: 25px; } }
+/* 7 déc. (6) : test visiteurs. Les étiquettes passent devant l'arête éclairée de la plaque (le trait du haut traversait « DEMANDE PARTICULIÈRE ») ; halo sombre resserré derrière « 99 € » seulement, pour qu'il se lise aussi quand la carrosserie jaune passe derrière */
+.trio-hero.duo .tri-badge, .trio-hero.duo .tri-badge2 { z-index: 4; }
+.trio-hero.duo .tri.is-main .tri-p { position: relative; isolation: isolate; }
+.trio-hero.duo .tri.is-main .tri-p::before { content: ""; position: absolute; inset: -22px -12%; z-index: -1; pointer-events: none; background: radial-gradient(closest-side, rgba(4, 5, 3, .8), rgba(4, 5, 3, .56) 45%, rgba(4, 5, 3, .22) 75%, transparent 100%); }
+/* 7 déc. (7) : la case choisie se voit au premier coup d'œil (test visiteurs : « les deux cases sont aussi colorées, on hésite sur celle qui est active »).
+   Case choisie : contour citron net de 2 px au-dessus de l'image + étiquette pleine citron. Autre case : même image mais plus sombre (jamais grise), contour animé atténué, étiquette sombre. */
+.trio-hero.duo .tri[data-trio].sel::before { box-shadow: inset 0 0 0 2px var(--acc), inset 0 0 20px -6px rgba(210, 255, 77, .55), inset 0 1px 0 rgba(255, 255, 255, .26), inset calc(var(--sx) * 4px) 0 8px -4px rgba(255, 255, 255, .18), inset calc(var(--sx) * -5px) 0 10px -4px rgba(0, 0, 0, .7), inset 0 -3px 0 rgba(0, 0, 0, .4), inset 0 -12px 16px -10px rgba(0, 0, 0, .6); }
+.trio-hero.duo .tri[data-trio]:not(.sel) .tri-bg { filter: brightness(.6) saturate(.95) contrast(1.05); }
+@media (hover: hover) { .trio-hero.duo .tri[data-trio]:not(.sel):hover .tri-bg { filter: brightness(.8) saturate(1.05) contrast(1.05); } }
+.trio-hero.duo .tri[data-trio]:not(.sel)::after { opacity: .28; }
+.trio-hero.duo .tri[data-trio].sel em.tri-badge { background: var(--acc); color: var(--acc-ink); box-shadow: 0 6px 18px -6px rgba(210, 255, 77, .6); }
+.trio-hero.duo .tri[data-trio]:not(.sel) em.tri-badge { background: rgba(10, 11, 8, .96); color: var(--acc); box-shadow: inset 0 0 0 1px rgba(210, 255, 77, .5); }
+/* 7 déc. (8) : on ne comprenait pas qu'il faut TOUCHER une case pour la choisir. Pastille d'état posée sur le bas de chaque case, comme l'étiquette du haut :
+   case choisie « ✓ Choisie » pleine citron ; autre case « ○ Choisir » sombre, qui appelle doucement le doigt (onde lente). */
+.trio-hero.duo { padding-bottom: 11px; } /* place pour les pastilles du bas (une marge fusionnerait avec celle des pastilles de résumé) */
+.trio-hero.duo .tri-pick { position: absolute; left: 50%; bottom: -11px; translate: -50% 0; z-index: 4; display: inline-flex; align-items: center; padding: 5px 11px 5px 8px; border-radius: 999px; font: 700 9px/1 var(--f-m); font-style: normal; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; pointer-events: none; }
+.trio-hero.duo .tri-pick > span { display: inline-flex; align-items: center; gap: 5px; }
+.trio-hero.duo .tri-pick svg { width: 11px; height: 11px; flex: none; }
+.trio-hero.duo .tri-pick .tp-on circle { fill: var(--acc-ink); stroke: none; }
+.trio-hero.duo .tri-pick .tp-on path { fill: none; stroke: var(--acc); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.trio-hero.duo .tri-pick .tp-off circle { fill: none; stroke: currentColor; stroke-width: 2.4; }
+.trio-hero.duo .tri.sel .tri-pick { background: var(--acc); color: var(--acc-ink); box-shadow: 0 6px 16px -6px rgba(210, 255, 77, .6); }
+.trio-hero.duo .tri:not(.sel) .tri-pick { background: rgba(10, 11, 8, .96); color: var(--acc); box-shadow: inset 0 0 0 1px rgba(210, 255, 77, .65); animation: tripick 2.6s ease-out infinite; }
+.trio-hero.duo .tri.sel .tp-off, .trio-hero.duo .tri:not(.sel) .tp-on { display: none; }
+@keyframes tripick { 0% { box-shadow: inset 0 0 0 1px rgba(210, 255, 77, .65), 0 0 0 0 rgba(210, 255, 77, .5); } 70% { box-shadow: inset 0 0 0 1px rgba(210, 255, 77, .9), 0 0 0 8px rgba(210, 255, 77, 0); } 100% { box-shadow: inset 0 0 0 1px rgba(210, 255, 77, .65), 0 0 0 0 rgba(210, 255, 77, 0); } }
+@media (min-width: 1000px) { .trio-hero.duo .tri-pick { font-size: 9.5px; padding: 6px 12px 6px 9px; } .trio-hero.duo .tri-pick svg { width: 12px; height: 12px; } }
+@media (prefers-reduced-motion: reduce) { .trio-hero.duo .tri:not(.sel) .tri-pick { animation: none; } }
+/* 7 déc. (9) : fond de « Projet pro » moins sombre. Mesuré : à l'arrivée il était ~35 % plus sombre que Premium (assombri à .6 parce que non choisi), presque 3 fois plus dans TikTok.
+   Le choix se lit maintenant par le contour, l'étiquette et la pastille : la case non choisie n'a plus besoin d'être aussi assombrie. Affiche refaite sur l'image la plus claire de la vidéo (4,5 s). */
+.trio-hero.duo .tri[data-trio]:not(.sel) .tri-bg { filter: brightness(.8) saturate(1) contrast(1.05); }
+.trio-hero.duo .tri[data-trio="campagne"]:not(.sel) .tri-bg { filter: brightness(.96) saturate(1.1) contrast(1.06); }
+.trio-hero.duo .tri[data-trio="campagne"].sel .tri-bg { filter: brightness(1.18) saturate(1.16) contrast(1.06); }
+@media (hover: hover) { .trio-hero.duo .tri[data-trio]:not(.sel):hover .tri-bg { filter: brightness(1) saturate(1.08) contrast(1.05); } }
+/* 7 déc. (10) : 2e test visiteurs (la pastille gagne 5 sur 6). Retouches demandées : plus de halo flou autour de « Choisir » (l'onde extérieure faisait une tache), seul le contour respire ;
+   texte des pastilles plus grand (lisible sans lunettes) ; 8 px d'air entre le dernier texte de la case et la pastille. */
+.trio-hero.duo .tri:not(.sel) .tri-pick { animation: tripick2 2.4s ease-in-out infinite; box-shadow: inset 0 0 0 1.5px rgba(210, 255, 77, .6); }
+@keyframes tripick2 { 0%, 100% { box-shadow: inset 0 0 0 1.5px rgba(210, 255, 77, .5); color: rgba(210, 255, 77, .85); } 50% { box-shadow: inset 0 0 0 1.5px rgba(210, 255, 77, 1); color: #E6FF8A; } }
+@media (prefers-reduced-motion: reduce) { .trio-hero.duo .tri:not(.sel) .tri-pick { animation: none; } }
+.trio-hero.duo .tri-pick { font-size: 10.5px; letter-spacing: .08em; padding: 6px 12px 6px 9px; bottom: -13px; }
+.trio-hero.duo .tri-pick svg { width: 12px; height: 12px; }
+.trio-hero.duo .tri-pick > span { gap: 6px; }
+.trio-hero.duo .tri { padding-bottom: 22px; }
+.trio-hero.duo { padding-bottom: 13px; }
+@media (min-width: 1000px) { .trio-hero.duo .tri { padding-bottom: 24px; } .trio-hero.duo .tri-pick { font-size: 11px; padding: 6px 13px 6px 10px; } }
+@media (max-width: 999px) and (max-height: 660px) { .trio-hero.duo .tri { padding-bottom: 19px; } }
+@media (max-width: 360px) { .trio-hero.duo .tri-pick { font-size: 10px; letter-spacing: .06em; } }

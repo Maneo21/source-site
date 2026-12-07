@@ -43,7 +43,7 @@ export function buildVars(config, dict, lang) {
     contact: config.contactEmail,
     tiktok: String(config.creator?.tiktok || '').replace(/^@/, ''),
     price: money(eff('guide')),
-    priceCreation: money(eff('pro')),   // « dès … » : la Pro Studio depuis le 10 nov. 2026 (l'Essentielle n'est plus vendue)
+    priceCreation: money(eff('studio')),   // « dès … » : la Premium depuis le 6 déc. 2026 (Essentielle et Pro Studio ne sont plus vendues)
     prices: Object.fromEntries(OFFER_IDS.map(id => [id, money(eff(id))])),
     pricesRegular: Object.fromEntries(OFFER_IDS.map(id => [id, money(reg[id])])),
     launchOn, launchUntil: launchOn ? new Intl.DateTimeFormat(loc, { day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit', timeZone: 'Europe/Paris' }).format(new Date(until)) : '',

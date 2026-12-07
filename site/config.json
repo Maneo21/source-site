@@ -103,7 +103,8 @@
         "deliveryHours": 48,
         "revisions": 3,
         "videoSeconds": 20,
-        "videos": 1
+        "videos": 1,
+        "retired": true
       },
       "essentielle": {
         "retired": true,
@@ -123,7 +124,7 @@
       "paymentLink": "https://buy.stripe.com/4gM7sM2b07g78Ld08q9AA01"
     }
   },
-  "termsVersion": "2026-11-28",
+  "termsVersion": "2026-12-07",
   "mediator": {
     "name": "",
     "url": ""

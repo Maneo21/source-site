@@ -49,11 +49,12 @@
     "learn": "Tu veux apprendre",
     "compare": "Comparer les formules",
     "learnShort": "Kit Motion 3D",
-    "choose": "Choisir {name} · {price}",
+    "choose": "Commander {name} · {price}",
     "safeShort": "Sécurisé par Stripe",
     "l1": "Des pubs",
     "l2": "haut de gamme.",
-    "l3": "À votre portée."
+    "l3": "À votre portée.",
+    "contactTop": "Me contacter ici"
   },
   "video": {
     "play": "Regarder avec le son",
@@ -104,7 +105,7 @@
     "studio": {
       "name": "Premium",
       "badge": "Pour marquer les esprits",
-      "heroBadge": "Le plus poussé",
+      "heroBadge": "Commande directe",
       "tag": "Un univers complet, avec des détails fous, créé pour votre marque.",
       "cta": "Choisir Premium",
       "items": [
@@ -114,8 +115,8 @@
         "Tous les formats : vertical, carré, horizontal",
         "Disponible pour échanger sur votre projet, par e-mail ou en message privé TikTok"
       ],
-      "sum": "{videos} de {videoSeconds} s max. · 3D très poussée · détails fous · plusieurs scènes · tous formats · {revisions} · {deliveryHours} h",
-      "mini": "Très poussée\ndétails fous\n{videoSeconds} s"
+      "sum": "{videos} de {videoSeconds} s max. · plusieurs scènes · tous formats · {revisions} · {deliveryHours} h",
+      "mini": "3D très poussée\ndétails fous\njusqu’à {videoSeconds} s"
     },
     "pro": {
       "name": "Pro Studio",
@@ -151,21 +152,21 @@
       "heroBadge": "Pour commencer"
     },
     "compare": {
-      "title": "Comparer les trois formules",
+      "title": "Comparer les formules",
       "rows": [
         {
           "l": "Pour qui",
           "essentielle": "Pour commencer, petit budget",
           "pro": "Pour commencer, avec un rendu studio",
           "studio": "Pour marquer les esprits",
-          "campagne": "Pour une campagne complète"
+          "campagne": "Pour une demande particulière ou une vraie promotion d’entreprise"
         },
         {
           "l": "En une phrase",
           "essentielle": "Une vraie pub soignée et rythmée, à petit prix",
           "pro": "Plus de détails, plus d’impact",
           "studio": "Un univers complet, avec des détails fous",
-          "campagne": "Plusieurs pubs pensées ensemble, pour toute votre communication"
+          "campagne": "Une ou plusieurs vidéos pensées pour votre communication"
         },
         {
           "l": "3D",
@@ -216,24 +217,29 @@
     "trioHint": "Touche une formule pour voir tout ce qu’elle comprend",
     "launchHero": "Essentielle : prix de lancement",
     "campagne": {
-      "name": "Campagne",
+      "name": "Projet pro",
       "price": "Sur devis",
-      "heroBadge": "Plusieurs vidéos",
-      "mini": "Tous formats\net supports",
-      "sum": "Plusieurs vidéos · tous formats · prix sur devis",
-      "cta": "Demander un devis",
+      "heroBadge": "Demande particulière",
+      "mini": "Promotion\nd’entreprise\ntous formats",
+      "sum": "Pour votre entreprise · tous formats · une ou plusieurs vidéos · réponse rapide",
+      "cta": "Mon devis sur WhatsApp",
       "pick": "Un devis",
       "devis": {
-        "title": "Parlons de votre campagne",
-        "text": "Plusieurs vidéos, une campagne, tous les formats : dites-moi votre projet, je vous réponds rapidement avec un devis.",
+        "title": "Parlons de votre projet",
+        "text": "Une demande particulière, une vraie promotion pour votre entreprise, une ou plusieurs vidéos : dites-moi votre projet, je vous réponds rapidement avec un devis.",
         "wa": "WhatsApp",
         "mail": "E-mail",
         "tel": "Appeler",
         "note": "Une fois le devis accepté, vous recevez votre facture avec un lien de paiement sécurisé par Stripe.",
-        "waText": "Bonjour, je souhaite un devis pour une campagne vidéo (plusieurs vidéos).",
-        "mailSubject": "Demande de devis · campagne vidéo",
-        "mailBody": "Bonjour,\n\nJe souhaite un devis pour une campagne vidéo.\n\nEntreprise ou marque :\nNombre de vidéos :\nFormats souhaités :\nDate souhaitée :\n\nMerci !"
-      }
+        "waText": "Bonjour, je souhaite un devis pour une vidéo pour mon entreprise.",
+        "mailSubject": "Demande de devis · vidéo pour mon entreprise",
+        "mailBody": "Bonjour,\n\nJe souhaite un devis pour une vidéo pour mon entreprise.\n\nEntreprise ou marque :\nCe que je veux mettre en avant :\nNombre de vidéos :\nFormats souhaités :\nDate souhaitée :\n\nMerci !"
+      },
+      "orMail": "Ou par e-mail"
+    },
+    "pick": {
+      "on": "Choisie",
+      "off": "Choisir"
     }
   },
   "trust": {
@@ -291,7 +297,7 @@
         },
         {
           "t": "Je crée, je vous livre",
-          "d": "En 48 h, par e-mail. Puis vos retouches pour ajuster un détail."
+          "d": "En 48 h, par e-mail ou WhatsApp. Puis vos retouches pour ajuster un détail."
         }
       ]
     },
@@ -381,7 +387,7 @@
   },
   "sticky": {
     "cta": "Choisir ma formule",
-    "note": "Pour commencer : Pro Studio à {tiers.pro.priceTier} · livrée en {tiers.pro.deliveryHours} h"
+    "note": "Premium à {tiers.studio.priceTier} · livrée en {tiers.studio.deliveryHours} h · ou sur devis"
   },
   "sheet": {
     "kicker": "Récapitulatif",
@@ -419,7 +425,7 @@
           "studio": "Un site web au défilement, avec effets 3D, en plusieurs sections. Je le mets en ligne ; le nom de domaine n’est pas compris."
         }
       },
-      "ship": "Livraison par e-mail, en {deliveryHours} h maximum",
+      "ship": "Livraison par e-mail ou WhatsApp, en {deliveryHours} h maximum",
       "consent": "Je demande que la réalisation commence dès mon paiement et je reconnais perdre mon droit de rétractation une fois ma création entièrement livrée.",
       "redirect": "Vous allez être redirigé vers Stripe pour payer en toute sécurité. Juste après, vous recevez un e-mail : répondez-y pour me donner les détails de votre projet.",
       "other": "Plutôt le faire vous-même ? Le Kit Motion 3D"
@@ -459,7 +465,7 @@
         },
         {
           "t": "Votre création, en {deliveryHours} h maximum",
-          "d": "Je vous la livre par e-mail, depuis {contact}, à l’adresse du paiement. Ensuite, {revisionsIncluded} sous {revisionDays} jours : répondez simplement à mon message."
+          "d": "Je vous la livre par e-mail, depuis {contact}, à l’adresse du paiement, ou par WhatsApp si vous préférez. Ensuite, {revisionsIncluded} sous {revisionDays} jours : répondez simplement à mon message."
         }
       ],
       "send": "Décrire mon projet par e-mail",

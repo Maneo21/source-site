@@ -583,8 +583,8 @@
 .trio-hero.duo .tri.is-main .tri-p { position: relative; isolation: isolate; }
 .trio-hero.duo .tri.is-main .tri-p::before { content: ""; position: absolute; inset: -22px -12%; z-index: -1; pointer-events: none; background: radial-gradient(closest-side, rgba(4, 5, 3, .8), rgba(4, 5, 3, .56) 45%, rgba(4, 5, 3, .22) 75%, transparent 100%); }
 /* 7 déc. (7) : la case choisie se voit au premier coup d'œil (test visiteurs : « les deux cases sont aussi colorées, on hésite sur celle qui est active »).
-   Case choisie : contour citron net de 2 px au-dessus de l'image + étiquette pleine citron. Autre case : même image mais plus sombre (jamais grise), contour animé atténué, étiquette sombre. */
-.trio-hero.duo .tri[data-trio].sel::before { box-shadow: inset 0 0 0 2px var(--acc), inset 0 0 20px -6px rgba(210, 255, 77, .55), inset 0 1px 0 rgba(255, 255, 255, .26), inset calc(var(--sx) * 4px) 0 8px -4px rgba(255, 255, 255, .18), inset calc(var(--sx) * -5px) 0 10px -4px rgba(0, 0, 0, .7), inset 0 -3px 0 rgba(0, 0, 0, .4), inset 0 -12px 16px -10px rgba(0, 0, 0, .6); }
+   Case choisie : étiquette pleine citron. Autre case : même image mais plus sombre (jamais grise), contour animé atténué, étiquette sombre.
+   (Le cadre citron plein de 2 px ajouté ici a été retiré au 7 déc. (11) : les pastilles « Choisie / Choisir » disent déjà quelle case est prise.) */
 .trio-hero.duo .tri[data-trio]:not(.sel) .tri-bg { filter: brightness(.6) saturate(.95) contrast(1.05); }
 @media (hover: hover) { .trio-hero.duo .tri[data-trio]:not(.sel):hover .tri-bg { filter: brightness(.8) saturate(1.05) contrast(1.05); } }
 .trio-hero.duo .tri[data-trio]:not(.sel)::after { opacity: .28; }
@@ -624,3 +624,8 @@
 @media (min-width: 1000px) { .trio-hero.duo .tri { padding-bottom: 24px; } .trio-hero.duo .tri-pick { font-size: 11px; padding: 6px 13px 6px 10px; } }
 @media (max-width: 999px) and (max-height: 660px) { .trio-hero.duo .tri { padding-bottom: 19px; } }
 @media (max-width: 360px) { .trio-hero.duo .tri-pick { font-size: 10px; letter-spacing: .06em; } }
+/* 7 déc. (11) : sur iPhone (Safari), le R de « CHOISIR » et le E de « CHOISIE » mordaient le bord de la pastille. Cause : posée à left: 50%, la pastille n'avait que la moitié de la case comme place,
+   et Safari la rétrécissait à cette largeur (Chrome, lui, gardait la largeur du texte). Largeur imposée = celle de son contenu ; écart icône-texte en marge (pas en gap, que Safari compte mal). */
+.trio-hero.duo .tri-pick { width: max-content; }
+.trio-hero.duo .tri-pick > span { gap: 0; }
+.trio-hero.duo .tri-pick svg { margin-right: 6px; }

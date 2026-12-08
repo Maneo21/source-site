@@ -66,7 +66,7 @@
     "seek": "Video position",
     "replay": "Replay",
     "endTitle": "Your turn?",
-    "endSub": "I show you how, or I build it for you."
+    "endSub": "I build it for you, from brief to delivery."
   },
   "offers": {
     "kicker": "The options",
@@ -387,7 +387,7 @@
   },
   "sticky": {
     "cta": "Choose my option",
-    "note": "Premium at {tiers.studio.priceTier} · delivered in {tiers.studio.deliveryHours} h · or on quote"
+    "note": "On quote · or Premium at {tiers.studio.priceTier}, delivered in {tiers.studio.deliveryHours} h"
   },
   "sheet": {
     "kicker": "Summary",

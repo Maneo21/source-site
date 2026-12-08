@@ -788,7 +788,7 @@ function sheetText() {
   if (fam === 'creation' && !KINDS[offer].includes(f.elements.kind.value)) f.elements.kind.value = KINDS[offer].includes(lastKind) ? lastKind : 'pub';
   kindSpec();
   $('[data-chan-help]', f).hidden = f.elements.chan.value !== 'tiktok';
-  const other = $('[data-sheet-other]', f), alt = fam === 'creation' ? (isOpen('guide') ? 'guide' : null) : firstOpenTier();
+  const other = $('[data-sheet-other]', f), alt = fam === 'creation' ? null : firstOpenTier();   /* 8 déc. 2026 : le kit n est plus proposé depuis la fiche de commande */
   other.hidden = !alt;
   other.textContent = I.t(`sheet.${fam}.other`);
   other.dataset.to = alt || '';

@@ -66,7 +66,7 @@
     "seek": "Position dans la vidéo",
     "replay": "Revoir",
     "endTitle": "Et votre projet ?",
-    "endSub": "Je le crée pour vous, ou je vous montre comment faire."
+    "endSub": "Je le réalise pour vous, du brief à la livraison."
   },
   "offers": {
     "kicker": "Les formules",
@@ -387,7 +387,7 @@
   },
   "sticky": {
     "cta": "Choisir ma formule",
-    "note": "Premium à {tiers.studio.priceTier} · livrée en {tiers.studio.deliveryHours} h · ou sur devis"
+    "note": "Sur devis · ou Premium à {tiers.studio.priceTier}, livrée en {tiers.studio.deliveryHours} h"
   },
   "sheet": {
     "kicker": "Récapitulatif",

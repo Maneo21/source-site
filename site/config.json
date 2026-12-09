@@ -93,7 +93,7 @@
         "amount": 9900,
         "paymentLink": "https://buy.stripe.com/8x2fZi2b00RJgdF6wO9AA09",
         "deliveryHours": 48,
-        "revisions": 5,
+        "revisions": 3,
         "videoSeconds": 30,
         "videos": 1
       },
@@ -124,7 +124,7 @@
       "paymentLink": "https://buy.stripe.com/4gM7sM2b07g78Ld08q9AA01"
     }
   },
-  "termsVersion": "2026-12-07",
+  "termsVersion": "2026-12-09",
   "mediator": {
     "name": "",
     "url": ""

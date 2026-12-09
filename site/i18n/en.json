@@ -37,7 +37,7 @@
       "a website"
     ],
     "post": "like this?",
-    "sub": "Custom video ads and motion design, at big-brand level. Delivered within 48 hours.",
+    "sub": "Professional video ads, custom-made for your business, delivered within 48 hours.",
     "prev": "Previous video",
     "next": "Next video",
     "safe": "One-time payment · secured by Stripe",
@@ -106,17 +106,17 @@
       "name": "Premium",
       "badge": "To stand out",
       "heroBadge": "Order now",
-      "tag": "A complete world with insane detail, built for your brand.",
+      "tag": "A complete world, built for your brand.",
       "cta": "Choose Premium",
       "items": [
-        "{videos} (ad or motion) up to {videoSeconds} seconds, in several scenes",
-        "Highly advanced 3D world with insane detail, built for your brand",
+        "{videos} ad up to {videoSeconds} seconds, in several scenes",
+        "Highly advanced 3D, built for your brand, from your visuals or from scratch",
         "Voice-over and subtitles",
         "Every format: vertical, square, landscape",
-        "Available to talk about your project, by email or TikTok DM"
+        "Available to talk about your project, by email or WhatsApp"
       ],
       "sum": "{videos} of up to {videoSeconds} s · several scenes · every format · {revisions} · {deliveryHours} h",
-      "mini": "Top-tier 3D\ninsane detail\nup to {videoSeconds} s"
+      "mini": "Top-tier 3D\nready in {deliveryHours} h\nup to {videoSeconds} s"
     },
     "pro": {
       "name": "Pro Studio",
@@ -128,7 +128,7 @@
         "More advanced 3D: lighting, reflections and detail",
         "Voice-over and subtitles",
         "Vertical and square formats",
-        "Available to talk about your project, by email or TikTok DM"
+        "Available to talk about your project, by email or WhatsApp"
       ],
       "sum": "{videos} (studio) of {videoSeconds} s · more advanced 3D · voice-over and subtitles · vertical + square · {revisions} · {deliveryHours} h",
       "mini": "Studio finish\n{videoSeconds} s",
@@ -145,7 +145,7 @@
         "Punchy and polished, with 3D in my styles",
         "Voice-over and subtitles",
         "Vertical format, ready for TikTok and Instagram",
-        "Available to talk about your project, by email or TikTok DM"
+        "Available to talk about your project, by email or WhatsApp"
       ],
       "sum": "{videos} ≈ {videoSeconds} s · voice-over and subtitles · vertical · {revisions} · {deliveryHours} h",
       "mini": "Punchy ad\n{videoSeconds} s",
@@ -158,21 +158,21 @@
           "l": "For whom",
           "essentielle": "To start, small budget",
           "pro": "Start here, with a studio finish",
-          "studio": "To stand out",
-          "campagne": "For a special request or a real business promotion"
+          "studio": "Individuals and small budgets",
+          "campagne": "Businesses, on request"
         },
         {
           "l": "In one sentence",
           "essentielle": "A real, polished, punchy ad at a small price",
           "pro": "More detail, more impact",
-          "studio": "A complete world with insane detail",
-          "campagne": "One or more videos designed for your communication"
+          "studio": "A complete world, built for your brand",
+          "campagne": "Any video over 30 seconds, several videos or a special request"
         },
         {
           "l": "3D",
           "essentielle": "Yes, in my styles",
           "pro": "Yes, more advanced: lighting, reflections, detail",
-          "studio": "Yes, highly advanced, insane detail, several scenes",
+          "studio": "Yes, highly advanced, several scenes",
           "campagne": "Yes, at the level you choose"
         },
         {
@@ -220,13 +220,13 @@
       "name": "Pro project",
       "price": "On quote",
       "heroBadge": "Special request",
-      "mini": "Business\npromotion\nall formats",
+      "mini": "Any length\nany project\nall formats",
       "sum": "For your business · all formats · one or more videos · quick reply",
       "cta": "Get a quote on WhatsApp",
       "pick": "Get a quote",
       "devis": {
         "title": "Let’s talk about your project",
-        "text": "A special request, a real promotion for your business, one or more videos: tell me about your project and I’ll quickly reply with a quote.",
+        "text": "A video over 30 seconds, several videos or a special request: tell me about your project and I’ll quickly reply with a quote.",
         "wa": "WhatsApp",
         "mail": "Email",
         "tel": "Call",
@@ -240,6 +240,37 @@
     "pick": {
       "on": "Selected",
       "off": "Choose"
+    },
+    "pickHint": "Click the offer that suits you",
+    "pickHintTouch": "Tap the offer that suits you",
+    "detLink": {
+      "studio": "See what the Premium offer includes",
+      "campagne": "See what the Pro project includes"
+    },
+    "details": {
+      "studio": {
+        "text": "A real video ad for your business, ready to post within {deliveryHours} hours.",
+        "items": [
+          "One video ad up to {videoSeconds} seconds, in several scenes",
+          "Highly advanced 3D, from your photos and visuals, or built from scratch",
+          "Voice-over and subtitles",
+          "Every format: TikTok, Instagram, Facebook, website",
+          "Delivered within {deliveryHours} hours, with {revisionsIncluded}",
+          "We talk about your project by email or WhatsApp"
+        ],
+        "note": "One-time payment, secured by Stripe."
+      },
+      "campagne": {
+        "text": "For any video beyond Premium: longer than 30 seconds, several videos or a special request.",
+        "items": [
+          "One or more videos, as long as you need",
+          "Every format: social media, website, screens",
+          "3D at the level you want",
+          "Price, timing and revisions agreed together in the quote"
+        ],
+        "go": "Contact me on WhatsApp",
+        "note": "I reply personally, with a quick quote."
+      }
     }
   },
   "trust": {
@@ -289,11 +320,11 @@
       "steps": [
         {
           "t": "You pick your option",
-          "d": "One-time payment, secured by Stripe. You choose what I make: an ad or a motion video."
+          "d": "Premium at a fixed price, or a Pro project on quote. One-time payment, secured by Stripe."
         },
         {
           "t": "You describe your project",
-          "d": "In a few words when you order, then by email or TikTok DM. A logo, copy, photos? Send them to me too."
+          "d": "In a few words when you order, then by email or WhatsApp. A logo, copy, photos? Send them to me too."
         },
         {
           "t": "I make it, I deliver",

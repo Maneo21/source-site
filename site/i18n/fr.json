@@ -37,7 +37,7 @@
       "un site"
     ],
     "post": "comme ça ?",
-    "sub": "Pubs vidéo et motion design sur mesure, au niveau des grandes marques, livrées en 48 h.",
+    "sub": "Pubs vidéo professionnelles, faites sur mesure pour votre entreprise, livrées en 48 h.",
     "prev": "Vidéo précédente",
     "next": "Vidéo suivante",
     "safe": "Paiement unique · sécurisé par Stripe",
@@ -106,17 +106,17 @@
       "name": "Premium",
       "badge": "Pour marquer les esprits",
       "heroBadge": "Commande directe",
-      "tag": "Un univers complet, avec des détails fous, créé pour votre marque.",
+      "tag": "Un univers complet, créé pour votre marque.",
       "cta": "Choisir Premium",
       "items": [
-        "{videos} (pub ou motion) jusqu’à {videoSeconds} secondes, en plusieurs scènes",
-        "Univers 3D très poussé, avec des détails fous, créé pour votre marque",
+        "{videos} pub jusqu’à {videoSeconds} secondes, en plusieurs scènes",
+        "3D très poussée, créée pour votre marque, à partir de vos visuels ou de zéro",
         "Voix off et sous-titres",
         "Tous les formats : vertical, carré, horizontal",
-        "Disponible pour échanger sur votre projet, par e-mail ou en message privé TikTok"
+        "Disponible pour échanger sur votre projet, par e-mail ou WhatsApp"
       ],
       "sum": "{videos} de {videoSeconds} s max. · plusieurs scènes · tous formats · {revisions} · {deliveryHours} h",
-      "mini": "3D très poussée\ndétails fous\njusqu’à {videoSeconds} s"
+      "mini": "3D très poussée\nlivrée en {deliveryHours} h\njusqu’à {videoSeconds} s"
     },
     "pro": {
       "name": "Pro Studio",
@@ -128,7 +128,7 @@
         "3D plus poussée : lumière, reflets et détails",
         "Voix off et sous-titres",
         "Formats vertical et carré",
-        "Disponible pour échanger sur votre projet, par e-mail ou en message privé TikTok"
+        "Disponible pour échanger sur votre projet, par e-mail ou WhatsApp"
       ],
       "sum": "{videos} studio de {videoSeconds} s · 3D plus poussée · voix off et sous-titres · vertical + carré · {revisions} · {deliveryHours} h",
       "mini": "Rendu studio\n{videoSeconds} s",
@@ -145,7 +145,7 @@
         "Rythmée et soignée, avec de la 3D dans mes styles",
         "Voix off et sous-titres",
         "Format vertical, prête pour TikTok et Instagram",
-        "Disponible pour échanger sur votre projet, par e-mail ou en message privé TikTok"
+        "Disponible pour échanger sur votre projet, par e-mail ou WhatsApp"
       ],
       "sum": "{videos} ≈ {videoSeconds} s · voix off et sous-titres · vertical · {revisions} · {deliveryHours} h",
       "mini": "Pub rythmée\n{videoSeconds} s",
@@ -158,21 +158,21 @@
           "l": "Pour qui",
           "essentielle": "Pour commencer, petit budget",
           "pro": "Pour commencer, avec un rendu studio",
-          "studio": "Pour marquer les esprits",
-          "campagne": "Pour une demande particulière ou une vraie promotion d’entreprise"
+          "studio": "Particuliers et petits budgets",
+          "campagne": "Entreprises, sur demande"
         },
         {
           "l": "En une phrase",
           "essentielle": "Une vraie pub soignée et rythmée, à petit prix",
           "pro": "Plus de détails, plus d’impact",
-          "studio": "Un univers complet, avec des détails fous",
-          "campagne": "Une ou plusieurs vidéos pensées pour votre communication"
+          "studio": "Un univers complet, créé pour votre marque",
+          "campagne": "Toute vidéo de plus de 30 s, plusieurs vidéos ou une demande particulière"
         },
         {
           "l": "3D",
           "essentielle": "Oui, dans mes styles",
           "pro": "Oui, plus poussée : lumière, reflets, détails",
-          "studio": "Oui, très poussée, détails fous, plusieurs scènes",
+          "studio": "Oui, très poussée, plusieurs scènes",
           "campagne": "Oui, au niveau que vous choisissez"
         },
         {
@@ -220,13 +220,13 @@
       "name": "Projet pro",
       "price": "Sur devis",
       "heroBadge": "Demande particulière",
-      "mini": "Promotion\nd’entreprise\ntous formats",
+      "mini": "Durée libre\ntout projet\ntous formats",
       "sum": "Pour votre entreprise · tous formats · une ou plusieurs vidéos · réponse rapide",
       "cta": "Mon devis sur WhatsApp",
       "pick": "Un devis",
       "devis": {
         "title": "Parlons de votre projet",
-        "text": "Une demande particulière, une vraie promotion pour votre entreprise, une ou plusieurs vidéos : dites-moi votre projet, je vous réponds rapidement avec un devis.",
+        "text": "Une vidéo de plus de 30 s, plusieurs vidéos ou une demande particulière : dites-moi votre projet, je vous réponds rapidement avec un devis.",
         "wa": "WhatsApp",
         "mail": "E-mail",
         "tel": "Appeler",
@@ -240,6 +240,37 @@
     "pick": {
       "on": "Choisie",
       "off": "Choisir"
+    },
+    "pickHint": "Cliquez sur l’offre qui vous convient",
+    "pickHintTouch": "Touchez l’offre qui vous convient",
+    "detLink": {
+      "studio": "Voir les détails de l’offre Premium",
+      "campagne": "Voir les détails du Projet pro"
+    },
+    "details": {
+      "studio": {
+        "text": "Une vraie pub vidéo pour votre entreprise, prête à publier en {deliveryHours} h.",
+        "items": [
+          "Une vidéo pub jusqu’à {videoSeconds} secondes, en plusieurs scènes",
+          "3D très poussée, à partir de vos photos et visuels, ou créée de zéro",
+          "Voix off et sous-titres",
+          "Tous les formats : TikTok, Instagram, Facebook, site web",
+          "Livrée en {deliveryHours} h, avec {revisionsIncluded}",
+          "On échange sur votre projet par e-mail ou WhatsApp"
+        ],
+        "note": "Paiement unique, sécurisé par Stripe."
+      },
+      "campagne": {
+        "text": "Pour toute vidéo qui sort du Premium : plus longue que 30 s, plusieurs vidéos ou une demande particulière.",
+        "items": [
+          "Une ou plusieurs vidéos, de la durée qu’il vous faut",
+          "Tous les formats : réseaux sociaux, site web, écrans",
+          "3D au niveau que vous souhaitez",
+          "Prix, délai et retouches fixés ensemble dans le devis"
+        ],
+        "go": "Me contacter sur WhatsApp",
+        "note": "Je vous réponds personnellement, avec un devis rapide."
+      }
     }
   },
   "trust": {
@@ -289,11 +320,11 @@
       "steps": [
         {
           "t": "Vous choisissez votre formule",
-          "d": "Paiement unique, sécurisé par Stripe. Vous choisissez ce que je crée : une pub ou une vidéo motion."
+          "d": "Premium à prix fixe, ou Projet pro sur devis. Paiement unique, sécurisé par Stripe."
         },
         {
           "t": "Vous décrivez votre projet",
-          "d": "En quelques mots, au moment de la commande, puis par e-mail ou en message privé TikTok. Un logo, des textes, des photos ? Vous me les envoyez aussi."
+          "d": "En quelques mots, au moment de la commande, puis par e-mail ou WhatsApp. Un logo, des textes, des photos ? Vous me les envoyez aussi."
         },
         {
           "t": "Je crée, je vous livre",

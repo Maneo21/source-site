@@ -37,7 +37,7 @@ const U = [
 // HOW_TABS : les deux onglets du déroulé.
 const TIERS = ['studio'], OFFERS = ['guide', ...TIERS], HOW_TABS = ['creation', 'guide'];
 const isTier = o => TIERS.includes(o);
-const KINDS = { guide: [], studio: ['pub', 'motion'], pro: ['pub', 'motion'], essentielle: ['pub', 'motion'] };
+const KINDS = { guide: [], studio: ['pub'], pro: ['pub', 'motion'], essentielle: ['pub', 'motion'] };   /* 9 déc. 2026 : Premium = une vidéo pub, sans choix à faire */
 // Aperçu sur le Mac (et non site public). « ?public=1 » montre l'aperçu comme le verra un visiteur.
 const PREVIEW = /^(localhost|127\.|192\.168\.|10\.|172\.(1[6-9]|2\d|3[01])\.)/.test(location.hostname) && !/[?&]public=1(&|$)/.test(location.search);
 
@@ -155,6 +155,9 @@ function split(el) {
 
 /* ---------- textes qui dépendent de la langue ---------- */
 function pageText() {
+  // « Cliquez » à la souris, « Touchez » au doigt (téléphone, tablette)
+  const pick = $('[data-i18n^="offers.pickHint"]');
+  if (pick) { pick.dataset.i18n = COARSE ? 'offers.pickHintTouch' : 'offers.pickHint'; pick.textContent = I.t(pick.dataset.i18n); }
   document.title = I.t('meta.title');
   $('meta[name="description"]')?.setAttribute('content', I.t('meta.description'));
   // *mot* dans un titre : mis en avant en citron
@@ -249,6 +252,7 @@ function heroPick(id = heroTier) {
   if (sum) sum.innerHTML = I.t(`offers.${id}.sum`, v).split(' · ').map((x, k) => `<span${k ? '' : ' class="on"'}>${esc(x)}</span>`).join('');
   $('.hero-offers')?.classList.toggle('is-devis', id === 'campagne');
   const hm = $('[data-ho-mail]'); if (hm) hm.href = devisMail();
+  const dl = $('[data-ho-det-label]'); if (dl) dl.textContent = I.t(`offers.detLink.${id === 'campagne' ? 'campagne' : 'studio'}`);
   if (cta) { const devis = id === 'campagne'; cta.dataset.book = devis ? 'devis' : id; $('[data-ho-label]', cta).textContent = devis ? I.t('offers.campagne.cta') : I.t('hero.choose', { name: I.t(`offers.${id}.name`), price: I.vars.prices?.[id] }); }
   offerState();
 }
@@ -652,6 +656,35 @@ function closeDevis(then) {
   setTimeout(() => { box.hidden = true; lock(false); if (then) then(); else lastFocus?.focus?.({ preventScroll: true }); }, 280);
 }
 
+/* ---------- détails d'une offre (9 déc. 2026) ---------- */
+// « Voir les détails » sous les deux cases : ce que comprend l'offre choisie, puis « Commander » (Premium) ou WhatsApp (Projet pro).
+function openDetails(id = heroTier) {
+  const box = $('#detbox');
+  if (!box || !box.hidden) return;
+  if (P.open) { closePlayer(); setTimeout(() => openDetails(id), 420); return; }
+  const devis = id === 'campagne', k = devis ? 'campagne' : 'studio', v = { ...I.vars.tiers?.[k] };
+  box.dataset.offer = k;
+  $('[data-det-name]', box).textContent = I.t(`offers.${k}.name`);
+  $('[data-det-price]', box).textContent = devis ? I.t('offers.campagne.price') : (I.vars.prices?.studio || '');
+  $('[data-det-text]', box).textContent = I.t(`offers.details.${k}.text`, v);
+  const items = [];
+  for (let n = 0; n < 10; n++) { const x = I.t(`offers.details.${k}.items.${n}`, v); if (!x || x.startsWith('offers.')) break; items.push(x); }
+  $('[data-det-items]', box).innerHTML = items.map(x => `<li>${esc(x)}</li>`).join('');
+  $('[data-det-go-t]', box).textContent = devis ? I.t('offers.details.campagne.go') : I.t('hero.choose', { name: I.t('offers.studio.name'), price: I.vars.prices?.studio });
+  const ml = $('[data-det-mail]', box); ml.hidden = !devis; ml.href = devisMail();
+  $('[data-det-note]', box).textContent = I.t(`offers.details.${k}.note`);
+  lastFocus = document.activeElement;
+  box.hidden = false;
+  lock(true);
+  requestAnimationFrame(() => requestAnimationFrame(() => { box.classList.add('open'); $('[data-det-close].x', box)?.focus({ preventScroll: true }); }));
+}
+function closeDetails(then) {
+  const box = $('#detbox');
+  if (!box || box.hidden) { then?.(); return; }
+  box.classList.remove('open');
+  setTimeout(() => { box.hidden = true; lock(false); if (then) then(); else lastFocus?.focus?.({ preventScroll: true }); }, 280);
+}
+
 /* ---------- avis clients ---------- */
 // Uniquement de vrais avis, donnés avec l'accord de leur auteur : config.json, « reviews » :
 // [{ "name": "Prénom N.", "project": { "fr": "Pub TikTok", "en": "TikTok ad" }, "text": { "fr": "…", "en": "…" }, "consent": true }]
@@ -787,6 +820,8 @@ function sheetText() {
   // une création porte toujours sur une pub ou une vidéo motion : un choix est toujours fait
   if (fam === 'creation' && !KINDS[offer].includes(f.elements.kind.value)) f.elements.kind.value = KINDS[offer].includes(lastKind) ? lastKind : 'pub';
   kindSpec();
+  // un seul type possible : la question « Qu’est-ce que je crée pour vous ? » disparaît
+  kinds.closest('fieldset').hidden = fam !== 'creation' || nk < 2;
   $('[data-chan-help]', f).hidden = f.elements.chan.value !== 'tiktok';
   const other = $('[data-sheet-other]', f), alt = fam === 'creation' ? null : firstOpenTier();   /* 8 déc. 2026 : le kit n est plus proposé depuis la fiche de commande */
   other.hidden = !alt;
@@ -1096,6 +1131,9 @@ function wire() {
     if (e.target.closest('[data-open-compare]')) { e.preventDefault(); openCompare(); return; }
     if (e.target.closest('[data-cmp-close]')) { e.preventDefault(); closeCompare(); return; }
     if (e.target.closest('[data-dev-close]')) { e.preventDefault(); closeDevis(); return; }
+    if (e.target.closest('[data-ho-det]')) { e.preventDefault(); openDetails(heroTier); return; }
+    if (e.target.closest('[data-det-close]')) { e.preventDefault(); closeDetails(); return; }
+    if (e.target.closest('[data-det-go]')) { e.preventDefault(); if ($('#detbox').dataset.offer === 'campagne') { closeDetails(); openWa(); } else closeDetails(() => openSheet('studio')); return; }
     if (book?.dataset.book === 'devis') { e.preventDefault(); if (book.closest('#cmpbox')) closeCompare(); openWa(); return; }
     if (go || book?.dataset.book === 'creation') { e.preventDefault(); if (P.open) { closePlayer(); setTimeout(goOffers, 450); } else goOffers(); }
     else if (book && book.closest('#cmpbox')) { e.preventDefault(); closeCompare(() => openSheet(book.dataset.book)); }
@@ -1107,7 +1145,7 @@ function wire() {
       openPlayer(Math.max(0, k), card || null, kind);
     } else if (e.target.closest('#sheet [data-close]')) closeSheet();
   });
-  document.addEventListener('keydown', e => { if (e.key !== 'Escape') return; if (!els.sheet.hidden) closeSheet(); else if (!$('#cmpbox').hidden) closeCompare(); else if ($('#devbox') && !$('#devbox').hidden) closeDevis(); });
+  document.addEventListener('keydown', e => { if (e.key !== 'Escape') return; if (!els.sheet.hidden) closeSheet(); else if (!$('#cmpbox').hidden) closeCompare(); else if ($('#devbox') && !$('#devbox').hidden) closeDevis(); else if ($('#detbox') && !$('#detbox').hidden) closeDetails(); });
   els.form.addEventListener('submit', checkout);
   // « Plutôt apprendre… » / « Plutôt une création… » : on passe d'un récapitulatif à l'autre
   $('[data-sheet-up-go]')?.addEventListener('click', () => { offer = 'pro'; sheetText(); });

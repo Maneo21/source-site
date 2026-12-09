@@ -629,3 +629,87 @@
 .trio-hero.duo .tri-pick { width: max-content; }
 .trio-hero.duo .tri-pick > span { gap: 0; }
 .trio-hero.duo .tri-pick svg { margin-right: 6px; }
+
+/* 9 déc. 2026 — remarques de sa mère :
+   - étiquettes « Commande directe » / « Demande particulière » retirées (HTML) ; à la place, une phrase au-dessus des deux cases,
+     reliée aux deux par un trait fin qui descend vers chacune (la flèche de la case choisie est pleine) ;
+   - les bulles sous les cases (30 s max., plusieurs scènes, tous formats…) remplacées par « Voir les détails de l’offre … »,
+     qui ouvre une fenêtre (#detbox, même style que celle du devis). */
+.ho-pick { margin: 2px 0 0; text-align: center; }
+.ho-pick-t { display: inline-flex; align-items: center; gap: 7px; margin: 0; font: 650 15px/1.2 var(--f-d); letter-spacing: -.01em; color: var(--ink); }
+.ho-pick-ic { flex: none; width: 19px; height: 19px; fill: none; stroke: var(--acc); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transform-origin: 50% 80%; animation: hopick 2.6s var(--ease-o) infinite; }
+@keyframes hopick { 0%, 55%, 100% { transform: none; } 25% { transform: translateY(2px) scale(.9); } }
+.ho-pick-br { position: relative; display: block; height: 11px; margin: 8px calc(25% - 3px) 0; border: 1.5px solid rgba(210, 255, 77, .42); border-bottom: 0; border-radius: 9px 9px 0 0; }
+.ho-pick-br::before { content: ""; position: absolute; left: 50%; top: -8px; width: 1.5px; height: 8px; translate: -50% 0; background: rgba(210, 255, 77, .42); }
+.ho-pick-br b { position: absolute; bottom: -2px; width: 7px; height: 7px; border-right: 1.5px solid rgba(210, 255, 77, .42); border-bottom: 1.5px solid rgba(210, 255, 77, .42); rotate: 45deg; transition: border-color .3s; }
+.ho-pick-br b:first-child { left: -4.6px; }
+.ho-pick-br b:last-child { right: -4.6px; }
+.hero-offers:not(.is-devis) .ho-pick-br b:first-child, .hero-offers.is-devis .ho-pick-br b:last-child { border-color: var(--acc); }
+.trio-hero.duo { padding-top: 9px; }
+.ho-det { display: flex; align-items: center; justify-content: center; gap: 8px; width: max-content; max-width: 100%; min-height: 44px; margin: 13px auto; padding: 8px 16px 8px 14px; border-radius: 999px; border: 1px solid rgba(242, 239, 233, .16); background: rgba(255, 255, 255, .05); color: var(--ink); font: 600 14px/1.15 inherit; text-align: center; cursor: pointer; transition: background .25s, border-color .25s; }
+.ho-det:hover { background: rgba(255, 255, 255, .09); border-color: rgba(210, 255, 77, .45); }
+.ho-det:focus-visible { outline: 2px solid var(--acc); outline-offset: 3px; }
+.ho-det-ic { flex: none; width: 18px; height: 18px; fill: none; stroke: var(--acc); stroke-width: 1.8; stroke-linecap: round; }
+.ho-det-go { flex: none; width: 15px; height: 15px; fill: none; stroke: var(--ink2); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 389px) { .ho-det { padding: 8px 12px 8px 11px; gap: 6px; font-size: 13px; } .ho-pick-t { font-size: 14px; } }
+@media (max-width: 340px) { .ho-pick-t { font-size: 13px; gap: 5px; } .ho-pick-ic { width: 16px; height: 16px; } }
+@media (max-height: 660px) and (max-width: 699px) { .ho-det { min-height: 40px; margin: 10px auto; } }
+@media (prefers-reduced-motion: reduce) { .ho-pick-ic { animation: none; } }
+/* la fenêtre de détails */
+.detbox .cmpbox-head h2 small { margin-left: 4px; font: 750 17px/1 var(--f-d); color: var(--acc); white-space: nowrap; }
+.detbox .devbox-t { margin-bottom: 14px; }
+.detbox .det-items { gap: 9px; margin: 0 20px 20px; }
+.detbox .det-items li { font-size: 14.5px; }
+.detbox [hidden] { display: none !important; }
+.detbox[data-offer="studio"] .det-go .ic-wa, .detbox[data-offer="campagne"] .det-go .ic-go { display: none; }
+.detbox .det-go .ic-go { width: 18px; height: 18px; }
+/* 9 déc. 2026 : sous 360 px, la flèche de « Commander Premium · 99 € » sortait du bouton (défaut d'avant, vu en mesurant) */
+@media (max-width: 359px) { .hero-offers:not(.is-devis) .ho-cta { font-size: 15px; } }
+@media (max-width: 340px) { .hero-offers:not(.is-devis) .ho-cta { font-size: 14.5px; padding-inline: 16px; } }
+
+/* 9 déc. 2026 (3) — « Une pub pour chaque métier » : les cartes ne sont plus cliquables (plus de vidéo complète au clic),
+   seule l'animation en boucle reste ; donc plus de main, de soulèvement ni de zoom au survol (sauf la carte « contact »). */
+.x2 .mcard:not(.mcard-cta) { cursor: default; }
+.x2 .mcard:not(.mcard-cta):hover { box-shadow: 0 0 0 1px var(--line); transform: none; }
+.x2 .mcard:not(.mcard-cta):hover .mmedia video { transform: scale(1.04); }
+
+/* 9 déc. 2026 (4) — phrase « Cliquez / Touchez l’offre… » plus petite et collée aux cases (le bloc revient presque à sa hauteur d’avant la phrase),
+   cases Premium / Projet pro un peu plus hautes. « Pour qui » retiré du comparatif. */
+.ho-pick { margin: 0; }
+.hero-offers { padding-top: 11px; }
+.ho-pick-t { display: flex; justify-content: center; gap: 6px; font-size: 13.5px; line-height: 1; }
+.ho-pick-ic { width: 16px; height: 16px; }
+.ho-pick-br { height: 7px; margin-top: 5px; border-radius: 7px 7px 0 0; }
+.ho-pick-br::before { top: -5px; height: 5px; }
+.ho-pick-br b { bottom: -1px; width: 6px; height: 6px; }
+.ho-pick-br b:first-child { left: -4px; }
+.ho-pick-br b:last-child { right: -4px; }
+.trio-hero.duo { padding-top: 6px; }
+@media (max-width: 999px) and (min-height: 661px) { .trio-hero.duo .tri { padding-top: 27px; padding-bottom: 27px; } }
+@media (min-width: 1000px) { .ho-pick-t { font-size: 14px; } .trio-hero.duo .tri { padding-top: 29px; padding-bottom: 29px; } }
+@media (max-width: 340px) { .ho-pick-t { font-size: 12.5px; gap: 5px; } .ho-pick-ic { width: 15px; height: 15px; } }
+
+/* 9 déc. 2026 (5) — sous les cartes métiers (non cliquables) : lien vers les vraies pubs clients */
+.x2 .mmore { margin-top: 18px; text-align: center; }
+.x2 .mmore a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 6px; font: 600 15px/1.2 var(--f-d); color: var(--ink); text-decoration: underline; text-decoration-color: rgba(210, 255, 77, .5); text-underline-offset: 4px; }
+.x2 .mmore a span { display: inline-block; color: var(--acc); text-decoration: none; }
+@media (hover: hover) { .x2 .mmore a:hover { text-decoration-color: var(--acc); } }
+
+/* 9 déc. 2026 (6) — passage du haut de page vers « Une pub pour chaque métier » : moins de vide (iPhone 54 → 36 px, ordinateur 118 → 74 px)
+   et plus de trait : la lueur verte du haut était coupée net en bas, elle s'efface maintenant avant la fin (le voile du fond finit déjà sur le noir de la page). */
+.hero { padding-bottom: 14px; }
+.x2-first { padding-top: 22px; }
+.hero::after { -webkit-mask-image: linear-gradient(180deg, #000 30%, transparent 76%); mask-image: linear-gradient(180deg, #000 30%, transparent 76%); }
+@media (min-width: 1000px) {
+  .hero { padding-bottom: 34px; }
+  .x2-first { padding-top: 40px; }
+  .hero::after { -webkit-mask-image: linear-gradient(180deg, #000 45%, transparent 87%); mask-image: linear-gradient(180deg, #000 45%, transparent 87%); }
+}
+/* (suite) le fin trait de séparation en haut des sections est retiré pour « Une pub pour chaque métier » seulement (la suite directe du haut de page).
+   NB : ne pas laisser déborder le bas de .hero (overflow-y visible essayé : un fil de vidéo du mur apparaissait au défilement sur Mac). */
+.sec.x2-first::after { display: none; }
+/* (suite) l'ombre du bloc des offres est coupée au bas du haut de page (découpé exprès) : on dessine la même ombre, au même endroit,
+   juste sous la limite (::before de la section métiers, rogné au-dessus), pour qu'elle continue sans marche. Le texte de la section reste au-dessus. */
+.sec.x2-first::before { content: ""; position: absolute; top: calc(-14px - 300px); left: var(--gut); width: min(560px, calc(100% - 2 * var(--gut))); height: 300px; border-radius: 28px; box-shadow: 0 30px 80px -30px rgba(0, 0, 0, .9); clip-path: inset(314px -160px -220px -160px); pointer-events: none; }
+.sec.x2-first > .wrap { position: relative; }
+@media (min-width: 1000px) { .sec.x2-first::before { top: calc(-34px - 300px); left: calc(var(--gut) + max(0px, (100% - 2 * var(--gut) - 1240px) / 2)); width: 560px; clip-path: inset(334px -160px -220px -160px); } }

@@ -28,6 +28,8 @@ const U = [
   { key: 'mactrade', kind: 'pub', dur: '0:21' },     // projet client Pro Studio, à côté de la Pizzeria
   { key: 'atlas', kind: 'pub', dur: '0:26' },        // projet client Premium : rénovation (30 nov.)
   { key: 'txm', kind: 'pub', dur: '0:28' },          // projet client Premium : agence de communication (30 nov.)
+  { key: 'drivlife', kind: 'pub', dur: '0:42' },     // projet client : application pour taxis (20 déc.)
+  { key: 'pizzissima2', kind: 'pub', dur: '0:49' },  // projet client : Pizzissima Versailles, vidéo 1 (20 déc.)
 ];
 // Les deux formules. « guide » : l'échange personnalisé (je t'explique). « creation » : la création sur mesure (je réalise et je livre).
 // Chaque formule a son lien de paiement Stripe et ses types de projet.

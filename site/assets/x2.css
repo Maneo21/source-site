@@ -713,3 +713,8 @@
 .sec.x2-first::before { content: ""; position: absolute; top: calc(-14px - 300px); left: var(--gut); width: min(560px, calc(100% - 2 * var(--gut))); height: 300px; border-radius: 28px; box-shadow: 0 30px 80px -30px rgba(0, 0, 0, .9); clip-path: inset(314px -160px -220px -160px); pointer-events: none; }
 .sec.x2-first > .wrap { position: relative; }
 @media (min-width: 1000px) { .sec.x2-first::before { top: calc(-34px - 300px); left: calc(var(--gut) + max(0px, (100% - 2 * var(--gut) - 1240px) / 2)); width: 560px; clip-path: inset(334px -160px -220px -160px); } }
+
+/* 20 déc. 2026 — ligne du haut : Pizzeria, DrivLife, Pizzissima Versailles, Rénovation ; en bas : Agence puis Trading (Restaurant TacNaan et E-commerce retirés). Téléphone : les deux nouvelles juste après la Pizzeria. */
+@media (max-width: 760px) {
+  .x2 .wwork [data-play="drivlife"], .x2 .wwork [data-xpv="drivlife"], .x2 .wwork [data-pv="drivlife"], .x2 .wwork [data-play="pizzissima2"], .x2 .wwork [data-xpv="pizzissima2"], .x2 .wwork [data-pv="pizzissima2"] { order: 2; }
+}

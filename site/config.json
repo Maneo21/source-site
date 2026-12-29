@@ -165,7 +165,7 @@
       "id": "drivlife",
       "on": true,
       "cuts": true,
-      "src": "/assets/media/avis-drivlife.m4a?v=f512483044",
+      "src": "/assets/media/voix-drivlife.mp4?v=f512483044",
       "name": {
         "fr": "DrivLife",
         "en": "DrivLife"
@@ -270,7 +270,7 @@
         26.66
       ],
       "haut": {
-        "src": "/assets/media/avis-drivlife-court.m4a?v=ad59b1e563",
+        "src": "/assets/media/voix-drivlife-court.mp4?v=ad59b1e563",
         "seconds": 11,
         "peaks": [
           0.29,
@@ -340,7 +340,7 @@
       "id": "txm",
       "on": true,
       "cuts": true,
-      "src": "/assets/media/avis-txm.m4a?v=f15c94509c",
+      "src": "/assets/media/voix-txm.mp4?v=f15c94509c",
       "name": {
         "fr": "TXM Production",
         "en": "TXM Production"
@@ -440,7 +440,7 @@
         "en": "“It’s even better than I imagined.”"
       },
       "haut": {
-        "src": "/assets/media/avis-txm-court.m4a?v=f1a674f9bc",
+        "src": "/assets/media/voix-txm-court.mp4?v=f1a674f9bc",
         "seconds": 5,
         "marks": [
           0,

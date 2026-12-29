@@ -5,7 +5,7 @@
 (() => {
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const NB = ' ', MEDIA = '/assets/media/';
-  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches || !!navigator.connection?.saveData;
   const TT = /BytedanceWebview|musical_ly|trill_|TikTok/i.test(navigator.userAgent) || /[?&]tiktok=1(&|$)/.test(location.search);
   const SAFE = document.body.classList.contains('pub') && (TT || matchMedia('(hover: none) and (pointer: coarse)').matches);
   const player = document.getElementById('player');
@@ -23,7 +23,7 @@
     const vis = new IntersectionObserver(es => es.forEach(e => {
       if (e.isIntersecting) { shown.add(e.target); if (!playerOpen()) play(e.target); }
       else { shown.delete(e.target); e.target.pause(); }
-    }), { threshold: .2 });
+    }), { threshold: matchMedia('(max-width: 760px)').matches ? .55 : .2 }); // téléphone : seules les vidéos bien visibles tournent
     vids.forEach(v => { near.observe(v); vis.observe(v); });
     if (player) new MutationObserver(() => { if (playerOpen()) vids.forEach(v => v.pause()); else shown.forEach(play); }).observe(player, { attributes: true, attributeFilter: ['hidden'] });
     document.addEventListener('visibilitychange', () => { if (document.hidden) vids.forEach(v => v.pause()); else if (!playerOpen()) shown.forEach(play); });
@@ -117,7 +117,7 @@
 (() => {
   const cards = [...document.querySelectorAll('.trio-hero.duo .tri')];
   if (!cards.length) return;
-  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches || !!navigator.connection?.saveData;
   const TT = /BytedanceWebview|musical_ly|trill_|TikTok/i.test(navigator.userAgent) || /[?&]tiktok=1(&|$)/.test(location.search);
   const COARSE = matchMedia('(hover: none) and (pointer: coarse)').matches;
   const SAFE = TT || (document.body.classList.contains('pub') && COARSE) || RM || navigator.connection?.saveData;

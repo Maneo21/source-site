@@ -25,10 +25,13 @@ const U = [
   { key: 'tacnaan', kind: 'pub', dur: '0:22' },
   { key: 'etages', kind: 'pub', dur: '0:18' },
   { key: 'pizzissima', kind: 'pub', dur: '0:35' },   // affichée en premier dans les pubs studio ; placée en fin de liste pour ne pas changer U[0]
-  { key: 'mactrade', kind: 'pub', dur: '0:21' },     // projet client Pro Studio, à côté de la Pizzeria
+  { key: 'mactrade', kind: 'pub', dur: '0:22' },     // projet client Pro Studio, à côté de la Pizzeria
   { key: 'atlas', kind: 'pub', dur: '0:26' },        // projet client Premium : rénovation (30 nov.)
   { key: 'txm', kind: 'pub', dur: '0:28' },          // projet client Premium : agence de communication (30 nov.)
-  { key: 'drivlife', kind: 'pub', dur: '0:42' },     // projet client : application pour taxis (20 déc.)
+  { key: 'drivlife2', kind: 'pub', dur: '0:25' },     // projet client : application pour taxis (20 déc.)
+  { key: 'frigo', kind: 'pub', dur: '0:28' },        // projet client : Pizzissima, « Frigo vide » (28 déc.), à la place de la première vidéo
+  { key: 'caillou', kind: 'pub', dur: '0:36', wide: true },   // film du studio (28 déc.)
+  { key: 'enface', kind: 'pub', dur: '0:34', wide: true },    // film du studio (28 déc.)
   { key: 'pizzissima2', kind: 'pub', dur: '0:49' },  // projet client : Pizzissima Versailles, vidéo 1 (20 déc.)
 ];
 // Les deux formules. « guide » : l'échange personnalisé (je t'explique). « creation » : la création sur mesure (je réalise et je livre).
@@ -464,14 +467,11 @@ const Wl = { tiles: [], vis: false };
 function initWall() {
   const wall = $('[data-wall]');
   if (!wall) return;
-  // une seule tuile animée par création (et sa copie, quatre plus bas, qui sert à la boucle) : quatre sur ordinateur, trois sur téléphone
-  const wide = WIDE.matches, max = wide ? 4 : 3, used = new Set(), live = new Set(), cols = $$('.wcol', wall);
-  for (const i of wide ? [0, 2, 1, 3] : [1, 2, 0, 3]) for (const col of cols) {
-    const ts = $$('.wt', col), t = ts[i];
-    if (t && used.size < max && !used.has(t.dataset.k)) { used.add(t.dataset.k); live.add(t); if (ts[i + 4]) live.add(ts[i + 4]); }
-  }
+  // 28 déc. 2026 : les tuiles marquées data-anime ont un extrait ; wallPlay n'en joue que cinq à la fois (trois sur téléphone)
+  Wl.max = WIDE.matches ? 5 : 3;
+  const cols = $$('.wcol', wall);
   cols.forEach(col => $$('.wt', col).forEach(t => {
-    if (!autoplay || !live.has(t)) return;
+    if (!autoplay || !('anime' in t.dataset)) return;
     const v = document.createElement('video');
     Object.assign(v, { muted: true, loop: true, playsInline: true, preload: 'none' });
     v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true'); v.tabIndex = -1;
@@ -485,8 +485,10 @@ function initWall() {
   new IntersectionObserver(es => { Wl.vis = es[0].isIntersecting; wall.classList.toggle('still', !Wl.vis); wallPlay(); }).observe(wall);
 }
 function wallPlay() {
+  let n = 0;
   for (const w of Wl.tiles) {
-    if (Wl.vis && w.on && !P.open && !document.hidden) {
+    if (Wl.vis && w.on && !P.open && !document.hidden && n < Wl.max) {
+      n++;
       if (!w.v.getAttribute('src')) w.v.src = w.v.dataset.src;
       w.v.play().catch(() => {});
     } else if (!w.v.paused) w.v.pause();
@@ -919,6 +921,7 @@ function openPlayer(k = 0, origin = null, kind = 'key') {
   lastKind = u.kind;
   // le focus n'est déplacé (puis rendu) que pour le clavier et la souris : au doigt, il reste où il est
   P.focus = kind !== 'tap';
+  if (P.focus) for (const e of [$('main'), $('[data-top]'), $('.foot')]) if (e) e.inert = true; // la touche Tab reste dans le lecteur
   P.soft = COARSE;
   lastFocus = document.activeElement;
   el.hidden = false;
@@ -973,6 +976,7 @@ function closePlayer() {
     try { v.load(); } catch { /* rien à décharger */ }
     if (el.contains(document.activeElement)) document.activeElement.blur();
     lock(false, P.soft); mediaHold(); kick();
+    if (P.focus && els.sheet.hidden) for (const e of [$('main'), $('[data-top]'), $('.foot')]) if (e) e.inert = false;
     if (P.focus) lastFocus?.focus?.({ preventScroll: true });
     diag('lecteur fermé');
   };

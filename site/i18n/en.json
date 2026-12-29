@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Custom video ads & 3D motion design · IA Motion Studio",
-    "description": "Custom video ads in 3D motion design for TikTok and Instagram: restaurants, barbers, shops, garages, brands. On quote, or Premium at {priceCreation} delivered in 48 hours.",
+    "description": "Custom 3D video ads for TikTok and Instagram: restaurants, tradespeople, shops, apps, brands. Reference package at {priceCreation}, delivered in 48 hours; other projects by custom quote.",
     "legalTitle": "Legal information · {brand}",
     "merciTitle": "Thank you · {brand}"
   },
@@ -37,7 +37,7 @@
       "a website"
     ],
     "post": "like this?",
-    "sub": "Professional video ads, custom-made for your business, delivered within 48 hours.",
+    "sub": "<span class=\"petit\">Your video ad for <b>{tiers.studio.priceTier}</b>. A quote for the rest.</span><span class=\"grand\">Custom video ads for your business. <b>Reference package at {tiers.studio.priceTier}</b>, a quote for everything else.</span>",
     "prev": "Previous video",
     "next": "Next video",
     "safe": "One-time payment · secured by Stripe",
@@ -66,7 +66,7 @@
     "seek": "Video position",
     "replay": "Replay",
     "endTitle": "Your turn?",
-    "endSub": "I build it for you, from brief to delivery."
+    "endSub": "I build it for you, from the first message to delivery."
   },
   "offers": {
     "kicker": "The options",
@@ -165,7 +165,7 @@
           "l": "In one sentence",
           "essentielle": "A real, polished, punchy ad at a small price",
           "pro": "More detail, more impact",
-          "studio": "A complete world, built for your brand",
+          "studio": "The reference package: a complete ad at a fixed price",
           "campagne": "Any video over 30 seconds, several videos or a special request"
         },
         {
@@ -218,9 +218,9 @@
     "launchHero": "Essentielle: launch price",
     "campagne": {
       "name": "Pro project",
-      "price": "On quote",
+      "price": "By quote",
       "heroBadge": "Special request",
-      "mini": "Any length\nany project\nall formats",
+      "mini": "Over {tiers.studio.videoSeconds} s\nseveral videos\nfully tailored",
       "sum": "For your business · all formats · one or more videos · quick reply",
       "cta": "Get a quote on WhatsApp",
       "pick": "Get a quote",
@@ -244,12 +244,12 @@
     "pickHint": "Click the offer that suits you",
     "pickHintTouch": "Tap the offer that suits you",
     "detLink": {
-      "studio": "See what the Premium offer includes",
+      "studio": "See the Premium details",
       "campagne": "See what the Pro project includes"
     },
     "details": {
       "studio": {
-        "text": "A real video ad for your business, ready to post within {deliveryHours} hours.",
+        "text": "My reference package: a real video ad for your business, at a fixed price, ready to publish in {deliveryHours} h.",
         "items": [
           "One video ad up to {videoSeconds} seconds, in several scenes",
           "Highly advanced 3D, from your photos and visuals, or built from scratch",
@@ -407,7 +407,7 @@
     "from": "from"
   },
   "footer": {
-    "tagline": "Independent creative studio · one point of contact, from brief to delivery.",
+    "tagline": "Independent creative studio · one point of contact, from the first message to delivery.",
     "mentions": "Legal notice",
     "cgv": "Terms of sale",
     "privacy": "Privacy",
@@ -418,7 +418,7 @@
   },
   "sticky": {
     "cta": "Choose my option",
-    "note": "On quote · or Premium at {tiers.studio.priceTier}, delivered in {tiers.studio.deliveryHours} h"
+    "note": "Premium for {tiers.studio.priceTier} · other projects by quote"
   },
   "sheet": {
     "kicker": "Summary",
@@ -456,7 +456,7 @@
           "studio": "A scrolling website with 3D effects, in several sections. I put it online; the domain name is not included."
         }
       },
-      "ship": "Delivered by email or WhatsApp, within {deliveryHours} hours",
+      "ship": "Delivered by email or WhatsApp, within {deliveryHours} hours of your payment or of receiving your information",
       "consent": "I ask for the work to start as soon as I pay, and I acknowledge that I lose my right of withdrawal once my creation has been fully delivered.",
       "redirect": "You’ll be redirected to Stripe to pay securely. Right after, you’ll get an email: reply to it to give me the details of your project.",
       "other": "Rather do it yourself? The Motion 3D Kit"
@@ -496,7 +496,7 @@
         },
         {
           "t": "Your creation, within {deliveryHours} hours",
-          "d": "I deliver it by email, from {contact}, to the address used for payment, or by WhatsApp if you prefer. After that, {revisionsIncluded} within {revisionDays} days: just reply to my message."
+          "d": "The time starts at your payment, or when I receive your information if you send it later. I deliver it by email, from {contact}, to the address used for payment, or by WhatsApp if you prefer. After that, {revisionsIncluded} within {revisionDays} days: just reply to my message."
         }
       ],
       "send": "Describe my project by email",
@@ -586,5 +586,159 @@
     "hint": "Real screenshots · tap to enlarge",
     "barMailShort": "Email",
     "barDmShort": "TikTok"
+  },
+  "v4": {
+    "nav": {
+      "avis": "Reviews",
+      "studio": "The studio",
+      "contact": "Contact me",
+      "voir": "See the reviews"
+    },
+    "q": {
+      "t": "A question about your ad?",
+      "d": "Write to me, I reply personally.",
+      "tk": "on TikTok"
+    },
+    "conf": {
+      "kick": "An independent studio, one person to talk to",
+      "title": "You know <em class=\"acc\">who you’re talking to.</em>",
+      "me": {
+        "t": "Evan, founder of the studio",
+        "d": "I started IA Motion Studio near Paris. You talk to me directly, and I make your ad myself."
+      },
+      "eng": "My commitments",
+      "at": {
+        "m1": "I need an ad for my app.",
+        "dv": "Your quote",
+        "dp": "Price",
+        "dd": "Timing",
+        "df": "Set in advance",
+        "cmd": "I accept",
+        "ok": "Quote accepted",
+        "d1": "3D model",
+        "d2": "Final image",
+        "r1": "More light here?",
+        "r2": "Your change is done",
+        "pause": "Pause or resume the animation"
+      },
+      "steps": {
+        "t": "How it works",
+        "s1": {
+          "t": "You tell me about your project",
+          "d": "You get a quote, then you decide."
+        },
+        "s2": {
+          "t": "I create your ad",
+          "d": "Within the time set in your quote. <strong>{tiers.studio.deliveryHours} hours</strong> for the {tiers.studio.priceTier} package."
+        },
+        "s3": {
+          "t": "You ask for your changes",
+          "d": "Set in your quote. <strong>{tiers.studio.revisionCount} included</strong> in the {tiers.studio.priceTier} package."
+        }
+      },
+      "quote": {
+        "b": "Ask for my quote",
+        "o": "or order the {tiers.studio.priceTier} package"
+      },
+      "p1": {
+        "t": "The price is set beforehand.",
+        "d": "No subscription, nothing to add later."
+      },
+      "p2": {
+        "t": "The video is yours.",
+        "d": "I never show it without your agreement."
+      },
+      "p3": {
+        "t": "A registered business.",
+        "d": "French studio, invoice provided. <em>SIRET 108 814 591 00013</em>"
+      }
+    },
+    "fin": {
+      "kick": "Let’s talk about your ad",
+      "title": "Your business deserves <em class=\"acc\">to be seen.</em>",
+      "sub": "The reference package is {tiers.studio.priceTier}. For any other project, I’ll send you a quote.",
+      "order": "Order for {tiers.studio.priceTier}",
+      "quote": "My quote on WhatsApp",
+      "ask": "A question before you start?",
+      "askD": "Write to me: I reply personally."
+    },
+    "real": {
+      "kick": "Examples of client ads",
+      "title": "They trusted me <em class=\"acc\">with their ad.</em>",
+      "lead": "A restaurant, an app, home renovation, an agency, trading: real clients. <span class=\"au-clic\">Click</span><span class=\"au-doigt\">Tap</span> a video to watch it with sound.",
+      "client": "Client project",
+      "resto": "Restaurant",
+      "appli": "App",
+      "reno": "Renovation",
+      "agence": "Agency",
+      "trading": "Trading",
+      "studio": "Studio film",
+      "f1": "The stone",
+      "f2": "Next door",
+      "watch": "Watch with sound",
+      "note": "Up to {tiers.studio.videoSeconds} s: the {tiers.studio.priceTier} package. Longer: a custom quote. “The stone” and “Next door” are two films made for the studio."
+    },
+    "pied": {
+      "site": "The studio",
+      "moi": "About me",
+      "contact": "Contact",
+      "infos": "Information"
+    },
+    "of": {
+      "s1": "Highly detailed 3D",
+      "s2": "Delivered in {tiers.studio.deliveryHours} h",
+      "s3": "Up to {tiers.studio.videoSeconds} s",
+      "c1": "Over {tiers.studio.videoSeconds} s",
+      "c2": "Several videos",
+      "c3": "Fully tailored"
+    },
+    "ref": {
+      "studio": "Reference package",
+      "campagne": "Every other project"
+    },
+    "avis": {
+      "kick": "Client reviews",
+      "title": "What my clients <em class=\"acc\">told me.</em>",
+      "seeMail": "See the email",
+      "seeMsg": "See the message",
+      "note": "Excerpts from real messages, translated from French. Names are hidden in the written ones.",
+      "film": "Watch the ad",
+      "lire": "Read",
+      "fermer": "Close",
+      "texte": " the text",
+      "origine": "Original message in French, name hidden",
+      "k": {
+        "q": "Honestly, perfect, magnificent, spot on.",
+        "l": "Perfect, magnificent, spot on."
+      },
+      "t": {
+        "q": "It’s even better than I imagined.",
+        "l": "Honestly, it’s exceptional."
+      },
+      "mail": "<p>Hello Evan,</p><p>Thank you so much, the videos are incredible! I really didn’t expect such a beautiful, well-made result. <mark>It’s exactly the world I wanted</mark> for (name hidden).</p><p>I just have one small request: would it be possible to add 5 to 10 seconds to the video? It’s so beautiful that it feels like it ends too soon, you’re left wanting more.</p><p>If that costs extra, please tell me.</p><p>I also wanted to tell you that I love what you do. Independent entrepreneurs like you inspire me enormously, it’s exactly what I want to become. Honestly, you’re an absolute beast in your field!</p><p>Well done again on your work, and thank you!</p>",
+      "a1": {
+        "q": "<small>I really didn’t expect such a beautiful, well-made result.</small> <em>It’s exactly the world I wanted…</em>",
+        "l": "It’s exactly the world I wanted…",
+        "c": "Client, video ad",
+        "h": "Email",
+        "s": "“You’re an absolute beast in your field!”",
+        "who": "Client · video ad",
+        "how": "Received by email"
+      },
+      "a2": {
+        "q": "The quality is incredible, and you did it fast too! <em>I’ll keep you for my next videos, that’s for sure ;)</em>",
+        "who": "Client · TikTok video",
+        "how": "Received as a private message"
+      },
+      "a3": {
+        "q": "<small>Your work was really well done, delivered very quickly,</small> no need for any revision, <em>the first result was perfect.</em>",
+        "l": "The first result was perfect.",
+        "c": "Client, TikTok ad",
+        "h": "Private message",
+        "s": "No revisions",
+        "who": "Client · TikTok ad",
+        "how": "Received as a private message"
+      }
+    }
   }
 }

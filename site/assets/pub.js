@@ -124,10 +124,12 @@ if (!SAFE) {
 // bord droit, mesuré sur la capture d'Evan du 22 oct.). Elle ne bloque rien : « Plus tard » la ferme pour la visite. Elle revient une
 // fois, au moment de choisir une formule (le paiement est plus simple dans Safari ou Chrome).
 if (SAFE) {
-  const EN = /^en/i.test(document.documentElement.lang || '');
-  const T = EN
-    ? { t: 'Open the site in your browser', d: 'For a better experience and an easier checkout.', pt: 'To pay, open the site in your browser', pd: 'Checkout is easier in Safari or Chrome.', s: 'Tap <b class="ttb-k"><i>•</i><i>•</i><i>•</i></b> at the top right, then <b>“Open in browser”</b>.', copy: 'Copy link', copied: 'Link copied ✓', later: 'Later', fail: 'Long-press to copy' }
-    : { t: 'Ouvrez le site dans votre navigateur', d: 'Pour une meilleure expérience et un paiement plus simple.', pt: 'Pour payer, ouvrez le site dans votre navigateur', pd: 'Le paiement est plus simple dans Safari ou Chrome.', s: 'Touchez <b class="ttb-k"><i>•</i><i>•</i><i>•</i></b> en haut à droite, puis <b>« Ouvrir dans le navigateur »</b>.', copy: 'Copier le lien', copied: 'Lien copié ✓', later: 'Plus tard', fail: 'Appui long pour copier' };
+  const TEXTES = {
+    en: { t: 'Open the site in your browser', d: 'For a better experience and an easier checkout.', pt: 'To pay, open the site in your browser', pd: 'Checkout is easier in Safari or Chrome.', s: 'Tap <b class="ttb-k"><i>•</i><i>•</i><i>•</i></b> at the top right, then <b>“Open in browser”</b>.', copy: 'Copy link', copied: 'Link copied ✓', later: 'Later', fail: 'Long-press to copy' },
+    fr: { t: 'Ouvrez le site dans votre navigateur', d: 'Pour une meilleure expérience et un paiement plus simple.', pt: 'Pour payer, ouvrez le site dans votre navigateur', pd: 'Le paiement est plus simple dans Safari ou Chrome.', s: 'Touchez <b class="ttb-k"><i>•</i><i>•</i><i>•</i></b> en haut à droite, puis <b>« Ouvrir dans le navigateur »</b>.', copy: 'Copier le lien', copied: 'Lien copié ✓', later: 'Plus tard', fail: 'Appui long pour copier' },
+  };
+  const langue = () => TEXTES[/^en/i.test(document.documentElement.lang || '') ? 'en' : 'fr'];
+  let T = langue(), dejaPay = false;
   const box = document.createElement('div');
   box.className = 'ttb'; box.hidden = true;
   box.setAttribute('role', 'dialog'); box.setAttribute('aria-live', 'polite');
@@ -135,16 +137,24 @@ if (SAFE) {
     <div class="ttb-in">
       <p class="ttb-t" data-ttb-t></p>
       <p class="ttb-d" data-ttb-d></p>
-      <p class="ttb-s">${T.s}</p>
+      <p class="ttb-s" data-ttb-s>${T.s}</p>
       <div class="ttb-b"><button type="button" class="ttb-copy" data-ttb-copy>${T.copy}</button><button type="button" class="ttb-x" data-ttb-x>${T.later}</button></div>
     </div>`;
   document.body.append(box);
   const KEY = 'ttb-ferme';
   let closed = false, payShown = false;
   try { closed = sessionStorage.getItem(KEY) === '1'; } catch { /* navigation privée */ }
+  const ecrire = () => {
+    T = langue();
+    $('[data-ttb-t]', box).textContent = dejaPay ? T.pt : T.t;
+    $('[data-ttb-d]', box).textContent = dejaPay ? T.pd : T.d;
+    $('[data-ttb-s]', box).innerHTML = T.s;
+    $('[data-ttb-copy]', box).textContent = T.copy;
+    $('[data-ttb-x]', box).textContent = T.later;
+  };
+  new MutationObserver(ecrire).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
   const show = pay => {
-    $('[data-ttb-t]', box).textContent = pay ? T.pt : T.t;
-    $('[data-ttb-d]', box).textContent = pay ? T.pd : T.d;
+    dejaPay = !!pay; ecrire();
     box.hidden = false;
     requestAnimationFrame(() => requestAnimationFrame(() => box.classList.add('on')));
     diag(`invitation navigateur${pay ? ' (paiement)' : ''}`);
@@ -154,7 +164,9 @@ if (SAFE) {
     try { sessionStorage.setItem(KEY, '1'); } catch { /* navigation privée */ }
     setTimeout(() => { if (!box.classList.contains('on')) box.hidden = true; }, 450);
   };
-  if (!closed) setTimeout(() => show(false), 1500);
+  // l'invitation n'apparaît qu'après les offres : elle ne cache plus le titre ni l'avis
+  const offres = document.querySelector('.hero-offers');
+  if (!closed && offres) { const o = new IntersectionObserver(([e]) => { if (e.isIntersecting || e.boundingClientRect.bottom > 0) return; o.disconnect(); if (!payShown) show(false); }); o.observe(offres); }
   $('[data-ttb-x]', box).addEventListener('click', hide);
   $('[data-ttb-copy]', box).addEventListener('click', async e => {
     const b = e.currentTarget, url = location.origin + '/';

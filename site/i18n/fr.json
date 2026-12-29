@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Pub vidéo personnalisée et motion design 3D · IA Motion Studio",
-    "description": "Pubs vidéo en motion design 3D pour TikTok et Instagram : restaurants, barbiers, boutiques, garages, marques. Sur devis, ou Premium à {priceCreation} livrée en 48 h.",
+    "description": "Pubs vidéo en 3D sur mesure pour TikTok et Instagram : restaurants, artisans, boutiques, applications, marques. Formule de référence à {priceCreation}, livrée en 48 h ; autres projets sur devis.",
     "legalTitle": "Informations légales · {brand}",
     "merciTitle": "Merci · {brand}"
   },
@@ -37,7 +37,7 @@
       "un site"
     ],
     "post": "comme ça ?",
-    "sub": "Pubs vidéo professionnelles, faites sur mesure pour votre entreprise, livrées en 48 h.",
+    "sub": "<span class=\"petit\">Votre pub vidéo à <b>{tiers.studio.priceTier}</b>. Le reste sur devis.</span><span class=\"grand\">Pubs vidéo sur mesure pour votre entreprise. <b>Formule de référence à {tiers.studio.priceTier}</b>, le reste sur devis.</span>",
     "prev": "Vidéo précédente",
     "next": "Vidéo suivante",
     "safe": "Paiement unique · sécurisé par Stripe",
@@ -65,8 +65,8 @@
     "unmute": "Activer le son",
     "seek": "Position dans la vidéo",
     "replay": "Revoir",
-    "endTitle": "Et votre projet ?",
-    "endSub": "Je le réalise pour vous, du brief à la livraison."
+    "endTitle": "Et votre projet ?",
+    "endSub": "Je le réalise pour vous, du premier message à la livraison."
   },
   "offers": {
     "kicker": "Les formules",
@@ -78,16 +78,16 @@
       "name": "Kit Motion 3D",
       "tag": "Vous créez",
       "short": "Vos vidéos 3D avec votre Claude Code",
-      "pitch": "Mes outils et ma méthode, à donner à votre Claude Code : il crée vos pubs et vos vidéos en vraie 3D, dans ce style.",
+      "pitch": "Mes outils et ma méthode, à donner à votre Claude Code : il crée vos pubs et vos vidéos en vraie 3D, dans ce style.",
       "items": [
-        "La méthode complète : idée, voix, caméra, montage sur la musique, son",
+        "La méthode complète : idée, voix, caméra, montage sur la musique, son",
         "Le moteur vidéo 3D et mes outils de rendu et de contrôle",
         "Une vidéo de démonstration à rendre chez vous",
         "Envoyé par e-mail après le paiement"
       ],
-      "delay": "Envoyé par e-mail sous 24 h",
+      "delay": "Envoyé par e-mail sous 24 h",
       "cta": "Acheter le kit",
-      "for": "Vous préférez le faire vous‑même ?",
+      "for": "Vous préférez le faire vous‑même ?",
       "for2": "Vous voulez créer vous‑même",
       "ctaShort": "Acheter",
       "badge": "Nouveau"
@@ -112,11 +112,11 @@
         "{videos} pub jusqu’à {videoSeconds} secondes, en plusieurs scènes",
         "3D très poussée, créée pour votre marque, à partir de vos visuels ou de zéro",
         "Voix off et sous-titres",
-        "Tous les formats : vertical, carré, horizontal",
+        "Tous les formats : vertical, carré, horizontal",
         "Disponible pour échanger sur votre projet, par e-mail ou WhatsApp"
       ],
-      "sum": "{videos} de {videoSeconds} s max. · plusieurs scènes · tous formats · {revisions} · {deliveryHours} h",
-      "mini": "3D très poussée\nlivrée en {deliveryHours} h\njusqu’à {videoSeconds} s"
+      "sum": "{videos} de {videoSeconds} s max. · plusieurs scènes · tous formats · {revisions} · {deliveryHours} h",
+      "mini": "3D très poussée\nlivrée en {deliveryHours} h\njusqu’à {videoSeconds} s"
     },
     "pro": {
       "name": "Pro Studio",
@@ -125,13 +125,13 @@
       "cta": "Choisir Pro Studio",
       "items": [
         "{videos} studio (pub ou motion) de {videoSeconds} secondes, sur mesure",
-        "3D plus poussée : lumière, reflets et détails",
+        "3D plus poussée : lumière, reflets et détails",
         "Voix off et sous-titres",
         "Formats vertical et carré",
         "Disponible pour échanger sur votre projet, par e-mail ou WhatsApp"
       ],
-      "sum": "{videos} studio de {videoSeconds} s · 3D plus poussée · voix off et sous-titres · vertical + carré · {revisions} · {deliveryHours} h",
-      "mini": "Rendu studio\n{videoSeconds} s",
+      "sum": "{videos} studio de {videoSeconds} s · 3D plus poussée · voix off et sous-titres · vertical + carré · {revisions} · {deliveryHours} h",
+      "mini": "Rendu studio\n{videoSeconds} s",
       "heroBadge": "Pour commencer"
     },
     "essentielle": {
@@ -147,8 +147,8 @@
         "Format vertical, prête pour TikTok et Instagram",
         "Disponible pour échanger sur votre projet, par e-mail ou WhatsApp"
       ],
-      "sum": "{videos} ≈ {videoSeconds} s · voix off et sous-titres · vertical · {revisions} · {deliveryHours} h",
-      "mini": "Pub rythmée\n{videoSeconds} s",
+      "sum": "{videos} ≈ {videoSeconds} s · voix off et sous-titres · vertical · {revisions} · {deliveryHours} h",
+      "mini": "Pub rythmée\n{videoSeconds} s",
       "heroBadge": "Pour commencer"
     },
     "compare": {
@@ -165,21 +165,21 @@
           "l": "En une phrase",
           "essentielle": "Une vraie pub soignée et rythmée, à petit prix",
           "pro": "Plus de détails, plus d’impact",
-          "studio": "Un univers complet, créé pour votre marque",
+          "studio": "La formule de référence : une pub complète, à prix fixe",
           "campagne": "Toute vidéo de plus de 30 s, plusieurs vidéos ou une demande particulière"
         },
         {
           "l": "3D",
           "essentielle": "Oui, dans mes styles",
-          "pro": "Oui, plus poussée : lumière, reflets, détails",
+          "pro": "Oui, plus poussée : lumière, reflets, détails",
           "studio": "Oui, très poussée, plusieurs scènes",
           "campagne": "Oui, au niveau que vous choisissez"
         },
         {
           "l": "Durée",
-          "essentielle": "≈ {tiers.essentielle.videoSeconds} s",
-          "pro": "{tiers.pro.videoSeconds} s",
-          "studio": "jusqu’à {tiers.studio.videoSeconds} s",
+          "essentielle": "≈ {tiers.essentielle.videoSeconds} s",
+          "pro": "{tiers.pro.videoSeconds} s",
+          "studio": "jusqu’à {tiers.studio.videoSeconds} s",
           "campagne": "selon le projet"
         },
         {
@@ -205,35 +205,35 @@
         },
         {
           "l": "Livraison",
-          "essentielle": "{tiers.essentielle.deliveryHours} h",
-          "pro": "{tiers.pro.deliveryHours} h",
-          "studio": "{tiers.studio.deliveryHours} h",
+          "essentielle": "{tiers.essentielle.deliveryHours} h",
+          "pro": "{tiers.pro.deliveryHours} h",
+          "studio": "{tiers.studio.deliveryHours} h",
           "campagne": "fixée dans le devis"
         }
       ],
       "pick": "Choisir",
-      "custom": "Un site web, un projet particulier ? Écrivez-moi : je vous réponds avec un devis."
+      "custom": "Un site web, un projet particulier ? Écrivez-moi : je vous réponds avec un devis."
     },
     "trioHint": "Touche une formule pour voir tout ce qu’elle comprend",
-    "launchHero": "Essentielle : prix de lancement",
+    "launchHero": "Essentielle : prix de lancement",
     "campagne": {
       "name": "Projet pro",
       "price": "Sur devis",
       "heroBadge": "Demande particulière",
-      "mini": "Durée libre\ntout projet\ntous formats",
+      "mini": "Plus de {tiers.studio.videoSeconds} s\nplusieurs vidéos\nselon vos besoins",
       "sum": "Pour votre entreprise · tous formats · une ou plusieurs vidéos · réponse rapide",
       "cta": "Mon devis sur WhatsApp",
       "pick": "Un devis",
       "devis": {
         "title": "Parlons de votre projet",
-        "text": "Une vidéo de plus de 30 s, plusieurs vidéos ou une demande particulière : dites-moi votre projet, je vous réponds rapidement avec un devis.",
+        "text": "Une vidéo de plus de 30 s, plusieurs vidéos ou une demande particulière : dites-moi votre projet, je vous réponds rapidement avec un devis.",
         "wa": "WhatsApp",
         "mail": "E-mail",
         "tel": "Appeler",
         "note": "Une fois le devis accepté, vous recevez votre facture avec un lien de paiement sécurisé par Stripe.",
         "waText": "Bonjour, je souhaite un devis pour une vidéo pour mon entreprise.",
         "mailSubject": "Demande de devis · vidéo pour mon entreprise",
-        "mailBody": "Bonjour,\n\nJe souhaite un devis pour une vidéo pour mon entreprise.\n\nEntreprise ou marque :\nCe que je veux mettre en avant :\nNombre de vidéos :\nFormats souhaités :\nDate souhaitée :\n\nMerci !"
+        "mailBody": "Bonjour,\n\nJe souhaite un devis pour une vidéo pour mon entreprise.\n\nEntreprise ou marque :\nCe que je veux mettre en avant :\nNombre de vidéos :\nFormats souhaités :\nDate souhaitée :\n\nMerci !"
       },
       "orMail": "Ou par e-mail"
     },
@@ -249,22 +249,22 @@
     },
     "details": {
       "studio": {
-        "text": "Une vraie pub vidéo pour votre entreprise, prête à publier en {deliveryHours} h.",
+        "text": "Ma formule de référence : une vraie pub vidéo pour votre entreprise, à prix fixe, prête à publier en {deliveryHours} h.",
         "items": [
           "Une vidéo pub jusqu’à {videoSeconds} secondes, en plusieurs scènes",
           "3D très poussée, à partir de vos photos et visuels, ou créée de zéro",
           "Voix off et sous-titres",
-          "Tous les formats : TikTok, Instagram, Facebook, site web",
+          "Tous les formats : TikTok, Instagram, Facebook, site web",
           "Livrée en {deliveryHours} h, avec {revisionsIncluded}",
           "On échange sur votre projet par e-mail ou WhatsApp"
         ],
         "note": "Paiement unique, sécurisé par Stripe."
       },
       "campagne": {
-        "text": "Pour toute vidéo qui sort du Premium : plus longue que 30 s, plusieurs vidéos ou une demande particulière.",
+        "text": "Pour toute vidéo qui sort du Premium : plus longue que 30 s, plusieurs vidéos ou une demande particulière.",
         "items": [
           "Une ou plusieurs vidéos, de la durée qu’il vous faut",
-          "Tous les formats : réseaux sociaux, site web, écrans",
+          "Tous les formats : réseaux sociaux, site web, écrans",
           "3D au niveau que vous souhaitez",
           "Prix, délai et retouches fixés ensemble dans le devis"
         ],
@@ -288,7 +288,7 @@
       },
       {
         "t": "Un vrai interlocuteur",
-        "d": "{creator} s’occupe de toi lui-même. Entreprise déclarée en France."
+        "d": "{creator} s’occupe de toi lui-même. Entreprise déclarée en France."
       },
       {
         "t": "Droit de rétractation",
@@ -308,7 +308,7 @@
         },
         {
           "t": "Vous le recevez par e-mail",
-          "d": "Je vous l’envoie à l’adresse du paiement, sous 24 h."
+          "d": "Je vous l’envoie à l’adresse du paiement, sous 24 h."
         },
         {
           "t": "Votre Claude Code l’installe",
@@ -324,11 +324,11 @@
         },
         {
           "t": "Vous décrivez votre projet",
-          "d": "En quelques mots, au moment de la commande, puis par e-mail ou WhatsApp. Un logo, des textes, des photos ? Vous me les envoyez aussi."
+          "d": "En quelques mots, au moment de la commande, puis par e-mail ou WhatsApp. Un logo, des textes, des photos ? Vous me les envoyez aussi."
         },
         {
           "t": "Je crée, je vous livre",
-          "d": "En 48 h, par e-mail ou WhatsApp. Puis vos retouches pour ajuster un détail."
+          "d": "En 48 h, par e-mail ou WhatsApp. Puis vos retouches pour ajuster un détail."
         }
       ]
     },
@@ -347,7 +347,7 @@
   },
   "get": {
     "exLabel": "Exemple illustratif",
-    "exPrompt": "« Crée une page d’accueil plein écran sur fond noir profond. Le nom apparaît lettre par lettre, puis la première photo s’ouvre en fondu au défilement, comme le générique d’un film… »",
+    "exPrompt": "« Crée une page d’accueil plein écran sur fond noir profond. Le nom apparaît lettre par lettre, puis la première photo s’ouvre en fondu au défilement, comme le générique d’un film… »",
     "exNote": "Exemple de structure, sur le projet « portfolio d’une photographe ». Ta réponse est écrite pour ton projet, avec l’explication de chaque choix.",
     "mail": {
       "from": "De",
@@ -372,23 +372,23 @@
     "items": [
       {
         "q": "Quelle formule choisir ?",
-        "a": "Pour commencer avec un petit budget : <b>Essentielle</b> ({priceCreation}). Pour un rendu studio, avec plus de détails : <b>Pro Studio</b> ({tiers.pro.priceTier}). Pour marquer les esprits avec un univers complet : <b>Premium</b> ({tiers.studio.priceTier}). Et pour apprendre à le faire vous-même : <b>Je vous guide</b> ({price})."
+        "a": "Pour commencer avec un petit budget : <b>Essentielle</b> ({priceCreation}). Pour un rendu studio, avec plus de détails : <b>Pro Studio</b> ({tiers.pro.priceTier}). Pour marquer les esprits avec un univers complet : <b>Premium</b> ({tiers.studio.priceTier}). Et pour apprendre à le faire vous-même : <b>Je vous guide</b> ({price})."
       },
       {
         "q": "Quelle différence entre les trois formules ?",
-        "a": "Le niveau de détail, la durée et les retouches. L’Essentielle : une vraie pub soignée et rythmée d’environ {tiers.essentielle.videoSeconds} s, avec de la 3D dans mes styles, voix off et sous-titres, format vertical, {tiers.essentielle.revisionsIncluded}, livrée en {tiers.essentielle.deliveryHours} h. La Pro Studio : {tiers.pro.videos} de {tiers.pro.videoSeconds} s en 3D plus poussée (lumière, reflets, détails), formats vertical et carré, {tiers.pro.revisionsIncluded}. La Premium : {tiers.studio.videos} jusqu’à {tiers.studio.videoSeconds} s en 3D très poussée et en plusieurs scènes, tous les formats, {tiers.studio.revisionsIncluded}. Le tableau « Comparer les trois formules » détaille tout."
+        "a": "Le niveau de détail, la durée et les retouches. L’Essentielle : une vraie pub soignée et rythmée d’environ {tiers.essentielle.videoSeconds} s, avec de la 3D dans mes styles, voix off et sous-titres, format vertical, {tiers.essentielle.revisionsIncluded}, livrée en {tiers.essentielle.deliveryHours} h. La Pro Studio : {tiers.pro.videos} de {tiers.pro.videoSeconds} s en 3D plus poussée (lumière, reflets, détails), formats vertical et carré, {tiers.pro.revisionsIncluded}. La Premium : {tiers.studio.videos} jusqu’à {tiers.studio.videoSeconds} s en 3D très poussée et en plusieurs scènes, tous les formats, {tiers.studio.revisionsIncluded}. Le tableau « Comparer les trois formules » détaille tout."
       },
       {
-        "q": "À qui appartient la création ?",
+        "q": "À qui appartient la création ?",
         "a": "À vous. Une fois payée et livrée, vous pouvez l’utiliser, la publier et la modifier librement, y compris en publicité. Je ne la réutilise pas sans votre accord."
       },
       {
-        "q": "Je débute complètement. Est-ce pour moi ?",
-        "a": "Oui. Avec une création, vous n’avez rien à savoir : vous décrivez, je réalise. Avec le Kit Motion 3D, c’est votre Claude Code qui crée, avec ma méthode et mes outils."
+        "q": "Je débute complètement. Est-ce pour moi ?",
+        "a": "Oui. Avec une création, vous n’avez rien à savoir : vous décrivez, je réalise. Avec le Kit Motion 3D, c’est votre Claude Code qui crée, avec ma méthode et mes outils."
       },
       {
         "q": "Et pour un site web ?",
-        "a": "Les sites web ne font pas partie des formules : ils se font sur devis. Écrivez-moi à {contact}, je vous réponds rapidement."
+        "a": "Les sites web ne font pas partie des formules : ils se font sur devis. Écrivez-moi à {contact}, je vous réponds rapidement."
       },
       {
         "q": "Et si je change d’avis ?",
@@ -401,13 +401,13 @@
     ]
   },
   "final": {
-    "title": "Vous le faites, ou *je m’en occupe ?*",
+    "title": "Vous le faites, ou *je m’en occupe ?*",
     "note": "Paiement unique · sécurisé par Stripe",
     "creation": "Je crée pour vous",
     "from": "dès"
   },
   "footer": {
-    "tagline": "Studio de création indépendant · un seul interlocuteur, du brief à la livraison.",
+    "tagline": "Studio de création indépendant · un seul interlocuteur, du premier message à la livraison.",
     "mentions": "Mentions légales",
     "cgv": "CGV",
     "privacy": "Confidentialité",
@@ -418,7 +418,7 @@
   },
   "sticky": {
     "cta": "Choisir ma formule",
-    "note": "Sur devis · ou Premium à {tiers.studio.priceTier}, livrée en {tiers.studio.deliveryHours} h"
+    "note": "Premium à {tiers.studio.priceTier} · autres projets sur devis"
   },
   "sheet": {
     "kicker": "Récapitulatif",
@@ -429,7 +429,7 @@
     "consentRequired": "Cochez la case pour continuer.",
     "error": "Le paiement n’a pas pu démarrer. Réessayez dans un instant.",
     "unavailable": "Le paiement n’est pas encore ouvert. Revenez très vite.",
-    "test": "Mode test Stripe : aucun paiement réel",
+    "test": "Mode test Stripe : aucun paiement réel",
     "kinds": {
       "site": "Site web",
       "pub": "Vidéo pub",
@@ -437,7 +437,7 @@
       "autre": "Autre"
     },
     "safe": "Paiement chiffré, géré par Stripe",
-    "chanLabel": "Où voulez-vous ma réponse ?",
+    "chanLabel": "Où voulez-vous ma réponse ?",
     "chan": {
       "mail": "Par e-mail",
       "tiktok": "Sur TikTok"
@@ -447,86 +447,86 @@
     "creation": {
       "title": "Votre création {tierName}",
       "summary": "Je réalise votre création moi-même et je vous la livre prête à publier, avec {revisionsIncluded}.",
-      "kindLabel": "Qu’est-ce que je crée pour vous ?",
+      "kindLabel": "Qu’est-ce que je crée pour vous ?",
       "specs": {
-        "pub": "{videos} au format pub ({videoSeconds} s max.).",
-        "motion": "{videos} en motion design ({videoSeconds} s max.).",
+        "pub": "{videos} au format pub ({videoSeconds} s max.).",
+        "motion": "{videos} en motion design ({videoSeconds} s max.).",
         "site": {
-          "pro": "Une page web sur mesure et animée, adaptée au téléphone. Je la mets en ligne ; le nom de domaine n’est pas compris.",
-          "studio": "Un site web au défilement, avec effets 3D, en plusieurs sections. Je le mets en ligne ; le nom de domaine n’est pas compris."
+          "pro": "Une page web sur mesure et animée, adaptée au téléphone. Je la mets en ligne ; le nom de domaine n’est pas compris.",
+          "studio": "Un site web au défilement, avec effets 3D, en plusieurs sections. Je le mets en ligne ; le nom de domaine n’est pas compris."
         }
       },
-      "ship": "Livraison par e-mail ou WhatsApp, en {deliveryHours} h maximum",
+      "ship": "Livraison par e-mail ou WhatsApp, {deliveryHours} h maximum après votre paiement ou la réception de vos informations",
       "consent": "Je demande que la réalisation commence dès mon paiement et je reconnais perdre mon droit de rétractation une fois ma création entièrement livrée.",
-      "redirect": "Vous allez être redirigé vers Stripe pour payer en toute sécurité. Juste après, vous recevez un e-mail : répondez-y pour me donner les détails de votre projet.",
-      "other": "Plutôt le faire vous-même ? Le Kit Motion 3D"
+      "redirect": "Vous allez être redirigé vers Stripe pour payer en toute sécurité. Juste après, vous recevez un e-mail : répondez-y pour me donner les détails de votre projet.",
+      "other": "Plutôt le faire vous-même ? Le Kit Motion 3D"
     },
     "guide": {
       "title": "Le Kit Motion 3D pour Claude Code",
       "summary": "Mes outils et ma méthode pour créer vos pubs et vos vidéos en vraie 3D avec votre Claude Code. Il vous faut un abonnement Claude qui inclut Claude Code, Google Chrome et une connexion internet.",
       "kindLabel": "Votre projet",
       "consent": "Je demande à recevoir le kit dès mon paiement et je renonce expressément à mon droit de rétractation une fois le kit envoyé.",
-      "redirect": "Vous allez être redirigé vers Stripe pour payer en toute sécurité. Je vous envoie ensuite le kit par e-mail, sous 24 h.",
-      "other": "Plutôt une création réalisée par moi ? Voir les formules"
+      "redirect": "Vous allez être redirigé vers Stripe pour payer en toute sécurité. Je vous envoie ensuite le kit par e-mail, sous 24 h.",
+      "other": "Plutôt une création réalisée par moi ? Voir les formules"
     },
     "up": {
-      "text": "Pour {diff} de plus : la Pro Studio, 1 vidéo de 20 s en 3D plus poussée, formats vertical et carré, 3 retouches.",
+      "text": "Pour {diff} de plus : la Pro Studio, 1 vidéo de 20 s en 3D plus poussée, formats vertical et carré, 3 retouches.",
       "cta": "Passer à la Pro Studio"
     }
   },
   "merci": {
     "kicker": "Commande envoyée",
     "title": "Merci !",
-    "notPaid": "Vous avez quitté la page de paiement sans payer ? Aucun montant n’a été débité.",
+    "notPaid": "Vous avez quitté la page de paiement sans payer ? Aucun montant n’a été débité.",
     "back": "Retour au site",
     "creation": {
       "lead": "Voici exactement comment se passe la suite.",
       "steps": [
         {
           "t": "Votre reçu et votre facture",
-          "d": "Stripe vous envoie votre reçu et votre facture par e-mail : ils confirment votre paiement. Je commence dès que votre paiement est validé chez Stripe."
+          "d": "Stripe vous envoie votre reçu et votre facture par e-mail : ils confirment votre paiement. Je commence dès que votre paiement est validé chez Stripe."
         },
         {
           "t": "Votre projet, en détail",
-          "d": "Répondez à mon e-mail de confirmation, ou écrivez à {contact} : votre activité, ce que vous voulez montrer, le style que vous aimez. Joignez votre logo, vos textes et vos photos si vous en avez."
+          "d": "Répondez à mon e-mail de confirmation, ou écrivez à {contact} : votre activité, ce que vous voulez montrer, le style que vous aimez. Joignez votre logo, vos textes et vos photos si vous en avez."
         },
         {
           "t": "Je crée",
           "d": "Je réalise votre projet moi-même, à partir de votre description."
         },
         {
-          "t": "Votre création, en {deliveryHours} h maximum",
-          "d": "Je vous la livre par e-mail, depuis {contact}, à l’adresse du paiement, ou par WhatsApp si vous préférez. Ensuite, {revisionsIncluded} sous {revisionDays} jours : répondez simplement à mon message."
+          "t": "Votre création, en {deliveryHours} h maximum",
+          "d": "Le délai part de votre paiement, ou de la réception de vos informations si vous les envoyez plus tard. Je vous la livre par e-mail, depuis {contact}, à l’adresse du paiement, ou par WhatsApp si vous préférez. Ensuite, {revisionsIncluded} sous {revisionDays} jours : répondez simplement à mon message."
         }
       ],
       "send": "Décrire mon projet par e-mail",
       "mailSubject": "Mon projet pour ma création",
       "mailBody": "Bonjour,\n\nVoici mon projet.\n\nNom du projet ou de la marque :\nMon activité :\nCe que je veux montrer :\nStyle, couleurs ou exemples que j’aime :\nTextes à faire apparaître :\n\n(Logo, photos et images en pièces jointes.)\n",
       "tip": "Ajoutez {contact} à vos contacts pour ne pas manquer la livraison.",
-      "help": "Rien reçu ? Regardez vos spams et l’onglet Promotions, puis écrivez-moi à {contact}."
+      "help": "Rien reçu ? Regardez vos spams et l’onglet Promotions, puis écrivez-moi à {contact}."
     },
     "guide": {
       "lead": "Voici comment récupérer votre kit.",
       "steps": [
         {
           "t": "Votre reçu et votre facture",
-          "d": "Stripe vous envoie votre reçu et votre facture par e-mail : ils confirment votre paiement."
+          "d": "Stripe vous envoie votre reçu et votre facture par e-mail : ils confirment votre paiement."
         },
         {
           "t": "Le kit par e-mail",
-          "d": "Je vous l’envoie depuis {contact}, à l’adresse utilisée pour le paiement, sous 24 h."
+          "d": "Je vous l’envoie depuis {contact}, à l’adresse utilisée pour le paiement, sous 24 h."
         },
         {
           "t": "Votre Claude Code installe le kit",
-          "d": "Décompressez le fichier et suivez le LISEZ-MOI : votre Claude Code installe le kit et vous rend une vidéo de démonstration."
+          "d": "Décompressez le fichier et suivez le LISEZ-MOI : votre Claude Code installe le kit et vous rend une vidéo de démonstration."
         },
         {
-          "t": "Une question ?",
+          "t": "Une question ?",
           "d": "Répondez simplement à l’e-mail, je vous aide."
         }
       ],
       "tip": "Ajoutez {contact} à vos contacts pour bien recevoir l’e-mail.",
-      "help": "Rien reçu après 24 h ? Regardez vos spams et l’onglet Promotions, puis écrivez-moi à {contact}."
+      "help": "Rien reçu après 24 h ? Regardez vos spams et l’onglet Promotions, puis écrivez-moi à {contact}."
     }
   },
   "legal": {
@@ -547,7 +547,7 @@
     "title": "Ouvrez le site dans votre navigateur.",
     "text": "Pour une meilleure immersion dans le site.",
     "step1": "Touchez <b class=\"tt-kbd\"><i>•</i><i>•</i><i>•</i></b> tout en haut à droite, au-dessus du site",
-    "step2": "Choisissez <b>« Ouvrir dans le navigateur »</b>",
+    "step2": "Choisissez <b>« Ouvrir dans le navigateur »</b>",
     "here": "Juste au-dessus",
     "or": "Ou copiez le lien et collez-le dans votre navigateur",
     "copy": "Copier le lien",
@@ -586,5 +586,159 @@
     "hint": "Captures réelles · touchez pour agrandir",
     "barMailShort": "E-mail",
     "barDmShort": "TikTok"
+  },
+  "v4": {
+    "nav": {
+      "avis": "Avis",
+      "studio": "Le studio",
+      "contact": "Me contacter",
+      "voir": "Voir les avis"
+    },
+    "q": {
+      "t": "Une question sur votre pub ?",
+      "d": "Écrivez-moi, je vous réponds personnellement.",
+      "tk": "sur TikTok"
+    },
+    "conf": {
+      "kick": "Un studio indépendant, un seul interlocuteur",
+      "title": "Vous savez <em class=\"acc\">à qui vous parlez.</em>",
+      "me": {
+        "t": "Evan, fondateur du studio",
+        "d": "J’ai créé IA Motion Studio dans les Yvelines. Vous me parlez directement, et je réalise votre pub moi-même."
+      },
+      "eng": "Mes engagements",
+      "at": {
+        "m1": "Il me faut une pub pour mon appli.",
+        "dv": "Votre devis",
+        "dp": "Prix",
+        "dd": "Délai",
+        "df": "Fixé d’avance",
+        "cmd": "J’accepte",
+        "ok": "Devis accepté",
+        "d1": "Modèle 3D",
+        "d2": "Image finie",
+        "r1": "Plus de lumière ici ?",
+        "r2": "Votre retouche est faite",
+        "pause": "Mettre l’animation en pause ou la relancer"
+      },
+      "steps": {
+        "t": "Comment ça se passe",
+        "s1": {
+          "t": "Vous me parlez de votre projet",
+          "d": "Vous recevez un devis, puis vous décidez."
+        },
+        "s2": {
+          "t": "Je crée votre pub",
+          "d": "Dans le délai de votre devis. <strong>{tiers.studio.deliveryHours} h</strong> pour la formule à {tiers.studio.priceTier}."
+        },
+        "s3": {
+          "t": "Vous demandez vos retouches",
+          "d": "Fixées dans votre devis. <strong>{tiers.studio.revisionCount} comprises</strong> dans la formule à {tiers.studio.priceTier}."
+        }
+      },
+      "quote": {
+        "b": "Demander mon devis",
+        "o": "ou commander la formule à {tiers.studio.priceTier}"
+      },
+      "p1": {
+        "t": "Le prix est fixé avant.",
+        "d": "Aucun abonnement, rien à ajouter ensuite."
+      },
+      "p2": {
+        "t": "La vidéo est à vous.",
+        "d": "Je ne la montre jamais sans votre accord."
+      },
+      "p3": {
+        "t": "Une entreprise déclarée.",
+        "d": "Studio français, facture fournie. <em>SIRET 108 814 591 00013</em>"
+      }
+    },
+    "fin": {
+      "kick": "Parlons de votre pub",
+      "title": "Votre entreprise mérite <em class=\"acc\">d’être vue.</em>",
+      "sub": "La formule de référence est à {tiers.studio.priceTier}. Pour tout autre projet, je vous fais un devis.",
+      "order": "Commander à {tiers.studio.priceTier}",
+      "quote": "Mon devis sur WhatsApp",
+      "ask": "Une question avant de commencer ?",
+      "askD": "Écrivez-moi : je vous réponds personnellement."
+    },
+    "real": {
+      "kick": "Exemples de pubs clients",
+      "title": "Ils m’ont confié <em class=\"acc\">leur pub.</em>",
+      "lead": "Restaurant, application, rénovation, agence, trading : de vrais clients. <span class=\"au-clic\">Cliquez sur</span><span class=\"au-doigt\">Touchez</span> une vidéo pour la regarder avec le son.",
+      "client": "Projet client",
+      "resto": "Restaurant",
+      "appli": "Application",
+      "reno": "Rénovation",
+      "agence": "Agence",
+      "trading": "Trading",
+      "studio": "Film du studio",
+      "f1": "Le caillou",
+      "f2": "En face",
+      "watch": "Regarder avec le son",
+      "note": "Jusqu’à {tiers.studio.videoSeconds} s : formule à {tiers.studio.priceTier}. Plus long : sur devis. « Le caillou » et « En face » sont deux films réalisés pour le studio."
+    },
+    "pied": {
+      "site": "Le studio",
+      "moi": "Qui je suis",
+      "contact": "Contact",
+      "infos": "Informations"
+    },
+    "of": {
+      "s1": "3D très poussée",
+      "s2": "Livrée en {tiers.studio.deliveryHours} h",
+      "s3": "Jusqu’à {tiers.studio.videoSeconds} s",
+      "c1": "Plus de {tiers.studio.videoSeconds} s",
+      "c2": "Plusieurs vidéos",
+      "c3": "Selon vos besoins"
+    },
+    "ref": {
+      "studio": "Formule de référence",
+      "campagne": "Les autres projets"
+    },
+    "avis": {
+      "kick": "Avis clients",
+      "title": "Ce que mes clients <em class=\"acc\">m’ont dit.</em>",
+      "seeMail": "Voir l’e-mail",
+      "seeMsg": "Voir le message",
+      "note": "Des extraits de vrais messages. Dans les écrits, fautes de frappe corrigées et noms masqués.",
+      "film": "Voir sa pub",
+      "lire": "Lire",
+      "fermer": "Fermer",
+      "texte": " le texte",
+      "origine": "Message d’origine, nom masqué",
+      "k": {
+        "q": "Franchement parfait, magnifique, c’est nickel.",
+        "l": "Parfait, magnifique, c’est nickel."
+      },
+      "t": {
+        "q": "C’est encore mieux que ce que j’imaginais.",
+        "l": "Franchement, c’est exceptionnel."
+      },
+      "mail": "<p>Bonjour Evan,</p><p>Merci beaucoup, les vidéos sont incroyables ! Je ne m’attendais vraiment pas à un rendu aussi beau et aussi bien fait. <mark>C’est exactement l’univers que je voulais</mark> pour (nom masqué).</p><p>J’aurais juste une petite demande : serait-il possible d’ajouter 5 à 10 secondes à la vidéo ? C’est tellement beau qu’on a l’impression que ça s’arrête trop vite, on reste un peu sur sa faim.</p><p>Si cela demande un supplément, n’hésitez pas à me le dire.</p><p>Et je tenais aussi à vous dire que j’adore ce que vous faites. Les auto-entrepreneurs comme vous m’inspirent énormément, c’est exactement ce que je veux devenir. Franchement, vous êtes un monstre dans votre domaine !</p><p>Encore bravo pour votre travail, et merci !</p>",
+      "a1": {
+        "q": "<small>Je ne m’attendais vraiment pas à un rendu aussi beau et aussi bien fait.</small> <em>C’est exactement l’univers que je voulais…</em>",
+        "l": "C’est exactement l’univers que je voulais…",
+        "c": "Client, pub vidéo",
+        "h": "E-mail",
+        "s": "« Vous êtes un monstre dans votre domaine ! »",
+        "who": "Client · pub vidéo",
+        "how": "Reçu par e-mail"
+      },
+      "a2": {
+        "q": "La qualité est incroyable, et tu as fait ça rapidement en plus ! <em>Je te garderai pour mes prochaines vidéos, ça c’est sûr ;)</em>",
+        "who": "Client · vidéo TikTok",
+        "how": "Reçu en message privé"
+      },
+      "a3": {
+        "q": "<small>Ton travail a été super bien réalisé, livré très rapidement,</small> pas besoin de faire de retouche tellement <em>le premier résultat était parfait.</em>",
+        "l": "Le premier résultat était parfait.",
+        "c": "Client, pub TikTok",
+        "h": "Message privé",
+        "s": "Aucune retouche",
+        "who": "Client · pub TikTok",
+        "how": "Reçu en message privé"
+      }
+    }
   }
 }
